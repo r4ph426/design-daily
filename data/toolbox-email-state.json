@@ -22,5 +22,8 @@
   },
   "2026-11-23:failed": {
     "status": "accepted"
+  },
+  "2026-11-30:failed": {
+    "status": "sending"
   }
 }
