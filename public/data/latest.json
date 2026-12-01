@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "cadence": "weekly",
-  "weekStart": "2026-11-23",
-  "weekEnd": "2026-11-27",
-  "date": "2026-11-23",
-  "editionNumber": "036",
-  "displayDate": "Week of 2026-11-23",
-  "headline": "**Accessibility checks** still lag behind faster AI workflows",
-  "summary": "This week keeps the same overall picture. AI is still speeding up design and build work faster than accessibility validation, so teams that want to avoid regressions need earlier checks, clearer ownership, and human review embedded in the workflow.",
+  "weekStart": "2026-11-30",
+  "weekEnd": "2026-12-04",
+  "date": "2026-11-30",
+  "editionNumber": "037",
+  "displayDate": "Week of 2026-11-30",
+  "headline": "This week **accessibility validation** still trails AI delivery",
+  "summary": "The clearest pattern is unchanged: AI keeps speeding design and build work, while accessibility validation still depends on deliberate human review. The more interesting shift is that teams are moving checks earlier into handoffs, pull requests, and CI, but the operating model still needs careful ownership and judgment.",
   "questions": [
     {
       "id": "21",
@@ -34,34 +34,19 @@
       "lastUpdatedAt": "2026-11-27T08:21:46.513Z",
       "signals": [
         {
-          "source": "w3.org",
-          "title": "Selecting Web Accessibility Evaluation Tools | Web Accessibility Initiative (WAI) | W3C",
+          "source": "smashingmagazine.com",
+          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
           "kind": "Web",
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-11-27T08:21:46.513Z",
-          "sourceId": "cf003fd37598ef04",
-          "url": "https://www.w3.org/WAI/test-evaluate/tools/selecting",
-          "happened": "W3C says some accessibility checks cannot be automated and need manual intervention.",
-          "changes": "That supports the conclusion that faster generation does not remove the need for human validation.",
-          "verdict": "Must read",
+          "timing": "2026-11-17",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
+          "sourceId": "8f0d80b2c196b8b0",
+          "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
+          "happened": "Smashing described AI-accelerated workflows that still need accessibility checks at handoffs, pull requests, and reviews.",
+          "changes": "That gives a concrete operating model for moving validation earlier without adding new ceremony.",
+          "verdict": "Read",
           "role": "Supports",
-          "evidence": "Some accessibility checks just cannot be automated and require manual intervention."
-        },
-        {
-          "source": "webaim.org",
-          "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
-          "kind": "Web",
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-11-27T08:21:46.513Z",
-          "sourceId": "3e8747e21783900c",
-          "url": "https://webaim.org/projects/million/?lang=en",
-          "happened": "WebAIM reported that detected WCAG failures rose again in 2026.",
-          "changes": "That suggests accessibility outcomes are not automatically improving alongside faster production.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "8% in 2025&mdash;reversing a trend of small improvements each of the previous 6 years."
+          "evidence": "AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible."
         },
         {
           "source": "arxiv.org",
@@ -79,19 +64,34 @@
           "evidence": "Our findings show that accessibility does not reliably emerge from vibe coding, and agentic interventions can both improve some accessibility issues and introduce new functional ones."
         },
         {
-          "source": "smashingmagazine.com",
-          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
+          "source": "webaim.org",
+          "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
           "kind": "Web",
-          "timing": "2026-11-17",
-          "publishedAt": "2026-11-17T08:00:00.000Z",
-          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
-          "sourceId": "8f0d80b2c196b8b0",
-          "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
-          "happened": "Smashing described AI-accelerated workflows that still need accessibility checks at handoffs, pull requests, and reviews.",
-          "changes": "That gives a concrete operating model for moving validation earlier without adding new ceremony.",
-          "verdict": "Read",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-27T08:21:46.513Z",
+          "sourceId": "3e8747e21783900c",
+          "url": "https://webaim.org/projects/million/?lang=en",
+          "happened": "WebAIM reported that detected WCAG failures rose again in 2026.",
+          "changes": "That suggests accessibility outcomes are not automatically improving alongside faster production.",
+          "verdict": "Must read",
           "role": "Supports",
-          "evidence": "Each one plugs into a step your team already takes, like a handoff, a pull request, or a review, so nothing new gets added to the timeline, and accessibility keeps pace with the work that’s in motion."
+          "evidence": "8% in 2025&mdash;reversing a trend of small improvements each of the previous 6 years."
+        },
+        {
+          "source": "w3.org",
+          "title": "Selecting Web Accessibility Evaluation Tools | Web Accessibility Initiative (WAI) | W3C",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-27T08:21:46.513Z",
+          "sourceId": "cf003fd37598ef04",
+          "url": "https://www.w3.org/WAI/test-evaluate/tools/selecting",
+          "happened": "W3C says some accessibility checks cannot be automated and need manual intervention.",
+          "changes": "That supports the conclusion that faster generation does not remove the need for human validation.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Some accessibility checks just cannot be automated and require manual intervention."
         },
         {
           "source": "mhclgdigital.blog.gov.uk",
@@ -208,8 +208,8 @@
           "source": "linkedin.com",
           "title": "We moved design into the repo. | Ralf Chille | 30 comments",
           "kind": "Web",
-          "timing": "2026-11-27",
-          "publishedAt": "2026-11-27T16:40:24.245Z",
+          "timing": "2026-12-01",
+          "publishedAt": "2026-12-01T15:59:38.961Z",
           "firstCollectedAt": "2026-11-23T07:30:17.230Z",
           "sourceId": "f50f9f1c892580a6",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
@@ -232,7 +232,7 @@
           "changes": "That adds a concrete review requirement to the repo-based workflow.",
           "verdict": "Read",
           "role": "Context",
-          "evidence": "caution Because this feature is in beta, test on a duplicate of your library or a draft file before changing production files, and keep a backup copy."
+          "evidence": "Output is beta quality and may need manual review and cleanup."
         },
         {
           "source": "gds.blog.gov.uk",
@@ -362,8 +362,8 @@
           "source": "linkedin.com",
           "title": "We moved design into the repo. | Ralf Chille | 30 comments",
           "kind": "Web",
-          "timing": "2026-11-27",
-          "publishedAt": "2026-11-27T16:40:24.245Z",
+          "timing": "2026-12-01",
+          "publishedAt": "2026-12-01T15:59:38.961Z",
           "firstCollectedAt": "2026-11-23T07:30:17.230Z",
           "sourceId": "f50f9f1c892580a6",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
@@ -432,15 +432,15 @@
     }
   ],
   "retiredQuestions": [],
-  "generatedAt": "2026-11-27T16:40:22.856Z",
-  "lastCollectedAt": "2026-11-27T16:40:22.856Z",
-  "crawlCompletedAt": "17:40",
-  "finalizedAt": "2026-11-27T17:05:29.177Z",
-  "revision": "0765e1616b2e",
-  "sourceCount": 32,
+  "generatedAt": "2026-12-01T15:59:37.575Z",
+  "lastCollectedAt": "2026-12-01T15:59:37.575Z",
+  "crawlCompletedAt": "16:59",
+  "finalizedAt": null,
+  "revision": "9711d3ccf9c3",
+  "sourceCount": 33,
   "webSourceCount": 7,
   "teamContributionCount": 6,
   "sourceWarnings": [
-    "29 candidate pages could not provide enough inspectable public article text. They were not used as new evidence."
+    "31 candidate pages could not provide enough inspectable public article text. They were not used as new evidence."
   ]
 }

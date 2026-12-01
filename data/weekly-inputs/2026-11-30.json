@@ -1,0 +1,299 @@
+[
+  {
+    "id": "13eede7805a350c3",
+    "url": "https://www.w3.org/blog/2026/tag-note-explained-self-review-questionnaire",
+    "title": "TAG Note explained: Self-Review Questionnaire: Societal Impact | 2026 | Blog | W3C",
+    "source": "w3.org",
+    "sourceKind": "web research",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "0c65b5827655c8c4",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Information_for_Web_authors",
+    "title": "Accessibility information for web authors - Accessibility | MDN",
+    "source": "developer.mozilla.org",
+    "sourceKind": "web research",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "11caa9a97929275d",
+    "url": "https://www.deque.com/customer-stories/mcpstory",
+    "title": "From 257 hours to 4: How a large media enterprise automated accessibility remediation with the Axe MCP Server - Deque AAI Accessibility Remediation: How Axe MCP Server Reduced Remediation Time by 98% | Deque",
+    "source": "deque.com",
+    "sourceKind": "web research",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "ebf4698bdaff0539",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/Tooling",
+    "title": "Accessibility tooling and assistive technology - Learn web development | MDN",
+    "source": "developer.mozilla.org",
+    "sourceKind": "web research",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "4d2b5e2028ef6fb9",
+    "url": "https://arxiv.org/abs/2601.22759",
+    "title": "[2601.22759] Qualitative Evaluation of LLM-Designed GUI",
+    "source": "arxiv.org",
+    "sourceKind": "web research",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "eb67cd1432c00f58",
+    "url": "https://github.com/donttellmeyourstory/figma-accessibility-review",
+    "title": "GitHub - donttellmeyourstory/figma-accessibility-review: AI agent skill for reviewing Figma designs for accessibility: 32 checks, evidence-based reports, and actionable tasks for developers and QA. · GitHub",
+    "source": "github.com",
+    "sourceKind": "web research",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "adfad8f54d431e9c",
+    "url": "https://github.com/ecogetaway/oss-accessibility-inclusion",
+    "title": "GitHub - ecogetaway/oss-accessibility-inclusion: Investigating how accessibility contributions to open source are reviewed in practice — case studies, review rubric, and reusable a11y contribution templates. · GitHub",
+    "source": "github.com",
+    "sourceKind": "web research",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "cf003fd37598ef04",
+    "url": "https://www.w3.org/WAI/test-evaluate/tools/selecting",
+    "title": "Selecting Web Accessibility Evaluation Tools | Web Accessibility Initiative (WAI) | W3C",
+    "source": "w3.org",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "3e8747e21783900c",
+    "url": "https://webaim.org/projects/million/?lang=en",
+    "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
+    "source": "webaim.org",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "35a5566173bb57eb",
+    "url": "https://arxiv.org/abs/2611.29822",
+    "title": "[2611.29822] Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills",
+    "source": "arxiv.org",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "8f0d80b2c196b8b0",
+    "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
+    "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-17T08:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "3c430a3a345c914e",
+    "url": "https://mhclgdigital.blog.gov.uk/2026/07/23/building-local-transcribe-for-local-government",
+    "title": "Building Local Transcribe for local government – MHCLG Digital",
+    "source": "mhclgdigital.blog.gov.uk",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "9d40c7a9e46c54d0",
+    "url": "https://webaim.org/projects/million/?directory=true",
+    "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
+    "source": "webaim.org",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "f50f9f1c892580a6",
+    "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
+    "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+    "source": "linkedin.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-01T15:59:38.961Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "3e2e4c685d6bbf13",
+    "url": "https://developers.figma.com/docs/figma-mcp-server/write-to-canvas",
+    "title": "Write to canvas | Developer Docs",
+    "source": "developers.figma.com",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "97519e78d1e3c682",
+    "url": "https://gds.blog.gov.uk/2026/06/18/update-from-the-gds-responsible-ai-advisory-panel",
+    "title": "Update from the GDS Responsible AI Advisory Panel – Government Digital Service",
+    "source": "gds.blog.gov.uk",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "971f69715319ef47",
+    "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+    "title": "Artificial Intelligence Playbook for the UK Government (HTML) - GOV.UK",
+    "source": "gov.uk",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "78ced697c1bf9e89",
+    "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+    "title": "Saint-Urbain remixes nostalgia for food influencer Mike Chau’s family pizza joint",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-01T10:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "608d6bfadec9320a",
+    "url": "https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226",
+    "title": "How can brands authentically invest in creativity? WePresent shares its wisdom through six projects",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-01T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "0349379af4d7e363",
+    "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-301126",
+    "title": "“Great work and great balance is possible, but not in every studio.”",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-30T10:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "7b1b1bb2858ebd86",
+    "url": "https://www.itsnicethat.com/articles/pov-finance-brands-need-creativity-to-earn-our-trust-creative-industry-301126",
+    "title": "Finance brands are using creative ingenuity to earn our trust, and a bigger share of our wallets",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-30T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "2801bc825224e790",
+    "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
+    "title": "Fluoro©’s bold refresh of Young Barbican demystifies the brutalist staple and brings audiences closer to culture",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-30T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "319a969e89a6c205",
+    "url": "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
+    "title": "150 years of Iranian graphic design history documented and questioned in one book",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-30T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "7dbd81930a66784a",
+    "url": "https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126",
+    "title": "This illustrated A.G. Cook book is a multi-media manual that embodies PC Music",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-26T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "38d4ddf2de0bfd37",
+    "url": "https://www.itsnicethat.com/articles/fiona-quadri-the-abundance-of-being-art-project-261126",
+    "title": "Taking billboards out of the hands of advertisers and turning them into maximalist artworks, with Fiona Quadri",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-26T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "614a141d26ebfd5e",
+    "url": "https://www.itsnicethat.com/articles/yury-ostromentsky-backslanted-graphic-design-project-251126",
+    "title": "Like italics, but backwards: Inside Yury Ostromentsky’s inverted typeface series, Backslanted",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-25T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "a64f21d8515909fe",
+    "url": "https://www.itsnicethat.com/articles/offcuts-magazine-publication-sponsored-content-251126",
+    "title": "Offcuts, amongst other things, wants you to stop doomscrolling",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-25T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "d41bb109adab28c4",
+    "url": "https://www.itsnicethat.com/articles/abi-tucker-art-discover-251126",
+    "title": "“I try to think about drawing as a way of remembering”: Abi Tucker’s folkloric art is full of feeling",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-25T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "dc36298e47f44f05",
+    "url": "https://www.itsnicethat.com/articles/nicer-tuesdays-london-october-silvana-trivale-241126",
+    "title": "Silvana Trevale on capturing the wounds, beauty, hardships and hope of Venezuelan youth",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-24T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "c3cc06c133ab5aa6",
+    "url": "https://www.smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist",
+    "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-01T10:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "0995655a91c2dbc9",
+    "url": "https://www.smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026",
+    "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition) — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-30T10:00:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "c1654fef59b7b0fd",
+    "url": "https://www.w3.org/blog/2026/tag-note-explained-user-agents",
+    "title": "TAG Note explained: User Agents | 2026 | Blog | W3C",
+    "source": "w3.org",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-24T10:49:00.000Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  },
+  {
+    "id": "ad5bc128fb288392",
+    "url": "https://x.com/hwchase17/status/2121635683999883577?shem=dsdf,sharefoc,agadiscoversdl,adpsc,,sh/x/discover/m1/4",
+    "title": "Harrison Chase on X: \"Goal Engineering: How to Design Goals\" / X",
+    "source": "x.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-01T15:59:39.297Z",
+    "firstCollectedAt": "2026-12-01T15:59:37.575Z"
+  }
+]
