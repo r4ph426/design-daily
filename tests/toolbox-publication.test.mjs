@@ -87,15 +87,23 @@ test('malformed durable state fails closed',async()=>{
  for(const state of [null,[],{bad:{status:'accepted'}},{'2026-10-12':{status:'unknown'}}])await assert.rejects(deliverToolboxDaily(emailMessage,{day:'2026-10-12',state,persist:async()=>{throw new Error('must not persist');},env:emailEnv}),/Invalid Toolbox delivery state/);
 });
 
-test('generated reviews select exact original passages by source-scoped IDs',()=>{
- const text=('Original source description with meaningful evidence. ').repeat(150);
- const passages=sourcePassages(text);assert.ok(passages.length>1);
- assert.ok(passages.every(p=>p.text.length>=20&&p.text.length<=350&&text.includes(p.text)));
- const source={id:'source-a',text,passages};
- const result=resolveToolboxEvidence({proposals:[{sourceId:source.id,evidenceId:passages[1].id,evidence:'invented quotation'}]},[source]);
- assert.equal(result.proposals[0].evidence,passages[1].text);
- for(const p of [{sourceId:'unknown',evidenceId:passages[0].id},{sourceId:source.id,evidenceId:'invented'}])assert.throws(()=>resolveToolboxEvidence({proposals:[p]},[source]),/verified source passage/);
- assert.deepEqual(resolveToolboxEvidence({proposals:[]},[source]),{proposals:[]});
+test('a single evidence ID resolves to the exact passage and its source',()=>{
+ const firstText=('Original source description with meaningful evidence. ').repeat(150);
+ const secondText=('A different source describes its own editing workflow. ').repeat(150);
+ const first={id:'s0',text:firstText,passages:sourcePassages(firstText,'s0')};
+ const second={id:'s1',text:secondText,passages:sourcePassages(secondText,'s1')};
+ assert.ok(first.passages.length>1);
+ assert.ok(first.passages.every(p=>p.text.length>=20&&p.text.length<=350&&firstText.includes(p.text)));
+ assert.notEqual(first.passages[0].id,second.passages[0].id);
+ const evidenceId=second.passages[0].id;
+ const review={proposals:[{sourceId:first.id,evidenceId,evidence:'invented quotation'}]};
+ assert.deepEqual(resolveToolboxEvidence(review,[first,second]),{
+  proposals:[{sourceId:second.id,evidenceId,evidence:second.passages[0].text}]
+ });
+ assert.throws(()=>resolveToolboxEvidence({proposals:[{evidenceId:'s0.p999'}]},[first,second]),/unknown evidence ID/);
+ assert.throws(()=>resolveToolboxEvidence(review,[first,{...second,text:firstText}]),/does not match the fetched source text/);
+ assert.throws(()=>resolveToolboxEvidence(review,[second,second]),/Duplicate Toolbox evidence ID/);
+ assert.deepEqual(resolveToolboxEvidence({proposals:[]},[first,second]),{proposals:[]});
 });
 
  test('collection copy updates preserve the dated editorial findings without refreshing discovery dates',()=>{

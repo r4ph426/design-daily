@@ -5,24 +5,39 @@ import {canonicalToolUrl,validateToolboxData} from './toolbox.mjs';
 
 const editable=['description','recommendation','access','setup'];
 // Passage text comes from fetched source data, never from generated quotations.
-export function sourcePassages(text){
+export function sourcePassages(text,sourceId){
   const passages=[];
   for(let start=0;start<text.length;){
     let end=Math.min(start+350,text.length);
-    if(end<text.length){const space=text.lastIndexOf(' ',end);if(space>start+150)end=space;}
+    // Prefer a nearby word break without creating many undersized passages.
+    if(end<text.length){const space=text.lastIndexOf(' ',end);if(space>=end-65)end=space;}
     const passage=text.slice(start,end).trim();
-    if(passage.length>=20)passages.push({id:`passage-${passages.length}`,text:passage});
+    if(passage.length>=20)passages.push({id:`${sourceId}.p${passages.length}`,text:passage});
     start=end;
   }
   return passages;
 }
+// IDs are unique within the current review, even when two sources have a first passage.
+export function toolboxEvidenceIndex(sources){
+  const index=new Map();
+  for(const source of sources)for(const passage of source.passages){
+    if(index.has(passage.id))throw new Error('Duplicate Toolbox evidence ID.');
+    index.set(passage.id,{source,passage});
+  }
+  return index;
+}
+
 export function resolveToolboxEvidence(review,sources){
   if(!Array.isArray(review?.proposals)||review.proposals.length>10)throw new Error('Invalid Toolbox review batch.');
+  const index=toolboxEvidenceIndex(sources);
   return {proposals:review.proposals.map(proposal=>{
-    const source=sources.find(s=>s.id===proposal.sourceId);
-    const passage=source?.passages?.find(p=>p.id===proposal.evidenceId);
-    if(!passage||!source.text.includes(passage.text))throw new Error('Review lacks a verified source passage.');
-    return {...proposal,evidence:passage.text};
+    const match=index.get(proposal?.evidenceId);
+    if(!match)throw new Error('Toolbox review selected an unknown evidence ID.');
+    const {source,passage}=match;
+    if(typeof passage.text!=='string'||passage.text.length<20||passage.text.length>350||!source.text.includes(passage.text)){
+      throw new Error('Toolbox evidence does not match the fetched source text.');
+    }
+    return {...proposal,sourceId:source.id,evidence:passage.text};
   })};
 }
 
