@@ -6,8 +6,8 @@
   "date": "2026-11-30",
   "editionNumber": "037",
   "displayDate": "Week of 2026-11-30",
-  "headline": "This week **accessibility validation** still trails AI delivery",
-  "summary": "The clearest pattern is unchanged: AI keeps speeding design and build work, while accessibility validation still depends on deliberate human review. The more interesting shift is that teams are moving checks earlier into handoffs, pull requests, and CI, but the operating model still needs careful ownership and judgment.",
+  "headline": "**Accessibility checks** are earlier, but human review still sets the pace",
+  "summary": "This week reinforces that AI can accelerate design and build work faster than accessibility validation can absorb. The practical response is not full automation, but earlier checks, clearer ownership, and human judgment where tools still miss context.",
   "questions": [
     {
       "id": "21",
@@ -208,8 +208,8 @@
           "source": "linkedin.com",
           "title": "We moved design into the repo. | Ralf Chille | 30 comments",
           "kind": "Web",
-          "timing": "2026-12-01",
-          "publishedAt": "2026-12-01T15:59:38.961Z",
+          "timing": "2026-12-02",
+          "publishedAt": "2026-12-02T21:29:27.942Z",
           "firstCollectedAt": "2026-11-23T07:30:17.230Z",
           "sourceId": "f50f9f1c892580a6",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
@@ -232,7 +232,7 @@
           "changes": "That adds a concrete review requirement to the repo-based workflow.",
           "verdict": "Read",
           "role": "Context",
-          "evidence": "Output is beta quality and may need manual review and cleanup."
+          "evidence": "Output may need manual review and cleanup."
         },
         {
           "source": "gds.blog.gov.uk",
@@ -344,6 +344,21 @@
           "evidence": "The panel is already beginning to engage with government AI projects, offering early advice and challenge."
         },
         {
+          "source": "linkedin.com",
+          "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+          "kind": "Web",
+          "timing": "2026-12-02",
+          "publishedAt": "2026-12-02T21:29:27.942Z",
+          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
+          "sourceId": "f50f9f1c892580a6",
+          "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
+          "happened": "A repo-based design workflow commenter said AI made it possible, but trust made it work.",
+          "changes": "That points to alignment resting on social agreement as much as tooling.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "AI made it possible, but trust made it work."
+        },
+        {
           "source": "smashingmagazine.com",
           "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
           "kind": "Web",
@@ -357,21 +372,6 @@
           "verdict": "Read",
           "role": "Supports",
           "evidence": "Their edge shows up in the maturity of their surrounding accessibility practices &mdash; things like training , communication , and a culture of accessibility ."
-        },
-        {
-          "source": "linkedin.com",
-          "title": "We moved design into the repo. | Ralf Chille | 30 comments",
-          "kind": "Web",
-          "timing": "2026-12-01",
-          "publishedAt": "2026-12-01T15:59:38.961Z",
-          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
-          "sourceId": "f50f9f1c892580a6",
-          "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
-          "happened": "A repo-based design workflow commenter said AI made it possible, but trust made it work.",
-          "changes": "That points to alignment resting on social agreement as much as tooling.",
-          "verdict": "Read",
-          "role": "Context",
-          "evidence": "AI made it possible, but trust made it work."
         },
         {
           "source": "mhclgdigital.blog.gov.uk",
@@ -432,15 +432,15 @@
     }
   ],
   "retiredQuestions": [],
-  "generatedAt": "2026-12-01T15:59:37.575Z",
-  "lastCollectedAt": "2026-12-01T15:59:37.575Z",
-  "crawlCompletedAt": "16:59",
+  "generatedAt": "2026-12-02T21:29:26.143Z",
+  "lastCollectedAt": "2026-12-02T21:29:26.143Z",
+  "crawlCompletedAt": "22:29",
   "finalizedAt": null,
-  "revision": "9711d3ccf9c3",
-  "sourceCount": 33,
+  "revision": "5113048e346d",
+  "sourceCount": 35,
   "webSourceCount": 7,
   "teamContributionCount": 6,
   "sourceWarnings": [
-    "31 candidate pages could not provide enough inspectable public article text. They were not used as new evidence."
+    "29 candidate pages could not provide enough inspectable public article text. They were not used as new evidence."
   ]
 }
