@@ -6,8 +6,8 @@
   "date": "2026-11-30",
   "editionNumber": "037",
   "displayDate": "Week of 2026-11-30",
-  "headline": "**AI tools** are forcing accessibility upstream, not automating it away",
-  "summary": "This week reinforces a two-speed reality: AI is speeding up design and development, while accessibility validation still depends on human review and earlier checkpoints. The more interesting shift is organizational, with stronger programs turning checks, evidence, and ownership into part of the workflow instead of a late gate.",
+  "headline": "**Accessibility** checks still lag AI speed, but workflow discipline helps",
+  "summary": "This week strengthens the view that faster AI-assisted design and build work is outrunning validation, especially where accessibility depends on human judgment. At the same time, the sources point to a clearer operating model: move checks earlier, make ownership explicit, and keep review human where automation cannot settle the question.",
   "questions": [
     {
       "id": "21",
@@ -21,17 +21,17 @@
       "aiLens": true,
       "editorialTitle": "Is **accessibility** keeping pace?",
       "question": "Are accessibility checks keeping up with faster AI-assisted design and build work?",
-      "answer": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
-      "why": "I need to move accessibility decisions earlier in my process, or speed gains will turn into downstream fixes.",
-      "uncertainty": "What remains unknown is whether these practices are spreading beyond mature programs and whether they measurably reduce accessibility regressions. I’d change this if we saw direct evidence that high-speed AI workflows are still delivering accessible output without extra review.",
+      "answer": "Not yet. New evidence strengthens the gap: a large accessibility report shows WCAG failures rising again, while an empirical study found accessible output does not reliably emerge from vibe coding and can introduce new functional issues. W3C still says some checks cannot be automated, so the practical response is to push accessibility judgment into handoffs, pull requests, CI, and review rather than treating it as a late QA gate. The tradeoff is more coordination and manual oversight, but the alternative is shipping faster with less reliable accessibility.",
+      "why": "I should assume AI speed increases accessibility risk unless I move checks earlier and protect time for review.",
+      "uncertainty": "What remains unknown is how widely these practices are being adopted and whether they measurably reduce regressions at scale. I would change this if future evidence showed AI-assisted workflows producing accessible output reliably without extra human review.",
       "counts": {
-        "total": 6,
-        "web": 6,
+        "total": 7,
+        "web": 7,
         "newsletters": 0
       },
-      "publisherCount": 5,
+      "publisherCount": 6,
       "firstSeen": "2026-11-23",
-      "lastUpdatedAt": "2026-11-27T08:21:46.513Z",
+      "lastUpdatedAt": "2026-12-04T14:51:24.431Z",
       "signals": [
         {
           "source": "webaim.org",
@@ -42,26 +42,11 @@
           "firstCollectedAt": "2026-11-27T08:21:46.513Z",
           "sourceId": "3e8747e21783900c",
           "url": "https://webaim.org/projects/million/?lang=en",
-          "happened": "WebAIM reported that detected WCAG failures rose again in 2026.",
-          "changes": "That suggests accessibility outcomes are not automatically improving alongside faster production.",
+          "happened": "WebAIM reported that 9% of home pages had detected WCAG 2 failures, up from 2025 and reversing six years of small improvements.",
+          "changes": "That suggests accessibility outcomes are still worsening even as digital production accelerates.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "8% in 2025&mdash;reversing a trend of small improvements each of the previous 6 years."
-        },
-        {
-          "source": "smashingmagazine.com",
-          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
-          "kind": "Web",
-          "timing": "2026-11-17",
-          "publishedAt": "2026-11-17T08:00:00.000Z",
-          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
-          "sourceId": "8f0d80b2c196b8b0",
-          "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
-          "happened": "Smashing described AI-accelerated workflows that still need accessibility checks at handoffs, pull requests, and reviews.",
-          "changes": "That gives a concrete operating model for moving validation earlier without adding new ceremony.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "But QA and testing lagged behind: Only 30% said AI had sped up that stage."
+          "evidence": "9% of home pages had detected WCAG 2 failures."
         },
         {
           "source": "arxiv.org",
@@ -72,7 +57,7 @@
           "firstCollectedAt": "2026-11-27T08:21:46.513Z",
           "sourceId": "35a5566173bb57eb",
           "url": "https://arxiv.org/abs/2611.29822",
-          "happened": "An empirical study found accessibility does not reliably emerge from vibe coding.",
+          "happened": "A study of 90 AI-generated websites found accessibility does not reliably emerge from vibe coding.",
           "changes": "That directly challenges any assumption that agentic generation will produce accessible output by default.",
           "verdict": "Must read",
           "role": "Challenges",
@@ -87,11 +72,41 @@
           "firstCollectedAt": "2026-11-27T08:21:46.513Z",
           "sourceId": "cf003fd37598ef04",
           "url": "https://www.w3.org/WAI/test-evaluate/tools/selecting",
-          "happened": "W3C says some accessibility checks cannot be automated and need manual intervention.",
-          "changes": "That supports the conclusion that faster generation does not remove the need for human validation.",
+          "happened": "W3C says some accessibility checks cannot be automated and require manual intervention.",
+          "changes": "That keeps human judgment in the loop for the parts automation cannot settle.",
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "Some accessibility checks just cannot be automated and require manual intervention."
+        },
+        {
+          "source": "smashingmagazine.com",
+          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
+          "kind": "Web",
+          "timing": "2026-11-17",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
+          "sourceId": "8f0d80b2c196b8b0",
+          "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
+          "happened": "Smashing described a workflow where accessibility checks and judgment are embedded into handoffs, pull requests, and review.",
+          "changes": "That gives a concrete operating model for moving validation earlier without adding new ceremony.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "Build The Judgment Calls Into Your Workflow As AI takes on more work, people need to stay involved at three points: finding issues, fixing them, and documenting the evidence."
+        },
+        {
+          "source": "github.com",
+          "title": "ACCESSIBILITY.md/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md at main · mgifford/ACCESSIBILITY.md · GitHub",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-04T01:02:37.936Z",
+          "sourceId": "50cd91f82733177e",
+          "url": "https://github.com/mgifford/ACCESSIBILITY.md/blob/main/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md",
+          "happened": "A CI accessibility guide says continuous integration can prevent known regressions, but cannot establish WCAG conformance by itself.",
+          "changes": "That sharpens the limit of automation and supports using CI as one layer, not the whole answer.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Continuous integration can prevent known accessibility regressions, preserve tested semantics, and produce evidence for human review."
         },
         {
           "source": "mhclgdigital.blog.gov.uk",
@@ -163,9 +178,27 @@
             "9d40c7a9e46c54d0",
             "3c430a3a345c914e"
           ]
+        },
+        {
+          "at": "2026-12-04T14:51:24.431Z",
+          "kind": "Answer revised",
+          "reason": "The new sources add stronger empirical evidence that speed gains are still outpacing validation, which makes the operational recommendation more urgent for my workflow.",
+          "before": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
+          "after": "Not yet. New evidence strengthens the gap: a large accessibility report shows WCAG failures rising again, while an empirical study found accessible output does not reliably emerge from vibe coding and can introduce new functional issues. W3C still says some checks cannot be automated, so the practical response is to push accessibility judgment into handoffs, pull requests, CI, and review rather than treating it as a late QA gate. The tradeoff is more coordination and manual oversight, but the alternative is shipping faster with less reliable accessibility.",
+          "sourceIds": [
+            "3e8747e21783900c",
+            "35a5566173bb57eb",
+            "cf003fd37598ef04",
+            "8f0d80b2c196b8b0",
+            "50cd91f82733177e",
+            "3c430a3a345c914e",
+            "9d40c7a9e46c54d0"
+          ]
         }
       ]
-    },
+    }
+  ],
+  "retiredQuestions": [
     {
       "id": "17",
       "threadId": "2026-11-16:are-cross-team-handoffs-and-ownership-boundaries-more-clearly-de",
@@ -431,16 +464,15 @@
       ]
     }
   ],
-  "retiredQuestions": [],
-  "generatedAt": "2026-12-04T01:02:37.936Z",
-  "lastCollectedAt": "2026-12-04T01:02:37.936Z",
-  "crawlCompletedAt": "02:02",
+  "generatedAt": "2026-12-04T14:51:24.431Z",
+  "lastCollectedAt": "2026-12-04T14:51:24.431Z",
+  "crawlCompletedAt": "15:51",
   "finalizedAt": null,
-  "revision": "39b4d7a907a1",
-  "sourceCount": 32,
+  "revision": "b6c875dd62f1",
+  "sourceCount": 33,
   "webSourceCount": 7,
   "teamContributionCount": 6,
   "sourceWarnings": [
-    "32 candidate pages could not provide enough inspectable public article text. They were not used as new evidence."
+    "31 candidate pages could not provide enough inspectable public article text. They were not used as new evidence."
   ]
 }
