@@ -6,8 +6,8 @@
   "date": "2026-11-30",
   "editionNumber": "037",
   "displayDate": "Week of 2026-11-30",
-  "headline": "**Accessibility checks** are earlier, but human review still sets the pace",
-  "summary": "This week reinforces that AI can accelerate design and build work faster than accessibility validation can absorb. The practical response is not full automation, but earlier checks, clearer ownership, and human judgment where tools still miss context.",
+  "headline": "**AI tools** are forcing accessibility upstream, not automating it away",
+  "summary": "This week reinforces a two-speed reality: AI is speeding up design and development, while accessibility validation still depends on human review and earlier checkpoints. The more interesting shift is organizational, with stronger programs turning checks, evidence, and ownership into part of the workflow instead of a late gate.",
   "questions": [
     {
       "id": "21",
@@ -34,6 +34,21 @@
       "lastUpdatedAt": "2026-11-27T08:21:46.513Z",
       "signals": [
         {
+          "source": "webaim.org",
+          "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-27T08:21:46.513Z",
+          "sourceId": "3e8747e21783900c",
+          "url": "https://webaim.org/projects/million/?lang=en",
+          "happened": "WebAIM reported that detected WCAG failures rose again in 2026.",
+          "changes": "That suggests accessibility outcomes are not automatically improving alongside faster production.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "8% in 2025&mdash;reversing a trend of small improvements each of the previous 6 years."
+        },
+        {
           "source": "smashingmagazine.com",
           "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
           "kind": "Web",
@@ -46,7 +61,7 @@
           "changes": "That gives a concrete operating model for moving validation earlier without adding new ceremony.",
           "verdict": "Read",
           "role": "Supports",
-          "evidence": "AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible."
+          "evidence": "But QA and testing lagged behind: Only 30% said AI had sped up that stage."
         },
         {
           "source": "arxiv.org",
@@ -62,21 +77,6 @@
           "verdict": "Must read",
           "role": "Challenges",
           "evidence": "Our findings show that accessibility does not reliably emerge from vibe coding, and agentic interventions can both improve some accessibility issues and introduce new functional ones."
-        },
-        {
-          "source": "webaim.org",
-          "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
-          "kind": "Web",
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-11-27T08:21:46.513Z",
-          "sourceId": "3e8747e21783900c",
-          "url": "https://webaim.org/projects/million/?lang=en",
-          "happened": "WebAIM reported that detected WCAG failures rose again in 2026.",
-          "changes": "That suggests accessibility outcomes are not automatically improving alongside faster production.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "8% in 2025&mdash;reversing a trend of small improvements each of the previous 6 years."
         },
         {
           "source": "w3.org",
@@ -190,26 +190,11 @@
       "lastUpdatedAt": "2026-11-25T08:26:12.231Z",
       "signals": [
         {
-          "source": "smashingmagazine.com",
-          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
-          "kind": "Web",
-          "timing": "2026-11-17",
-          "publishedAt": "2026-11-17T08:00:00.000Z",
-          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
-          "sourceId": "8f0d80b2c196b8b0",
-          "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
-          "happened": "Smashing said teams improve accessibility by deciding in advance who owns each check.",
-          "changes": "That sharpens the handoff question into explicit role assignment.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "” When teams decide, in advance, who is responsible for each check, they create the clarity and communication that our data shows sets the organizations improving accessibility apart from those stuck fighting ever-growin"
-        },
-        {
           "source": "linkedin.com",
           "title": "We moved design into the repo. | Ralf Chille | 30 comments",
           "kind": "Web",
-          "timing": "2026-12-02",
-          "publishedAt": "2026-12-02T21:29:27.942Z",
+          "timing": "2026-12-04",
+          "publishedAt": "2026-12-04T01:02:39.482Z",
           "firstCollectedAt": "2026-11-23T07:30:17.230Z",
           "sourceId": "f50f9f1c892580a6",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
@@ -248,6 +233,21 @@
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "The panel is already beginning to engage with government AI projects, offering early advice and challenge."
+        },
+        {
+          "source": "smashingmagazine.com",
+          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
+          "kind": "Web",
+          "timing": "2026-11-17",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
+          "sourceId": "8f0d80b2c196b8b0",
+          "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
+          "happened": "Smashing said teams improve accessibility by deciding in advance who owns each check.",
+          "changes": "That sharpens the handoff question into explicit role assignment.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "” When teams decide, in advance, who is responsible for each check, they create the clarity and communication that our data shows sets the organizations improving accessibility apart from those stuck fighting ever-growin"
         }
       ],
       "further": [],
@@ -341,14 +341,14 @@
           "changes": "This suggests alignment is being worked through earlier in delivery, not after launch.",
           "verdict": "Read",
           "role": "Supports",
-          "evidence": "The panel is already beginning to engage with government AI projects, offering early advice and challenge."
+          "evidence": "These engagements help ensure that considerations around effectiveness, fairness and trust are built into services from the outset."
         },
         {
           "source": "linkedin.com",
           "title": "We moved design into the repo. | Ralf Chille | 30 comments",
           "kind": "Web",
-          "timing": "2026-12-02",
-          "publishedAt": "2026-12-02T21:29:27.942Z",
+          "timing": "2026-12-04",
+          "publishedAt": "2026-12-04T01:02:39.482Z",
           "firstCollectedAt": "2026-11-23T07:30:17.230Z",
           "sourceId": "f50f9f1c892580a6",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
@@ -356,7 +356,7 @@
           "changes": "That points to alignment resting on social agreement as much as tooling.",
           "verdict": "Read",
           "role": "Context",
-          "evidence": "AI made it possible, but trust made it work."
+          "evidence": "Speed moves the hard part to review, so deciding who gets to shape the experience matters more than the tooling."
         },
         {
           "source": "smashingmagazine.com",
@@ -432,15 +432,15 @@
     }
   ],
   "retiredQuestions": [],
-  "generatedAt": "2026-12-02T21:29:26.143Z",
-  "lastCollectedAt": "2026-12-02T21:29:26.143Z",
-  "crawlCompletedAt": "22:29",
+  "generatedAt": "2026-12-04T01:02:37.936Z",
+  "lastCollectedAt": "2026-12-04T01:02:37.936Z",
+  "crawlCompletedAt": "02:02",
   "finalizedAt": null,
-  "revision": "5113048e346d",
-  "sourceCount": 35,
+  "revision": "39b4d7a907a1",
+  "sourceCount": 32,
   "webSourceCount": 7,
   "teamContributionCount": 6,
   "sourceWarnings": [
-    "29 candidate pages could not provide enough inspectable public article text. They were not used as new evidence."
+    "32 candidate pages could not provide enough inspectable public article text. They were not used as new evidence."
   ]
 }

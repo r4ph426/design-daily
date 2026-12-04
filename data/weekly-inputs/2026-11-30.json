@@ -1,48 +1,57 @@
 [
   {
-    "id": "937b0a79224bd478",
-    "url": "https://learn.microsoft.com/en-us/agents/design-guidelines/accessibility-inclusion",
-    "title": "Accessibility and inclusion for agent design | Microsoft Learn",
-    "source": "learn.microsoft.com",
+    "id": "3e8747e21783900c",
+    "url": "https://webaim.org/projects/million/?lang=en",
+    "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
+    "source": "webaim.org",
     "sourceKind": "web research",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "4ca9d41ea8ea2d2f",
-    "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-coding-assistants-on-developers-who-are-visually-impaired/?lang=zh-cn",
-    "title": "The Impact of Generative AI Coding Assistants on Developers Who Are Visually Impaired - Microsoft Research",
-    "source": "microsoft.com",
-    "sourceKind": "web research",
-    "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
-  },
-  {
-    "id": "b2ebdfb6e78e4ca2",
-    "url": "https://www.microsoft.com/en-us/research/publication/programmers-who-use-screen-readers-in-the-vibe-coding-era-adaptation-empowerment-and-new-accessibility-landscape/?lang=zh-cn",
-    "title": "Programmers Who Use Screen Readers in the Vibe Coding Era: Adaptation, Empowerment, and New Accessibility Landscape - Microsoft Research",
-    "source": "microsoft.com",
-    "sourceKind": "web research",
-    "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
-  },
-  {
-    "id": "50cd91f82733177e",
-    "url": "https://github.com/mgifford/ACCESSIBILITY.md/blob/main/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md",
-    "title": "ACCESSIBILITY.md/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md at main · mgifford/ACCESSIBILITY.md · GitHub",
-    "source": "github.com",
-    "sourceKind": "web research",
-    "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
-  },
-  {
-    "id": "81e6191740284eca",
-    "url": "https://www.w3.org/events/meetings/9078a773-7154-4c1f-8819-3d869b1f5766",
-    "title": "Web Accessibility Evaluation Using AI agents | W3C",
+    "id": "04bd4a3abffa76fd",
+    "url": "https://www.w3.org/community/atag",
+    "title": "Authoring Tool Accessibility Guidelines Community Group",
     "source": "w3.org",
     "sourceKind": "web research",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
+  },
+  {
+    "id": "4e0276d06d08c80b",
+    "url": "https://www.w3.org/2026/09/30-maturity-minutes.html",
+    "title": "Maturity Model Task Force &ndash; 30 September 2026",
+    "source": "w3.org",
+    "sourceKind": "web research",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
+  },
+  {
+    "id": "7e4912b4613f0174",
+    "url": "https://www.w3.org/2026/10/27-wcag-act-minutes.html",
+    "title": "ACT TPAC Tuesday meeting &ndash; 27 October 2026",
+    "source": "w3.org",
+    "sourceKind": "web research",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
+  },
+  {
+    "id": "06a24ebd71bde68c",
+    "url": "https://www.w3.org/blog/2026/the-multiplier-effect-how-authoring-tools-can-transform-web-accessibility",
+    "title": "The multiplier effect: How authoring tools can transform web accessibility | 2026 | Blog | W3C",
+    "source": "w3.org",
+    "sourceKind": "web research",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
+  },
+  {
+    "id": "e4acbd7bd042292e",
+    "url": "https://www.w3.org/WAI/standards-guidelines/atag",
+    "title": "Authoring Tool Accessibility Guidelines (ATAG) Overview | Web Accessibility Initiative (WAI) | W3C",
+    "source": "w3.org",
+    "sourceKind": "web research",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
     "id": "cf003fd37598ef04",
@@ -51,16 +60,7 @@
     "source": "w3.org",
     "sourceKind": "web crawl",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
-  },
-  {
-    "id": "3e8747e21783900c",
-    "url": "https://webaim.org/projects/million/?lang=en",
-    "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
-    "source": "webaim.org",
-    "sourceKind": "web crawl",
-    "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
     "id": "35a5566173bb57eb",
@@ -69,7 +69,7 @@
     "source": "arxiv.org",
     "sourceKind": "web crawl",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
     "id": "8f0d80b2c196b8b0",
@@ -78,7 +78,7 @@
     "source": "smashingmagazine.com",
     "sourceKind": "web crawl",
     "publishedAt": "2026-11-17T08:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
     "id": "3c430a3a345c914e",
@@ -87,7 +87,7 @@
     "source": "mhclgdigital.blog.gov.uk",
     "sourceKind": "web crawl",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
     "id": "9d40c7a9e46c54d0",
@@ -96,7 +96,7 @@
     "source": "webaim.org",
     "sourceKind": "web crawl",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
     "id": "f50f9f1c892580a6",
@@ -104,8 +104,8 @@
     "title": "We moved design into the repo. | Ralf Chille | 30 comments",
     "source": "linkedin.com",
     "sourceKind": "web crawl",
-    "publishedAt": "2026-12-02T21:29:27.942Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "publishedAt": "2026-12-04T01:02:39.482Z",
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
     "id": "3e2e4c685d6bbf13",
@@ -114,7 +114,7 @@
     "source": "developers.figma.com",
     "sourceKind": "web crawl",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
     "id": "97519e78d1e3c682",
@@ -123,7 +123,7 @@
     "source": "gds.blog.gov.uk",
     "sourceKind": "web crawl",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
     "id": "971f69715319ef47",
@@ -132,43 +132,34 @@
     "source": "gov.uk",
     "sourceKind": "web crawl",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "cf69115d68c9a903",
-    "url": "https://www.itsnicethat.com/articles/stocksy-existential-grammar-trend-report-creative-industry-sponsored-content-021226",
-    "title": "More than a trend report – Stocksy’s Existential Grammar explores how images work",
+    "id": "f373c57ec4d290fe",
+    "url": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
+    "title": "Weekend Type reissues Central Avenue with a new lowercase and stencil",
     "source": "itsnicethat.com",
     "sourceKind": "web crawl",
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "5fba4a3f62d7e6d9",
-    "url": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
-    "title": "Life is reborn: inside the iconic magazine’s relaunch",
+    "id": "3fdf6df5e40d106e",
+    "url": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+    "title": "Estefan Richter’s geometric experimentations are graphic odes to MetroCards, clocks and missing your cat",
     "source": "itsnicethat.com",
     "sourceKind": "web crawl",
-    "publishedAt": "2026-12-02T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "publishedAt": "2026-12-03T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "671a4699dc7edc6b",
-    "url": "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
-    "title": "A poster and a kiss? Studio Vacarme has a “flirtatious” approach to building visual stories",
+    "id": "71987170f03efaae",
+    "url": "https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226",
+    "title": "Alex Webb’s photographs are a vivid chronicle of our beautifully messy urban life",
     "source": "itsnicethat.com",
     "sourceKind": "web crawl",
-    "publishedAt": "2026-12-02T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
-  },
-  {
-    "id": "3fedeb8c35435d05",
-    "url": "https://www.itsnicethat.com/articles/jack-orton-the-lift-tower-film-project-021226",
-    "title": "This meditative film goes to the heart of one of Britain’s last shoe factories – but don’t mistake it for a ‘heritage doc’",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-12-02T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "publishedAt": "2026-12-03T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
     "id": "c3cc06c133ab5aa6",
@@ -177,7 +168,7 @@
     "source": "smashingmagazine.com",
     "sourceKind": "web crawl",
     "publishedAt": "2026-12-01T10:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
     "id": "0995655a91c2dbc9",
@@ -186,132 +177,114 @@
     "source": "smashingmagazine.com",
     "sourceKind": "web crawl",
     "publishedAt": "2026-11-30T10:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "13eede7805a350c3",
-    "url": "https://www.w3.org/blog/2026/tag-note-explained-self-review-questionnaire",
-    "title": "TAG Note explained: Self-Review Questionnaire: Societal Impact | 2026 | Blog | W3C",
+    "id": "fd799e67cd1fc3f1",
+    "url": "https://www.w3.org/blog/2026/from-brussels-to-geneva-threat-and-harm-modeling-from-digital-credentials-to-agentic-ai",
+    "title": "From Brussels to Geneva: Threat and Harm Modeling from Digital Credentials to Agentic AI | 2026 | Blog | W3C",
     "source": "w3.org",
     "sourceKind": "web crawl",
-    "publishedAt": "2026-11-24T10:05:50.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "publishedAt": "2026-12-03T15:39:00.000Z",
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "0c65b5827655c8c4",
-    "url": "https://developer.mozilla.org/en-US/docs/Web/Accessibility/Guides/Information_for_Web_authors",
-    "title": "Accessibility information for web authors - Accessibility | MDN",
-    "source": "developer.mozilla.org",
+    "id": "c1654fef59b7b0fd",
+    "url": "https://www.w3.org/blog/2026/tag-note-explained-user-agents",
+    "title": "TAG Note explained: User Agents | 2026 | Blog | W3C",
+    "source": "w3.org",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-24T10:49:00.000Z",
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
+  },
+  {
+    "id": "ad5bc128fb288392",
+    "url": "https://x.com/hwchase17/status/2121635683999883577?shem=dsdf,sharefoc,agadiscoversdl,adpsc,,sh/x/discover/m1/4",
+    "title": "Harrison Chase on X: \"Goal Engineering: How to Design Goals\" / X",
+    "source": "x.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-04T01:02:39.745Z",
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
+  },
+  {
+    "id": "937b0a79224bd478",
+    "url": "https://learn.microsoft.com/en-us/agents/design-guidelines/accessibility-inclusion",
+    "title": "Accessibility and inclusion for agent design | Microsoft Learn",
+    "source": "learn.microsoft.com",
     "sourceKind": "web research",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "11caa9a97929275d",
-    "url": "https://www.deque.com/customer-stories/mcpstory",
-    "title": "From 257 hours to 4: How a large media enterprise automated accessibility remediation with the Axe MCP Server - Deque AAI Accessibility Remediation: How Axe MCP Server Reduced Remediation Time by 98% | Deque",
-    "source": "deque.com",
+    "id": "4ca9d41ea8ea2d2f",
+    "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-coding-assistants-on-developers-who-are-visually-impaired/?lang=zh-cn",
+    "title": "The Impact of Generative AI Coding Assistants on Developers Who Are Visually Impaired - Microsoft Research",
+    "source": "microsoft.com",
     "sourceKind": "web research",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "ebf4698bdaff0539",
-    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/Tooling",
-    "title": "Accessibility tooling and assistive technology - Learn web development | MDN",
-    "source": "developer.mozilla.org",
+    "id": "b2ebdfb6e78e4ca2",
+    "url": "https://www.microsoft.com/en-us/research/publication/programmers-who-use-screen-readers-in-the-vibe-coding-era-adaptation-empowerment-and-new-accessibility-landscape/?lang=zh-cn",
+    "title": "Programmers Who Use Screen Readers in the Vibe Coding Era: Adaptation, Empowerment, and New Accessibility Landscape - Microsoft Research",
+    "source": "microsoft.com",
     "sourceKind": "web research",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "4d2b5e2028ef6fb9",
-    "url": "https://arxiv.org/abs/2601.22759",
-    "title": "[2601.22759] Qualitative Evaluation of LLM-Designed GUI",
-    "source": "arxiv.org",
-    "sourceKind": "web research",
-    "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
-  },
-  {
-    "id": "eb67cd1432c00f58",
-    "url": "https://github.com/donttellmeyourstory/figma-accessibility-review",
-    "title": "GitHub - donttellmeyourstory/figma-accessibility-review: AI agent skill for reviewing Figma designs for accessibility: 32 checks, evidence-based reports, and actionable tasks for developers and QA. · GitHub",
+    "id": "50cd91f82733177e",
+    "url": "https://github.com/mgifford/ACCESSIBILITY.md/blob/main/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md",
+    "title": "ACCESSIBILITY.md/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md at main · mgifford/ACCESSIBILITY.md · GitHub",
     "source": "github.com",
     "sourceKind": "web research",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "adfad8f54d431e9c",
-    "url": "https://github.com/ecogetaway/oss-accessibility-inclusion",
-    "title": "GitHub - ecogetaway/oss-accessibility-inclusion: Investigating how accessibility contributions to open source are reviewed in practice — case studies, review rubric, and reusable a11y contribution templates. · GitHub",
-    "source": "github.com",
+    "id": "81e6191740284eca",
+    "url": "https://www.w3.org/events/meetings/9078a773-7154-4c1f-8819-3d869b1f5766",
+    "title": "Web Accessibility Evaluation Using AI agents | W3C",
+    "source": "w3.org",
     "sourceKind": "web research",
     "publishedAt": null,
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "78ced697c1bf9e89",
-    "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
-    "title": "Saint-Urbain remixes nostalgia for food influencer Mike Chau’s family pizza joint",
+    "id": "cf69115d68c9a903",
+    "url": "https://www.itsnicethat.com/articles/stocksy-existential-grammar-trend-report-creative-industry-sponsored-content-021226",
+    "title": "More than a trend report – Stocksy’s Existential Grammar explores how images work",
     "source": "itsnicethat.com",
     "sourceKind": "web crawl",
-    "publishedAt": "2026-12-01T10:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "publishedAt": "2026-12-02T12:00:00.000Z",
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "608d6bfadec9320a",
-    "url": "https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226",
-    "title": "How can brands authentically invest in creativity? WePresent shares its wisdom through six projects",
+    "id": "5fba4a3f62d7e6d9",
+    "url": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
+    "title": "Life is reborn: inside the iconic magazine’s relaunch",
     "source": "itsnicethat.com",
     "sourceKind": "web crawl",
-    "publishedAt": "2026-12-01T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "publishedAt": "2026-12-02T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "0349379af4d7e363",
-    "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-301126",
-    "title": "“Great work and great balance is possible, but not in every studio.”",
+    "id": "671a4699dc7edc6b",
+    "url": "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
+    "title": "A poster and a kiss? Studio Vacarme has a “flirtatious” approach to building visual stories",
     "source": "itsnicethat.com",
     "sourceKind": "web crawl",
-    "publishedAt": "2026-11-30T10:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "publishedAt": "2026-12-02T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   },
   {
-    "id": "7b1b1bb2858ebd86",
-    "url": "https://www.itsnicethat.com/articles/pov-finance-brands-need-creativity-to-earn-our-trust-creative-industry-301126",
-    "title": "Finance brands are using creative ingenuity to earn our trust, and a bigger share of our wallets",
+    "id": "3fedeb8c35435d05",
+    "url": "https://www.itsnicethat.com/articles/jack-orton-the-lift-tower-film-project-021226",
+    "title": "This meditative film goes to the heart of one of Britain’s last shoe factories – but don’t mistake it for a ‘heritage doc’",
     "source": "itsnicethat.com",
     "sourceKind": "web crawl",
-    "publishedAt": "2026-11-30T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
-  },
-  {
-    "id": "2801bc825224e790",
-    "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
-    "title": "Fluoro©’s bold refresh of Young Barbican demystifies the brutalist staple and brings audiences closer to culture",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-11-30T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
-  },
-  {
-    "id": "319a969e89a6c205",
-    "url": "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
-    "title": "150 years of Iranian graphic design history documented and questioned in one book",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-11-30T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
-  },
-  {
-    "id": "7dbd81930a66784a",
-    "url": "https://www.itsnicethat.com/articles/jacob-hulmston-martin-uhrecky-the-soulbreaker-codex-graphic-design-publication-project-261126",
-    "title": "This illustrated A.G. Cook book is a multi-media manual that embodies PC Music",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-11-26T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-02T21:29:26.143Z"
+    "publishedAt": "2026-12-02T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-04T01:02:37.936Z"
   }
 ]
