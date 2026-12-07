@@ -1,68 +1,71 @@
 {
-  "date": "2026-11-16",
+  "date": "2026-12-07",
   "changes": [
     {
       "kind": "changed",
-      "id": "auto-3f42ae6014de",
-      "title": "Framesmith uses a visual canvas and quality gate for UI design",
-      "url": "https://github.com/vicmaster/framesmith",
+      "id": "13",
+      "title": "Canva MCP",
+      "url": "https://www.canva.dev/docs/apps/mcp/",
       "fields": [
         {
-          "field": "recommendation",
-          "before": "Source-reviewed; not yet team-tested. Try it on one design iteration that needs a quality gate, then compare the canvas output with your current review criteria.",
-          "after": "Try it on one design iteration that needs a quality gate, then compare the canvas output with your current review criteria."
+          "field": "description",
+          "before": "Canva’s remote MCP now exposes design creation and editing, asset and brand management, library search, export, and commenting through AI assistants.",
+          "after": "Canva provides a remote MCP server for AI assistants, and the docs now state it exposes design creation, editing, asset and brand management, library search, export, and commenting through MCP-compatible tools."
         }
       ],
-      "evidence": "navigation Code Issues Pull requests Actions Projects Security and quality Insights More items framesmith Public Notifications You must be signed in to change notification settings Fork 0 ( 0 ) Star 16 ( 16 ) You must be signed in to star a repository About Open-source MCP server that turns your AI coding agent into a UI designer: a visual canvas,"
+      "evidence": "to Canva&#x27;s design capabilities through natural language, directly from the AI tools they already use. What&#x27;s MCP? The Model Context Protocol (MCP) ⁠ (opens in a new tab or window) is a standardized interface that allows AI agents to interact with data sources and tools. Canva provides a remote MCP server that gives your AI assistant"
     },
     {
       "kind": "changed",
-      "id": "auto-6dde13718e5b",
-      "title": "RasanAI is a guided video direction skill with staged approvals",
-      "url": "https://github.com/Sibhimanyu/rasanai",
+      "id": "21",
+      "title": "Framer Skills",
+      "url": "https://www.framer.com/updates/skills",
       "fields": [
         {
-          "field": "recommendation",
-          "before": "Source-reviewed; not yet team-tested. Try it on one short launch film brief first, then validate the story, look, and timing before a larger motion project.",
-          "after": "Try it on one short launch film brief first, then validate the story, look, and timing before a larger motion project."
+          "field": "description",
+          "before": "Project-level instructions for the Framer agent covering design systems, writing style, and CMS workflows. Skills can reference project pages, components, and styles and travel with a remix.",
+          "after": "Framer now lets you save reusable project skills for design systems, writing style, or CMS workflow, and reference project pages, components, and styles while keeping control on the canvas."
         }
       ],
-      "evidence": "Apple Silicon, macOS 14+). A free community beta; the agent skill below works without it. Website: https://sibhimanyu.github.io/rasanai/ Five calls, and you see your film at every one You say /rasanai make a 45s launch film for tally.app . A Director's Console opens in your browser: a dark review room that shows what Claude is doing, live, and"
+      "evidence": "CMS workflow and reuse them across tasks. Reference @pages , @components , and @styles in your project to help the agent follow your design direction, while you keep control of the result on the canvas. To get started, use /skills to ask the agent to create or update a skill. After a conversation where you’ve refined a page or a piece of copy, ask"
     },
     {
-      "kind": "new",
-      "id": "auto-242fbea95694",
-      "title": "agent-skills-guide",
-      "url": "https://github.com/kaydenplayZ/agent-skills-guide",
-      "entry": {
-        "id": "auto-242fbea95694",
-        "title": "agent-skills-guide",
-        "type": "Skill",
-        "categories": [
-          "UI",
-          "UX",
-          "Process"
-        ],
-        "practices": [
-          "Drafting",
-          "UI sketches",
-          "Review"
-        ],
-        "description": "A general guide for creating custom agent skills, with examples, templates, and step-by-step instructions.",
-        "recommendation": "Source-reviewed; not yet team-tested. Use it to draft one small skill outline, then verify the template and workflow fit before building a broader skill library.",
-        "access": "Free to use",
-        "setup": "Not stated; download and install from the listed release",
-        "verdict": "Watching",
-        "confidence": "Medium",
-        "reviewed": "16 Nov 2026",
-        "source": "github.com",
-        "url": "https://github.com/kaydenplayZ/agent-skills-guide"
-      },
-      "evidence": "Windows 10+, macOS 10.13+, or any Linux distribution (Debian-based is preferred). Memory: At least 4 GB of RAM. Disk Space: A minimum of 100 MB of free disk space for installation. Internet Connection: Required for initial setup and updates. 🛠️ Features The agent-skills-guide offers: Step-by-Step Tutorials: Easy-to-follow guides on building"
+      "kind": "changed",
+      "id": "05",
+      "title": "Scroll Craft",
+      "url": "https://github.com/nateherkai/scroll-craft",
+      "fields": [
+        {
+          "field": "description",
+          "before": "A skill for planning and refining scroll-driven experiences, including pacing, transitions, and implementation choices.",
+          "after": "A skill for planning and refining scroll-driven experiences, including pacing, transitions, and implementation choices, with worked examples and a production workflow."
+        }
+      ],
+      "evidence": "websites: AI Automation Society, PERKFORM, Glaido, Herkules Advisory, Serein, FORME, Pelagic, NOEMA, OFFGRID, and Afterhours. See the worked examples in motion A 50-second walkthrough of several approved sites, showing their layered heroes, pointer response, and scroll transitions. website-examples.mp4 Plan independent depth planes, contact"
+    },
+    {
+      "kind": "changed",
+      "id": "18",
+      "title": "Dembrandt",
+      "url": "https://github.com/dembrandt/dembrandt",
+      "fields": [
+        {
+          "field": "description",
+          "before": "This MCP and CLI extracts colors, typography, spacing, borders, shadows, motion, components, breakpoints, and WCAG contrast findings from live websites.",
+          "after": "This MCP and CLI extracts design tokens from live websites, including colors, typography, spacing, borders, shadows, motion, components, breakpoints, and WCAG contrast findings."
+        },
+        {
+          "field": "setup",
+          "before": "Node.js 18+ and browser installation",
+          "after": "Node.js 20+ and browser installation"
+        }
+      ],
+      "evidence": "navigation README Code of conduct Contributing MIT license Security More items Dembrandt. Extract any website's design system in one command. Enforce it in CI. Logo, colors, typography, spacing, borders, shadows, motion, components. W3C design tokens in seconds. Install npm install -g dembrandt dembrandt dembrandt.com The first run downloads the"
     }
   ],
   "warnings": [
     "Could not verify source: Figma Motion",
+    "Could not verify source: mossaique",
     "Could not verify source: awesome-ai-agent-skills"
   ]
 }

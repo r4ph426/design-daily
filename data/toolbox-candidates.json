@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16T11:58:00.188Z",
+  "generatedAt": "2026-12-07T14:06:01.633Z",
   "editorialStatus": "Candidate queue only. Review in Codex before adding to the published toolbox.",
   "practices": [
     "Taste",
@@ -24,10 +24,8 @@
   "monitoredSources": [
     {
       "url": "https://www.figma.com/release-notes/",
-      "status": "Available",
-      "finalUrl": "https://www.figma.com/release-notes/",
-      "title": "Figma product news and release notes",
-      "description": "Keep up-to-date with release notes and software updates for all Figma related products."
+      "status": "Check failed",
+      "error": "Source exceeds the response size limit."
     },
     {
       "url": "https://developers.figma.com/docs/figma-mcp-server/",
@@ -110,8 +108,8 @@
       "url": "https://www.raylight.app/",
       "status": "Available",
       "finalUrl": "https://www.raylight.app/",
-      "title": "Raylight: The 3D motion design canvas for humans and AI",
-      "description": "A 3D canvas as good as Figma, built for motion design. Make launch videos and product demos yourself, or let Claude, ChatGPT or Cursor work on the same canvas."
+      "title": "Raylight: Design your product. Make its launch video.",
+      "description": "Raylight is one tool for product design and motion. Design real screens, prototype them, then make the launch video from the same file."
     },
     {
       "url": "https://geometric-art.com/en/pro",
@@ -157,46 +155,6 @@
     }
   ],
   "candidates": [
-    {
-      "id": "github:kaydenplayZ/agent-skills-guide",
-      "name": "agent-skills-guide",
-      "fullName": "kaydenplayZ/agent-skills-guide",
-      "description": "🤖 Create and enhance Agent Skills with this guide, drawing from official sources and community insights for effective project implementation.",
-      "url": "https://github.com/kaydenplayZ/agent-skills-guide",
-      "source": "GitHub search",
-      "discoveredThrough": "Designer skills",
-      "topics": [
-        "agent-development-kit",
-        "agent-framework",
-        "agentic-ai",
-        "agentic-workflow",
-        "agentskills",
-        "ai-agent",
-        "ai-agent-tools",
-        "ai-agents",
-        "claude",
-        "claude-code",
-        "claude-code-communication",
-        "claude-code-guide",
-        "claude-commands",
-        "claude-desktop",
-        "claude-skills",
-        "claude-skills-creator",
-        "code",
-        "skills",
-        "skills-system",
-        "vscode-extension"
-      ],
-      "stars": 0,
-      "updatedAt": "2026-10-12T09:40:22Z",
-      "suggestedType": "Skill",
-      "suggestedPractices": [
-        "Flows",
-        "Drafting"
-      ],
-      "relevanceScore": 54,
-      "editorialStatus": "Needs review"
-    },
     {
       "id": "github:selfishprimate/mossaique",
       "name": "mossaique",
@@ -351,6 +309,47 @@
       "editorialStatus": "Needs review"
     },
     {
+      "id": "github:LibreChat-AI/LibreChat",
+      "name": "LibreChat",
+      "fullName": "LibreChat-AI/LibreChat",
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "source": "GitHub search",
+      "discoveredThrough": "Interface review",
+      "topics": [
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "artificial-intelligence",
+        "claude",
+        "deepseek",
+        "gemini",
+        "generative-ai",
+        "librechat",
+        "llm",
+        "llm-ui",
+        "mcp",
+        "mcp-client",
+        "multi-agent",
+        "ollama",
+        "openai",
+        "rag",
+        "self-hosted",
+        "skills"
+      ],
+      "stars": 47920,
+      "updatedAt": "2026-12-07T14:03:51Z",
+      "suggestedType": "MCP",
+      "suggestedPractices": [
+        "UI sketches",
+        "Drafting",
+        "Creative exploration"
+      ],
+      "relevanceScore": 33,
+      "editorialStatus": "Needs review"
+    },
+    {
       "id": "github:the911fund/skill-of-skills",
       "name": "skill-of-skills",
       "fullName": "the911fund/skill-of-skills",
@@ -374,8 +373,8 @@
         "plugins",
         "skills"
       ],
-      "stars": 84,
-      "updatedAt": "2026-11-12T16:25:09Z",
+      "stars": 91,
+      "updatedAt": "2026-12-02T13:07:20Z",
       "suggestedType": "MCP",
       "suggestedPractices": [
         "Review",
@@ -936,11 +935,46 @@
         "ux"
       ],
       "stars": 2,
-      "updatedAt": "2026-11-02T11:23:55Z",
+      "updatedAt": "2026-12-05T13:28:24Z",
       "suggestedType": "Skill",
       "suggestedPractices": [
         "Taste",
         "UI sketches",
+        "Drafting"
+      ],
+      "relevanceScore": 24,
+      "editorialStatus": "Needs review"
+    },
+    {
+      "id": "github:pharn-dev/pharn-oss",
+      "name": "pharn-oss",
+      "fullName": "pharn-dev/pharn-oss",
+      "description": "Get features shipped right with Claude Code: <real stages joined with →>. Every step stays in Git, so you can check what was done when someone asks.",
+      "url": "https://github.com/pharn-dev/pharn-oss",
+      "source": "GitHub search",
+      "discoveredThrough": "Designer skills",
+      "topics": [
+        "agentic-coding",
+        "agentic-skill-",
+        "agentic-skills",
+        "agentic-workflow",
+        "ai-developer-tools",
+        "ai-development",
+        "ai-development-tools",
+        "ai-native",
+        "audit",
+        "claude-code",
+        "developer-tool",
+        "developer-tools",
+        "developer-tools-ai-agent",
+        "methodology"
+      ],
+      "stars": 1,
+      "updatedAt": "2026-11-12T16:28:22Z",
+      "suggestedType": "Skill",
+      "suggestedPractices": [
+        "Flows",
+        "Review",
         "Drafting"
       ],
       "relevanceScore": 24,
@@ -1031,8 +1065,8 @@
         "tmux",
         "typescript"
       ],
-      "stars": 5737,
-      "updatedAt": "2026-10-07T21:29:03Z",
+      "stars": 9053,
+      "updatedAt": "2026-12-07T13:55:19Z",
       "suggestedType": "Skill",
       "suggestedPractices": [
         "Drafting"
@@ -1303,6 +1337,46 @@
       "editorialStatus": "Needs review"
     },
     {
+      "id": "github:heygen-com/hyperframes",
+      "name": "hyperframes",
+      "fullName": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source": "GitHub search",
+      "discoveredThrough": "Taste and art direction",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg",
+        "gsap",
+        "html",
+        "html-to-video",
+        "mcp",
+        "motion-graphics",
+        "puppeteer",
+        "remotion-alternative",
+        "rendering",
+        "typescript",
+        "video-editing",
+        "video-editor",
+        "video-generation"
+      ],
+      "stars": 96937,
+      "updatedAt": "2026-12-07T14:03:31Z",
+      "suggestedType": "MCP",
+      "suggestedPractices": [
+        "Drafting",
+        "Creative exploration"
+      ],
+      "relevanceScore": 18,
+      "editorialStatus": "Needs review"
+    },
+    {
       "id": "github:bulutarkan/mac-mcp",
       "name": "mac-mcp",
       "fullName": "bulutarkan/mac-mcp",
@@ -1438,87 +1512,55 @@
       "editorialStatus": "Needs review"
     },
     {
-      "id": "github:jthorare/agentic-workflow",
-      "name": "agentic-workflow",
-      "fullName": "jthorare/agentic-workflow",
-      "description": "Portable Claude Code workflow toolkit: skills, config, repo bootstrapper, and MCP bridge for multi-agent communication",
-      "url": "https://github.com/jthorare/agentic-workflow",
+      "id": "github:geekma/dev-standards-bootstrap",
+      "name": "dev-standards-bootstrap",
+      "fullName": "geekma/dev-standards-bootstrap",
+      "description": "一键为任意代码仓库注入 AI Agent 开发治理与质量门禁体系（五道门禁 + 风险分级 + Agent 独立性 + RTVM 追踪矩阵）| One-command AI agent development governance: 5 quality gates, risk classification, agent independence, traceability matrix",
+      "url": "https://github.com/geekma/dev-standards-bootstrap",
       "source": "GitHub search",
       "discoveredThrough": "Design MCPs",
-      "topics": [],
-      "stars": 1,
-      "updatedAt": "2026-10-26T09:17:11Z",
-      "suggestedType": "MCP",
-      "suggestedPractices": [
-        "Flows",
-        "Drafting"
-      ],
-      "relevanceScore": 18,
-      "editorialStatus": "Needs review"
-    },
-    {
-      "id": "github:igs-paddyyang-tw/ark-agent-skills",
-      "name": "ark-agent-skills",
-      "fullName": "igs-paddyyang-tw/ark-agent-skills",
-      "description": "Ark Agent 知識圖書館的館藏庫 — 把「知識×腳本×助理樣板」做成全隊可複用的 Skill 資產：一個人做過的工作沉澱成 Skill，下一個人直接借用。含建 agent 與跑任務的完整工具鏈。",
-      "url": "https://github.com/igs-paddyyang-tw/ark-agent-skills",
-      "source": "GitHub search",
-      "discoveredThrough": "Designer skills",
-      "topics": [],
-      "stars": 1,
-      "updatedAt": "2026-10-19T08:02:54Z",
-      "suggestedType": "Skill",
-      "suggestedPractices": [
-        "Creative exploration"
-      ],
-      "relevanceScore": 18,
-      "editorialStatus": "Needs review"
-    },
-    {
-      "id": "github:davidvictor/metamodern-skills",
-      "name": "metamodern-skills",
-      "fullName": "davidvictor/metamodern-skills",
-      "description": "Practical agent skills for prompting, writing, brand development, project work, and engineering. Install individually in Codex and Claude Code.",
-      "url": "https://github.com/davidvictor/metamodern-skills",
-      "source": "GitHub search",
-      "discoveredThrough": "Creative tooling",
       "topics": [
-        "agent-skills",
+        "agents-md",
+        "ai-agent",
+        "ai-coding",
+        "change-management",
         "claude-code",
+        "code-review",
         "codex",
-        "design",
-        "developer-tools",
-        "prompting"
+        "cursor",
+        "development-standards",
+        "governance",
+        "quality-gates",
+        "software-engineering",
+        "tdd",
+        "traceability",
+        "windsurf"
       ],
-      "stars": 1,
-      "updatedAt": "2026-10-07T21:29:46Z",
-      "suggestedType": "Skill",
+      "stars": 2,
+      "updatedAt": "2026-11-05T04:41:04Z",
+      "suggestedType": "Agent",
       "suggestedPractices": [
+        "Review",
         "Drafting"
       ],
       "relevanceScore": 18,
       "editorialStatus": "Needs review"
     },
     {
-      "id": "github:sincekmori/asana-gate",
-      "name": "asana-gate",
-      "fullName": "sincekmori/asana-gate",
-      "description": "A declarative access-control policy in front of the Asana REST API, served to AI agents over MCP",
-      "url": "https://github.com/sincekmori/asana-gate",
+      "id": "github:MAHDTech/agent-skills",
+      "name": "agent-skills",
+      "fullName": "MAHDTech/agent-skills",
+      "description": "Working on my skill issues",
+      "url": "https://github.com/MAHDTech/agent-skills",
       "source": "GitHub search",
-      "discoveredThrough": "Designer skills",
+      "discoveredThrough": "Design MCPs",
       "topics": [
-        "access-control",
         "agent-skills",
-        "asana",
-        "asana-api",
-        "mcp",
-        "mcp-server",
-        "policy"
+        "ai-agents"
       ],
-      "stars": 0,
-      "updatedAt": "2026-11-12T05:48:13Z",
-      "suggestedType": "MCP",
+      "stars": 1,
+      "updatedAt": "2026-11-25T09:33:18Z",
+      "suggestedType": "Skill",
       "suggestedPractices": [
         "Creative exploration"
       ],

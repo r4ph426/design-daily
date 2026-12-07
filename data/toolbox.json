@@ -1,16 +1,6 @@
 {
-  "weekLabel": "Last 7 days · 10 Nov 2026 – 16 Nov 2026",
-  "weeklySignals": [
-    {
-      "title": "agent-skills-guide",
-      "verdict": "Watching",
-      "summary": "Source-reviewed; not yet team-tested. Use it to draft one small skill outline, then verify the template and workflow fit before building a broader skill library.",
-      "source": "github.com",
-      "url": "https://github.com/kaydenplayZ/agent-skills-guide",
-      "foundOn": "2026-11-16",
-      "id": "01"
-    }
-  ],
+  "weekLabel": "Last 7 days · 1 Dec 2026 – 7 Dec 2026",
+  "weeklySignals": [],
   "tools": [
     {
       "id": "01",
@@ -118,10 +108,10 @@
         "Creative exploration",
         "Review"
       ],
-      "description": "A skill for planning and refining scroll-driven experiences, including pacing, transitions, and implementation choices.",
+      "description": "A skill for planning and refining scroll-driven experiences, including pacing, transitions, and implementation choices, with worked examples and a production workflow.",
       "verdict": "Worth trying",
       "confidence": "Medium",
-      "reviewed": "12 Oct 2026",
+      "reviewed": "7 Dec 2026",
       "source": "github.com/nateherkai/scroll-craft",
       "url": "https://github.com/nateherkai/scroll-craft",
       "access": "Open source",
@@ -304,10 +294,10 @@
         "Creative exploration",
         "Review"
       ],
-      "description": "Canva’s remote MCP now exposes design creation and editing, asset and brand management, library search, export, and commenting through AI assistants.",
+      "description": "Canva provides a remote MCP server for AI assistants, and the docs now state it exposes design creation, editing, asset and brand management, library search, export, and commenting through MCP-compatible tools.",
       "verdict": "Worth trying",
       "confidence": "High",
-      "reviewed": "9 Nov 2026",
+      "reviewed": "7 Dec 2026",
       "source": "canva.dev/docs/apps/mcp",
       "url": "https://www.canva.dev/docs/apps/mcp/",
       "access": "Canva account",
@@ -425,14 +415,14 @@
         "Review",
         "Pattern research"
       ],
-      "description": "This MCP and CLI extracts colors, typography, spacing, borders, shadows, motion, components, breakpoints, and WCAG contrast findings from live websites.",
+      "description": "This MCP and CLI extracts design tokens from live websites, including colors, typography, spacing, borders, shadows, motion, components, breakpoints, and WCAG contrast findings.",
       "verdict": "Worth trying",
       "confidence": "Medium",
-      "reviewed": "2 Nov 2026",
+      "reviewed": "7 Dec 2026",
       "source": "github.com/dembrandt/dembrandt",
       "url": "https://github.com/dembrandt/dembrandt",
       "access": "Open source",
-      "setup": "Node.js 18+ and browser installation",
+      "setup": "Node.js 20+ and browser installation",
       "recommendation": "Run it against a few reference sites to compare tokens and accessibility findings before using them as evidence."
     },
     {
@@ -493,10 +483,10 @@
         "UI sketches",
         "Review"
       ],
-      "description": "Project-level instructions for the Framer agent covering design systems, writing style, and CMS workflows. Skills can reference project pages, components, and styles and travel with a remix.",
+      "description": "Framer now lets you save reusable project skills for design systems, writing style, or CMS workflow, and reference project pages, components, and styles while keeping control on the canvas.",
       "verdict": "Worth trying",
       "confidence": "Medium",
-      "reviewed": "12 Oct 2026",
+      "reviewed": "7 Dec 2026",
       "source": "framer.com/updates/skills",
       "url": "https://www.framer.com/updates/skills",
       "access": "Framer project and agent access",
