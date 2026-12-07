@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 2,
+  "cadence": "weekly",
+  "weekStart": "2026-11-30",
+  "weekEnd": "2026-12-04",
+  "date": "2026-11-30",
+  "editionNumber": "037",
+  "displayDate": "Week of 2026-11-30",
+  "headline": "**Accessibility** checks still lag AI speed, but workflow discipline helps",
+  "summary": "This week strengthens the view that faster AI-assisted design and build work is outrunning validation, especially where accessibility depends on human judgment. At the same time, the sources point to a clearer operating model: move checks earlier, make ownership explicit, and keep review human where automation cannot settle the question.",
+  "questions": [
+    {
+      "id": "21",
+      "threadId": "2026-11-23:are-accessibility-checks-keeping-up-with-faster-ai-assisted-desi",
+      "slug": "are-accessibility-checks-keeping-up-with-faster-ai-assisted-desi",
+      "category": "UX",
+      "tags": [
+        "UX",
+        "Process"
+      ],
+      "aiLens": true,
+      "editorialTitle": "Is **accessibility** keeping pace?",
+      "question": "Are accessibility checks keeping up with faster AI-assisted design and build work?",
+      "answer": "Not yet. New evidence strengthens the gap: a large accessibility report shows WCAG failures rising again, while an empirical study found accessible output does not reliably emerge from vibe coding and can introduce new functional issues. W3C still says some checks cannot be automated, so the practical response is to push accessibility judgment into handoffs, pull requests, CI, and review rather than treating it as a late QA gate. The tradeoff is more coordination and manual oversight, but the alternative is shipping faster with less reliable accessibility.",
+      "why": "I should assume AI speed increases accessibility risk unless I move checks earlier and protect time for review.",
+      "uncertainty": "What remains unknown is how widely these practices are being adopted and whether they measurably reduce regressions at scale. I would change this if future evidence showed AI-assisted workflows producing accessible output reliably without extra human review.",
+      "counts": {
+        "total": 7,
+        "web": 7,
+        "newsletters": 0
+      },
+      "publisherCount": 6,
+      "firstSeen": "2026-11-23",
+      "lastUpdatedAt": "2026-12-04T14:51:24.431Z",
+      "signals": [
+        {
+          "source": "webaim.org",
+          "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-27T08:21:46.513Z",
+          "sourceId": "3e8747e21783900c",
+          "url": "https://webaim.org/projects/million/?lang=en",
+          "happened": "WebAIM reported that 9% of home pages had detected WCAG 2 failures, up from 2025 and reversing six years of small improvements.",
+          "changes": "That suggests accessibility outcomes are still worsening even as digital production accelerates.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "9% of home pages had detected WCAG 2 failures."
+        },
+        {
+          "source": "arxiv.org",
+          "title": "[2611.29822] Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-27T08:21:46.513Z",
+          "sourceId": "35a5566173bb57eb",
+          "url": "https://arxiv.org/abs/2611.29822",
+          "happened": "A study of 90 AI-generated websites found accessibility does not reliably emerge from vibe coding.",
+          "changes": "That directly challenges any assumption that agentic generation will produce accessible output by default.",
+          "verdict": "Must read",
+          "role": "Challenges",
+          "evidence": "Our findings show that accessibility does not reliably emerge from vibe coding, and agentic interventions can both improve some accessibility issues and introduce new functional ones."
+        },
+        {
+          "source": "w3.org",
+          "title": "Selecting Web Accessibility Evaluation Tools | Web Accessibility Initiative (WAI) | W3C",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-27T08:21:46.513Z",
+          "sourceId": "cf003fd37598ef04",
+          "url": "https://www.w3.org/WAI/test-evaluate/tools/selecting",
+          "happened": "W3C says some accessibility checks cannot be automated and require manual intervention.",
+          "changes": "That keeps human judgment in the loop for the parts automation cannot settle.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Some accessibility checks just cannot be automated and require manual intervention."
+        },
+        {
+          "source": "smashingmagazine.com",
+          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
+          "kind": "Web",
+          "timing": "2026-11-17",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
+          "sourceId": "8f0d80b2c196b8b0",
+          "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
+          "happened": "Smashing described a workflow where accessibility checks and judgment are embedded into handoffs, pull requests, and review.",
+          "changes": "That gives a concrete operating model for moving validation earlier without adding new ceremony.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "Build The Judgment Calls Into Your Workflow As AI takes on more work, people need to stay involved at three points: finding issues, fixing them, and documenting the evidence."
+        },
+        {
+          "source": "github.com",
+          "title": "ACCESSIBILITY.md/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md at main · mgifford/ACCESSIBILITY.md · GitHub",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-04T01:02:37.936Z",
+          "sourceId": "50cd91f82733177e",
+          "url": "https://github.com/mgifford/ACCESSIBILITY.md/blob/main/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md",
+          "happened": "A CI accessibility guide says continuous integration can prevent known regressions, but cannot establish WCAG conformance by itself.",
+          "changes": "That sharpens the limit of automation and supports using CI as one layer, not the whole answer.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Continuous integration can prevent known accessibility regressions, preserve tested semantics, and produce evidence for human review."
+        },
+        {
+          "source": "mhclgdigital.blog.gov.uk",
+          "title": "Building Local Transcribe for local government – MHCLG Digital",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
+          "sourceId": "3c430a3a345c914e",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/07/23/building-local-transcribe-for-local-government",
+          "happened": "MHCLG said its Local Transcribe service will run continuous automated evaluations for accuracy, summarization quality, and bias.",
+          "changes": "That is a concrete example of validation being built into an AI product from the start.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "We will run continuous automated evaluations on transcription accuracy, summarisation quality, and bias across protected characteristics, to ensure the draft is reliable."
+        },
+        {
+          "source": "webaim.org",
+          "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-26T08:10:29.403Z",
+          "sourceId": "9d40c7a9e46c54d0",
+          "url": "https://webaim.org/projects/million/?directory=true",
+          "happened": "WebAIM reported that the share of home pages with detected WCAG failures rose again in 2026, reversing prior gains.",
+          "changes": "That suggests faster production can still correlate with worse accessibility outcomes.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "8% in 2025&mdash;reversing a trend of small improvements each of the previous 6 years."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-11-23T07:30:17.230Z",
+          "kind": "New",
+          "reason": "This adds a substantive question about the practical consequence of AI speed on accessibility quality, supported by a primary study and workflow guidance.",
+          "before": null,
+          "after": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
+          "sourceIds": [
+            "8f0d80b2c196b8b0",
+            "3c430a3a345c914e"
+          ]
+        },
+        {
+          "at": "2026-11-26T08:10:29.403Z",
+          "kind": "Evidence added",
+          "reason": "This week’s sources strengthened the same conclusion with fresh report data and more concrete workflow examples, which matters because it confirms the issue is operational, not just rhetorical.",
+          "before": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
+          "after": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
+          "sourceIds": [
+            "8f0d80b2c196b8b0",
+            "9d40c7a9e46c54d0",
+            "3c430a3a345c914e"
+          ]
+        },
+        {
+          "at": "2026-11-27T08:21:46.513Z",
+          "kind": "Evidence added",
+          "reason": "New primary and secondary sources reinforced the same workflow gap, which matters because it confirms the issue is operational rather than anecdotal.",
+          "before": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
+          "after": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
+          "sourceIds": [
+            "cf003fd37598ef04",
+            "3e8747e21783900c",
+            "35a5566173bb57eb",
+            "8f0d80b2c196b8b0",
+            "9d40c7a9e46c54d0",
+            "3c430a3a345c914e"
+          ]
+        },
+        {
+          "at": "2026-12-04T14:51:24.431Z",
+          "kind": "Answer revised",
+          "reason": "The new sources add stronger empirical evidence that speed gains are still outpacing validation, which makes the operational recommendation more urgent for my workflow.",
+          "before": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
+          "after": "Not yet. New evidence strengthens the gap: a large accessibility report shows WCAG failures rising again, while an empirical study found accessible output does not reliably emerge from vibe coding and can introduce new functional issues. W3C still says some checks cannot be automated, so the practical response is to push accessibility judgment into handoffs, pull requests, CI, and review rather than treating it as a late QA gate. The tradeoff is more coordination and manual oversight, but the alternative is shipping faster with less reliable accessibility.",
+          "sourceIds": [
+            "3e8747e21783900c",
+            "35a5566173bb57eb",
+            "cf003fd37598ef04",
+            "8f0d80b2c196b8b0",
+            "50cd91f82733177e",
+            "3c430a3a345c914e",
+            "9d40c7a9e46c54d0"
+          ]
+        }
+      ]
+    }
+  ],
+  "retiredQuestions": [
+    {
+      "id": "17",
+      "threadId": "2026-11-16:are-cross-team-handoffs-and-ownership-boundaries-more-clearly-de",
+      "slug": "are-cross-team-handoffs-and-ownership-boundaries-more-clearly-de",
+      "category": "Process",
+      "tags": [
+        "Process"
+      ],
+      "aiLens": false,
+      "editorialTitle": "Do handoffs feel more deliberate now?",
+      "question": "Are cross-team handoffs and ownership boundaries more clearly defined than before?",
+      "answer": "Yes, the process appears more deliberate, with clearer ownership and fewer ambiguous transitions.",
+      "why": "Process notes indicate better definition of who owns what and when decisions are made.",
+      "uncertainty": "Low to moderate: this is supported by multiple operational signals.",
+      "counts": {
+        "total": 4,
+        "web": 4,
+        "newsletters": 0
+      },
+      "publisherCount": 4,
+      "firstSeen": "2026-11-20",
+      "lastUpdatedAt": "2026-11-25T08:26:12.231Z",
+      "signals": [
+        {
+          "source": "linkedin.com",
+          "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+          "kind": "Web",
+          "timing": "2026-12-04",
+          "publishedAt": "2026-12-04T01:02:39.482Z",
+          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
+          "sourceId": "f50f9f1c892580a6",
+          "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
+          "happened": "Babbel said the hard part of moving design into the repo was the operating model, not the tooling.",
+          "changes": "That suggests ownership boundaries matter more than the software itself.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "The hard part was the operating model."
+        },
+        {
+          "source": "developers.figma.com",
+          "title": "Write to canvas | Developer Docs",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-24T09:49:49.118Z",
+          "sourceId": "3e2e4c685d6bbf13",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/write-to-canvas",
+          "happened": "Figma’s MCP docs say output is beta quality and needs manual review and cleanup.",
+          "changes": "That adds a concrete review requirement to the repo-based workflow.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Output may need manual review and cleanup."
+        },
+        {
+          "source": "gds.blog.gov.uk",
+          "title": "Update from the GDS Responsible AI Advisory Panel – Government Digital Service",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-20T07:08:26.377Z",
+          "sourceId": "97519e78d1e3c682",
+          "url": "https://gds.blog.gov.uk/2026/06/18/update-from-the-gds-responsible-ai-advisory-panel",
+          "happened": "Ownership was clarified in recent workflow updates.",
+          "changes": "Fewer unclear handoffs were reported.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "The panel is already beginning to engage with government AI projects, offering early advice and challenge."
+        },
+        {
+          "source": "smashingmagazine.com",
+          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
+          "kind": "Web",
+          "timing": "2026-11-17",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
+          "sourceId": "8f0d80b2c196b8b0",
+          "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
+          "happened": "Smashing said teams improve accessibility by deciding in advance who owns each check.",
+          "changes": "That sharpens the handoff question into explicit role assignment.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "” When teams decide, in advance, who is responsible for each check, they create the clarity and communication that our data shows sets the organizations improving accessibility apart from those stuck fighting ever-growin"
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-11-20T07:08:26.377Z",
+          "kind": "New",
+          "reason": "New question from process-related feedback.",
+          "before": null,
+          "after": "Yes, the process appears more deliberate, with clearer ownership and fewer ambiguous transitions.",
+          "sourceIds": [
+            "97519e78d1e3c682"
+          ]
+        },
+        {
+          "at": "2026-11-23T07:30:17.230Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up, https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0.",
+          "before": "Yes, the process appears more deliberate, with clearer ownership and fewer ambiguous transitions.",
+          "after": "Yes, the process appears more deliberate, with clearer ownership and fewer ambiguous transitions.",
+          "sourceIds": [
+            "8f0d80b2c196b8b0",
+            "f50f9f1c892580a6",
+            "97519e78d1e3c682"
+          ]
+        },
+        {
+          "at": "2026-11-25T08:26:12.231Z",
+          "kind": "Evidence added",
+          "reason": "Reinforced the existing answer with a stronger, more concrete repo-based operating model example.",
+          "before": "Yes, the process appears more deliberate, with clearer ownership and fewer ambiguous transitions.",
+          "after": "Yes, the process appears more deliberate, with clearer ownership and fewer ambiguous transitions.",
+          "sourceIds": [
+            "8f0d80b2c196b8b0",
+            "f50f9f1c892580a6",
+            "3e2e4c685d6bbf13",
+            "97519e78d1e3c682"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "threadId": "2026-11-16:has-team-alignment-improved-around-priorities-and-expectations",
+      "slug": "has-team-alignment-improved-around-priorities-and-expectations",
+      "category": "Culture",
+      "tags": [
+        "Culture",
+        "Process"
+      ],
+      "aiLens": false,
+      "editorialTitle": "Is **alignment** improving across the team?",
+      "question": "Has team alignment improved around priorities and expectations?",
+      "answer": "Somewhat. There are signs of better alignment, but a few comments still suggest uneven understanding of priorities.",
+      "why": "The feedback shows progress, though it is not yet uniform across the team.",
+      "uncertainty": "Moderate: alignment is improving, but consistency remains unproven.",
+      "counts": {
+        "total": 5,
+        "web": 5,
+        "newsletters": 0
+      },
+      "publisherCount": 5,
+      "firstSeen": "2026-11-20",
+      "lastUpdatedAt": "2026-11-25T08:26:12.231Z",
+      "signals": [
+        {
+          "source": "gov.uk",
+          "title": "Artificial Intelligence Playbook for the UK Government (HTML) - GOV.UK",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
+          "sourceId": "971f69715319ef47",
+          "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
+          "happened": "The UK AI Playbook says ethical concerns should be addressed throughout the project from design to deployment.",
+          "changes": "That frames alignment as an ongoing practice rather than a kickoff event.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "You should establish and communicate how you will address ethical concerns throughout your project, from design to deployment, so that diverse and inclusive participation is built into the project life cycle."
+        },
+        {
+          "source": "gds.blog.gov.uk",
+          "title": "Update from the GDS Responsible AI Advisory Panel – Government Digital Service",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-24T09:49:49.118Z",
+          "sourceId": "97519e78d1e3c682",
+          "url": "https://gds.blog.gov.uk/2026/06/18/update-from-the-gds-responsible-ai-advisory-panel",
+          "happened": "GDS said its panel is already engaging with AI projects and offering early challenge.",
+          "changes": "This suggests alignment is being worked through earlier in delivery, not after launch.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "These engagements help ensure that considerations around effectiveness, fairness and trust are built into services from the outset."
+        },
+        {
+          "source": "linkedin.com",
+          "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+          "kind": "Web",
+          "timing": "2026-12-04",
+          "publishedAt": "2026-12-04T01:02:39.482Z",
+          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
+          "sourceId": "f50f9f1c892580a6",
+          "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
+          "happened": "A repo-based design workflow commenter said AI made it possible, but trust made it work.",
+          "changes": "That points to alignment resting on social agreement as much as tooling.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Speed moves the hard part to review, so deciding who gets to shape the experience matters more than the tooling."
+        },
+        {
+          "source": "smashingmagazine.com",
+          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
+          "kind": "Web",
+          "timing": "2026-11-17",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
+          "sourceId": "8f0d80b2c196b8b0",
+          "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
+          "happened": "The accessibility research said mature programs outperform through training, communication, and culture.",
+          "changes": "This supports the idea that alignment is improving where organizational habits are stronger.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "Their edge shows up in the maturity of their surrounding accessibility practices &mdash; things like training , communication , and a culture of accessibility ."
+        },
+        {
+          "source": "mhclgdigital.blog.gov.uk",
+          "title": "Building Local Transcribe for local government – MHCLG Digital",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-20T07:08:26.377Z",
+          "sourceId": "3c430a3a345c914e",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/07/23/building-local-transcribe-for-local-government",
+          "happened": "Priority-setting was discussed more explicitly this week.",
+          "changes": "Team members seemed better informed about goals.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "We’re building it with councils and the people who’ll use it."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-11-20T07:08:26.377Z",
+          "kind": "New",
+          "reason": "New culture/process question based on recurring alignment themes.",
+          "before": null,
+          "after": "Somewhat. There are signs of better alignment, but a few comments still suggest uneven understanding of priorities.",
+          "sourceIds": [
+            "3c430a3a345c914e"
+          ]
+        },
+        {
+          "at": "2026-11-23T07:30:17.230Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html, https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up, https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0.",
+          "before": "Somewhat. There are signs of better alignment, but a few comments still suggest uneven understanding of priorities.",
+          "after": "Somewhat. There are signs of better alignment, but a few comments still suggest uneven understanding of priorities.",
+          "sourceIds": [
+            "971f69715319ef47",
+            "3c430a3a345c914e",
+            "8f0d80b2c196b8b0",
+            "f50f9f1c892580a6"
+          ]
+        },
+        {
+          "at": "2026-11-25T08:26:12.231Z",
+          "kind": "Evidence added",
+          "reason": "Kept the same conclusion while adding clearer evidence that alignment now depends on explicit review and shared standards.",
+          "before": "Somewhat. There are signs of better alignment, but a few comments still suggest uneven understanding of priorities.",
+          "after": "Somewhat. There are signs of better alignment, but a few comments still suggest uneven understanding of priorities.",
+          "sourceIds": [
+            "971f69715319ef47",
+            "97519e78d1e3c682",
+            "f50f9f1c892580a6",
+            "8f0d80b2c196b8b0",
+            "3c430a3a345c914e"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-04T14:51:24.431Z",
+  "lastCollectedAt": "2026-12-04T14:51:24.431Z",
+  "crawlCompletedAt": "15:51",
+  "finalizedAt": "2026-12-04T15:32:49.420Z",
+  "revision": "b6c875dd62f1",
+  "sourceCount": 33,
+  "webSourceCount": 7,
+  "teamContributionCount": 6,
+  "sourceWarnings": [
+    "31 candidate pages could not provide enough inspectable public article text. They were not used as new evidence."
+  ]
+}

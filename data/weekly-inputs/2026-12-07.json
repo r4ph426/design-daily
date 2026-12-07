@@ -1,0 +1,227 @@
+[
+  {
+    "id": "fd799e67cd1fc3f1",
+    "url": "https://www.w3.org/blog/2026/from-brussels-to-geneva-threat-and-harm-modeling-from-digital-credentials-to-agentic-ai",
+    "title": "From Brussels to Geneva: Threat and Harm Modeling from Digital Credentials to Agentic AI | 2026 | Blog | W3C",
+    "source": "w3.org",
+    "sourceKind": "web research",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "7d35e0aae293e40b",
+    "url": "https://www.w3.org/2026/10/w3c-and-state-of-web-in-ai-era.html",
+    "title": "W3C and the State of the Web in the AI Era",
+    "source": "w3.org",
+    "sourceKind": "web research",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "3e8747e21783900c",
+    "url": "https://webaim.org/projects/million/?lang=en",
+    "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
+    "source": "webaim.org",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "35a5566173bb57eb",
+    "url": "https://arxiv.org/abs/2611.29822",
+    "title": "[2611.29822] Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills",
+    "source": "arxiv.org",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "cf003fd37598ef04",
+    "url": "https://www.w3.org/WAI/test-evaluate/tools/selecting",
+    "title": "Selecting Web Accessibility Evaluation Tools | Web Accessibility Initiative (WAI) | W3C",
+    "source": "w3.org",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "8f0d80b2c196b8b0",
+    "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
+    "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-17T08:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "50cd91f82733177e",
+    "url": "https://github.com/mgifford/ACCESSIBILITY.md/blob/main/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md",
+    "title": "ACCESSIBILITY.md/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md at main · mgifford/ACCESSIBILITY.md · GitHub",
+    "source": "github.com",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "3c430a3a345c914e",
+    "url": "https://mhclgdigital.blog.gov.uk/2026/07/23/building-local-transcribe-for-local-government",
+    "title": "Building Local Transcribe for local government – MHCLG Digital",
+    "source": "mhclgdigital.blog.gov.uk",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "9d40c7a9e46c54d0",
+    "url": "https://webaim.org/projects/million/?directory=true",
+    "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
+    "source": "webaim.org",
+    "sourceKind": "web crawl",
+    "publishedAt": null,
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "f373c57ec4d290fe",
+    "url": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
+    "title": "Weekend Type reissues Central Avenue with a new lowercase and stencil",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "3fdf6df5e40d106e",
+    "url": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+    "title": "Estefan Richter’s geometric experimentations are graphic odes to MetroCards, clocks and missing your cat",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-03T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "71987170f03efaae",
+    "url": "https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226",
+    "title": "Alex Webb’s photographs are a vivid chronicle of our beautifully messy urban life",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-03T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "cf69115d68c9a903",
+    "url": "https://www.itsnicethat.com/articles/stocksy-existential-grammar-trend-report-creative-industry-sponsored-content-021226",
+    "title": "More than a trend report – Stocksy’s Existential Grammar explores how images work",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-02T12:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "5fba4a3f62d7e6d9",
+    "url": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
+    "title": "Life is reborn: inside the iconic magazine’s relaunch",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-02T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "671a4699dc7edc6b",
+    "url": "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
+    "title": "A poster and a kiss? Studio Vacarme has a “flirtatious” approach to building visual stories",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-02T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "3fedeb8c35435d05",
+    "url": "https://www.itsnicethat.com/articles/jack-orton-the-lift-tower-film-project-021226",
+    "title": "This meditative film goes to the heart of one of Britain’s last shoe factories – but don’t mistake it for a ‘heritage doc’",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-02T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "78ced697c1bf9e89",
+    "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+    "title": "Saint-Urbain remixes nostalgia for food influencer Mike Chau’s family pizza joint",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-01T10:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "608d6bfadec9320a",
+    "url": "https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226",
+    "title": "How can brands authentically invest in creativity? WePresent shares its wisdom through six projects",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-01T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "0349379af4d7e363",
+    "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-301126",
+    "title": "“Great work and great balance is possible, but not in every studio.”",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-30T10:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "7b1b1bb2858ebd86",
+    "url": "https://www.itsnicethat.com/articles/pov-finance-brands-need-creativity-to-earn-our-trust-creative-industry-301126",
+    "title": "Finance brands are using creative ingenuity to earn our trust, and a bigger share of our wallets",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-30T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "2801bc825224e790",
+    "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
+    "title": "Fluoro©’s bold refresh of Young Barbican demystifies the brutalist staple and brings audiences closer to culture",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-30T09:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "c3cc06c133ab5aa6",
+    "url": "https://www.smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist",
+    "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-01T10:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "0995655a91c2dbc9",
+    "url": "https://www.smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026",
+    "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition) — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-11-30T10:00:00.000Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "f50f9f1c892580a6",
+    "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
+    "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+    "source": "linkedin.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-07T07:59:47.046Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "ad5bc128fb288392",
+    "url": "https://x.com/hwchase17/status/2121635683999883577?shem=dsdf,sharefoc,agadiscoversdl,adpsc,,sh/x/discover/m1/4",
+    "title": "Harrison Chase on X: \"Goal Engineering: How to Design Goals\" / X",
+    "source": "x.com",
+    "sourceKind": "web crawl",
+    "publishedAt": "2026-12-07T07:59:47.231Z",
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  }
+]

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "cadence": "weekly",
-  "weekStart": "2026-11-30",
-  "weekEnd": "2026-12-04",
-  "date": "2026-11-30",
-  "editionNumber": "037",
-  "displayDate": "Week of 2026-11-30",
-  "headline": "**Accessibility** checks still lag AI speed, but workflow discipline helps",
-  "summary": "This week strengthens the view that faster AI-assisted design and build work is outrunning validation, especially where accessibility depends on human judgment. At the same time, the sources point to a clearer operating model: move checks earlier, make ownership explicit, and keep review human where automation cannot settle the question.",
+  "weekStart": "2026-12-07",
+  "weekEnd": "2026-12-11",
+  "date": "2026-12-07",
+  "editionNumber": "038",
+  "displayDate": "Week of 2026-12-07",
+  "headline": "**Accessibility checks** still lag behind faster AI-assisted delivery",
+  "summary": "This week keeps the same core conclusion: AI is speeding up design and build work faster than validation, and accessibility is still the first place the gap shows. The practical shift remains to move judgment earlier into handoffs, pull requests, CI, and review, while treating automation as support rather than proof.",
   "questions": [
     {
       "id": "21",
@@ -91,7 +91,7 @@
           "changes": "That gives a concrete operating model for moving validation earlier without adding new ceremony.",
           "verdict": "Read",
           "role": "Supports",
-          "evidence": "Build The Judgment Calls Into Your Workflow As AI takes on more work, people need to stay involved at three points: finding issues, fixing them, and documenting the evidence."
+          "evidence": "Each one plugs into a step your team already takes, like a handoff, a pull request, or a review, so nothing new gets added to the timeline, and accessibility keeps pace with the work that’s in motion."
         },
         {
           "source": "github.com",
@@ -106,7 +106,7 @@
           "changes": "That sharpens the limit of automation and supports using CI as one layer, not the whole answer.",
           "verdict": "Read",
           "role": "Context",
-          "evidence": "Continuous integration can prevent known accessibility regressions, preserve tested semantics, and produce evidence for human review."
+          "evidence": "It cannot establish WCAG conformance by itself."
         },
         {
           "source": "mhclgdigital.blog.gov.uk",
@@ -198,281 +198,16 @@
       ]
     }
   ],
-  "retiredQuestions": [
-    {
-      "id": "17",
-      "threadId": "2026-11-16:are-cross-team-handoffs-and-ownership-boundaries-more-clearly-de",
-      "slug": "are-cross-team-handoffs-and-ownership-boundaries-more-clearly-de",
-      "category": "Process",
-      "tags": [
-        "Process"
-      ],
-      "aiLens": false,
-      "editorialTitle": "Do handoffs feel more deliberate now?",
-      "question": "Are cross-team handoffs and ownership boundaries more clearly defined than before?",
-      "answer": "Yes, the process appears more deliberate, with clearer ownership and fewer ambiguous transitions.",
-      "why": "Process notes indicate better definition of who owns what and when decisions are made.",
-      "uncertainty": "Low to moderate: this is supported by multiple operational signals.",
-      "counts": {
-        "total": 4,
-        "web": 4,
-        "newsletters": 0
-      },
-      "publisherCount": 4,
-      "firstSeen": "2026-11-20",
-      "lastUpdatedAt": "2026-11-25T08:26:12.231Z",
-      "signals": [
-        {
-          "source": "linkedin.com",
-          "title": "We moved design into the repo. | Ralf Chille | 30 comments",
-          "kind": "Web",
-          "timing": "2026-12-04",
-          "publishedAt": "2026-12-04T01:02:39.482Z",
-          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
-          "sourceId": "f50f9f1c892580a6",
-          "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
-          "happened": "Babbel said the hard part of moving design into the repo was the operating model, not the tooling.",
-          "changes": "That suggests ownership boundaries matter more than the software itself.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "The hard part was the operating model."
-        },
-        {
-          "source": "developers.figma.com",
-          "title": "Write to canvas | Developer Docs",
-          "kind": "Web",
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-11-24T09:49:49.118Z",
-          "sourceId": "3e2e4c685d6bbf13",
-          "url": "https://developers.figma.com/docs/figma-mcp-server/write-to-canvas",
-          "happened": "Figma’s MCP docs say output is beta quality and needs manual review and cleanup.",
-          "changes": "That adds a concrete review requirement to the repo-based workflow.",
-          "verdict": "Read",
-          "role": "Context",
-          "evidence": "Output may need manual review and cleanup."
-        },
-        {
-          "source": "gds.blog.gov.uk",
-          "title": "Update from the GDS Responsible AI Advisory Panel – Government Digital Service",
-          "kind": "Web",
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-11-20T07:08:26.377Z",
-          "sourceId": "97519e78d1e3c682",
-          "url": "https://gds.blog.gov.uk/2026/06/18/update-from-the-gds-responsible-ai-advisory-panel",
-          "happened": "Ownership was clarified in recent workflow updates.",
-          "changes": "Fewer unclear handoffs were reported.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "The panel is already beginning to engage with government AI projects, offering early advice and challenge."
-        },
-        {
-          "source": "smashingmagazine.com",
-          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
-          "kind": "Web",
-          "timing": "2026-11-17",
-          "publishedAt": "2026-11-17T08:00:00.000Z",
-          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
-          "sourceId": "8f0d80b2c196b8b0",
-          "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
-          "happened": "Smashing said teams improve accessibility by deciding in advance who owns each check.",
-          "changes": "That sharpens the handoff question into explicit role assignment.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "” When teams decide, in advance, who is responsible for each check, they create the clarity and communication that our data shows sets the organizations improving accessibility apart from those stuck fighting ever-growin"
-        }
-      ],
-      "further": [],
-      "history": [
-        {
-          "at": "2026-11-20T07:08:26.377Z",
-          "kind": "New",
-          "reason": "New question from process-related feedback.",
-          "before": null,
-          "after": "Yes, the process appears more deliberate, with clearer ownership and fewer ambiguous transitions.",
-          "sourceIds": [
-            "97519e78d1e3c682"
-          ]
-        },
-        {
-          "at": "2026-11-23T07:30:17.230Z",
-          "kind": "Evidence added",
-          "reason": "Answer retained verbatim. Added verified citations: https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up, https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0.",
-          "before": "Yes, the process appears more deliberate, with clearer ownership and fewer ambiguous transitions.",
-          "after": "Yes, the process appears more deliberate, with clearer ownership and fewer ambiguous transitions.",
-          "sourceIds": [
-            "8f0d80b2c196b8b0",
-            "f50f9f1c892580a6",
-            "97519e78d1e3c682"
-          ]
-        },
-        {
-          "at": "2026-11-25T08:26:12.231Z",
-          "kind": "Evidence added",
-          "reason": "Reinforced the existing answer with a stronger, more concrete repo-based operating model example.",
-          "before": "Yes, the process appears more deliberate, with clearer ownership and fewer ambiguous transitions.",
-          "after": "Yes, the process appears more deliberate, with clearer ownership and fewer ambiguous transitions.",
-          "sourceIds": [
-            "8f0d80b2c196b8b0",
-            "f50f9f1c892580a6",
-            "3e2e4c685d6bbf13",
-            "97519e78d1e3c682"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "18",
-      "threadId": "2026-11-16:has-team-alignment-improved-around-priorities-and-expectations",
-      "slug": "has-team-alignment-improved-around-priorities-and-expectations",
-      "category": "Culture",
-      "tags": [
-        "Culture",
-        "Process"
-      ],
-      "aiLens": false,
-      "editorialTitle": "Is **alignment** improving across the team?",
-      "question": "Has team alignment improved around priorities and expectations?",
-      "answer": "Somewhat. There are signs of better alignment, but a few comments still suggest uneven understanding of priorities.",
-      "why": "The feedback shows progress, though it is not yet uniform across the team.",
-      "uncertainty": "Moderate: alignment is improving, but consistency remains unproven.",
-      "counts": {
-        "total": 5,
-        "web": 5,
-        "newsletters": 0
-      },
-      "publisherCount": 5,
-      "firstSeen": "2026-11-20",
-      "lastUpdatedAt": "2026-11-25T08:26:12.231Z",
-      "signals": [
-        {
-          "source": "gov.uk",
-          "title": "Artificial Intelligence Playbook for the UK Government (HTML) - GOV.UK",
-          "kind": "Web",
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
-          "sourceId": "971f69715319ef47",
-          "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html",
-          "happened": "The UK AI Playbook says ethical concerns should be addressed throughout the project from design to deployment.",
-          "changes": "That frames alignment as an ongoing practice rather than a kickoff event.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "You should establish and communicate how you will address ethical concerns throughout your project, from design to deployment, so that diverse and inclusive participation is built into the project life cycle."
-        },
-        {
-          "source": "gds.blog.gov.uk",
-          "title": "Update from the GDS Responsible AI Advisory Panel – Government Digital Service",
-          "kind": "Web",
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-11-24T09:49:49.118Z",
-          "sourceId": "97519e78d1e3c682",
-          "url": "https://gds.blog.gov.uk/2026/06/18/update-from-the-gds-responsible-ai-advisory-panel",
-          "happened": "GDS said its panel is already engaging with AI projects and offering early challenge.",
-          "changes": "This suggests alignment is being worked through earlier in delivery, not after launch.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "These engagements help ensure that considerations around effectiveness, fairness and trust are built into services from the outset."
-        },
-        {
-          "source": "linkedin.com",
-          "title": "We moved design into the repo. | Ralf Chille | 30 comments",
-          "kind": "Web",
-          "timing": "2026-12-04",
-          "publishedAt": "2026-12-04T01:02:39.482Z",
-          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
-          "sourceId": "f50f9f1c892580a6",
-          "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
-          "happened": "A repo-based design workflow commenter said AI made it possible, but trust made it work.",
-          "changes": "That points to alignment resting on social agreement as much as tooling.",
-          "verdict": "Read",
-          "role": "Context",
-          "evidence": "Speed moves the hard part to review, so deciding who gets to shape the experience matters more than the tooling."
-        },
-        {
-          "source": "smashingmagazine.com",
-          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
-          "kind": "Web",
-          "timing": "2026-11-17",
-          "publishedAt": "2026-11-17T08:00:00.000Z",
-          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
-          "sourceId": "8f0d80b2c196b8b0",
-          "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
-          "happened": "The accessibility research said mature programs outperform through training, communication, and culture.",
-          "changes": "This supports the idea that alignment is improving where organizational habits are stronger.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "Their edge shows up in the maturity of their surrounding accessibility practices &mdash; things like training , communication , and a culture of accessibility ."
-        },
-        {
-          "source": "mhclgdigital.blog.gov.uk",
-          "title": "Building Local Transcribe for local government – MHCLG Digital",
-          "kind": "Web",
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-11-20T07:08:26.377Z",
-          "sourceId": "3c430a3a345c914e",
-          "url": "https://mhclgdigital.blog.gov.uk/2026/07/23/building-local-transcribe-for-local-government",
-          "happened": "Priority-setting was discussed more explicitly this week.",
-          "changes": "Team members seemed better informed about goals.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "We’re building it with councils and the people who’ll use it."
-        }
-      ],
-      "further": [],
-      "history": [
-        {
-          "at": "2026-11-20T07:08:26.377Z",
-          "kind": "New",
-          "reason": "New culture/process question based on recurring alignment themes.",
-          "before": null,
-          "after": "Somewhat. There are signs of better alignment, but a few comments still suggest uneven understanding of priorities.",
-          "sourceIds": [
-            "3c430a3a345c914e"
-          ]
-        },
-        {
-          "at": "2026-11-23T07:30:17.230Z",
-          "kind": "Evidence added",
-          "reason": "Answer retained verbatim. Added verified citations: https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html, https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up, https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0.",
-          "before": "Somewhat. There are signs of better alignment, but a few comments still suggest uneven understanding of priorities.",
-          "after": "Somewhat. There are signs of better alignment, but a few comments still suggest uneven understanding of priorities.",
-          "sourceIds": [
-            "971f69715319ef47",
-            "3c430a3a345c914e",
-            "8f0d80b2c196b8b0",
-            "f50f9f1c892580a6"
-          ]
-        },
-        {
-          "at": "2026-11-25T08:26:12.231Z",
-          "kind": "Evidence added",
-          "reason": "Kept the same conclusion while adding clearer evidence that alignment now depends on explicit review and shared standards.",
-          "before": "Somewhat. There are signs of better alignment, but a few comments still suggest uneven understanding of priorities.",
-          "after": "Somewhat. There are signs of better alignment, but a few comments still suggest uneven understanding of priorities.",
-          "sourceIds": [
-            "971f69715319ef47",
-            "97519e78d1e3c682",
-            "f50f9f1c892580a6",
-            "8f0d80b2c196b8b0",
-            "3c430a3a345c914e"
-          ]
-        }
-      ]
-    }
-  ],
-  "generatedAt": "2026-12-04T14:51:24.431Z",
-  "lastCollectedAt": "2026-12-04T14:51:24.431Z",
-  "crawlCompletedAt": "15:51",
-  "finalizedAt": "2026-12-04T15:32:49.420Z",
-  "revision": "b6c875dd62f1",
-  "sourceCount": 33,
+  "retiredQuestions": [],
+  "generatedAt": "2026-12-07T07:59:45.873Z",
+  "lastCollectedAt": "2026-12-07T07:59:45.873Z",
+  "crawlCompletedAt": "08:59",
+  "finalizedAt": null,
+  "revision": "d59863096752",
+  "sourceCount": 25,
   "webSourceCount": 7,
   "teamContributionCount": 6,
   "sourceWarnings": [
-    "31 candidate pages could not provide enough inspectable public article text. They were not used as new evidence."
+    "28 candidate pages could not provide enough inspectable public article text. They were not used as new evidence."
   ]
 }
