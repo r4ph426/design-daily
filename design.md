@@ -333,3 +333,8 @@ The reviewed weekly page adopts Toolbox’s seven-module body width, half-module
 - The user selected a 5–9 minute weekday reading experience, between a quick update and a long newspaper read. Support orientation, current answers and optional deeper source notes without inflating weak content.
 
 - On 26 October 2026 the user explicitly approved publishing the reviewed three-question editorial correction: remove the peripheral IoT charter question from the weekly selection, qualify workflow and culture claims, and add dated METR research together with its later methodological limitations. Preserve the question URLs and dated correction history.
+
+
+## Weekly reading numbers
+
+Visible question numerals describe the reading order within the current weekly edition, starting at 01. The reading page uses 01–04 and Archive uses the existing edition/position form, such as 038/01. Internal question and thread IDs are separate and do not appear as reading numbers. Reordering the weekly selection changes reading positions while existing question URLs, bookmarks and answer history stay intact.
