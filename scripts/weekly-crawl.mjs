@@ -25,6 +25,7 @@ async function main(){
   if(existing?.finalizedAt){console.log('This weekly edition is finalized; retaining the published snapshot.');return;}
   if(!collectOnly&&!process.env.OPENAI_API_KEY)throw new Error('OPENAI_API_KEY is required for weekly source review.');
   const previous=existing||latest;
+  const activePrevious=(previous?.questions||[]).filter(q=>q.firstSeen>=window.start||q.history?.some(h=>h.at?.slice(0,10)>=window.start&&['Answer revised','Correction'].includes(h.kind)));
   const configured=await read('data/sources.json',[]),shared=await readSharedArticles(),warnings=[],newsletter={status:'failed'};
   crawlHealthContext={previous,newsletter,now,status:'failed'};
   const [groups,newsletters]=await Promise.all([
@@ -39,7 +40,7 @@ async function main(){
   let {verified,rejections}=await inspectWeeklyCandidates(selected,{now});
   // Research only independently fetched public article titles, never inbox text,
   // subjects, recipient identities or personalized redirect links.
-  const researched=collectOnly?[]:await researchWeeklyQuestions(previous?.questions||[],verified,now).catch(()=>{warnings.push('Targeted research was unavailable; this review used the verified regular-feed sources.');return [];});
+  const researched=collectOnly?[]:await researchWeeklyQuestions(activePrevious,verified,now).catch(()=>{warnings.push('Targeted research was unavailable; this review used the verified regular-feed sources.');return [];});
   const researchCandidates=mergeInventory([],researched,now).filter(s=>!verified.some(v=>v.url===s.url));
   if(researchCandidates.length){
     const research=await inspectWeeklyCandidates(researchCandidates,{now});
@@ -58,7 +59,6 @@ async function main(){
     return;
   }
   let generationAttempt=0;
-  const activePrevious=(previous?.questions||[]).filter(q=>q.firstSeen>=window.start||q.history?.some(h=>h.at?.slice(0,10)>=window.start&&['Answer revised','Correction'].includes(h.kind)));
   const archiveContext=(previous?.questions||[]).filter(q=>!activePrevious.includes(q)).map(q=>({id:q.id,question:q.question}));
   const edition=await reviewWithRetry(existing||latest,verified,now,async repair=>{
     const response=await fetch('https://api.openai.com/v1/responses',{
