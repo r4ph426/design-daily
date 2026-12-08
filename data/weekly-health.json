@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "weekStart": "2026-12-07",
+  "collectedAt": "2026-12-08T10:45:03.815Z",
+  "status": "ok",
+  "needsAttention": false,
+  "reasons": [],
+  "newsletter": {
+    "status": "ok",
+    "messages": 12,
+    "articleLinks": 355,
+    "verifiedSources": 27
+  },
+  "candidates": 125,
+  "verifiedSources": 42,
+  "knownFreshSources": 15,
+  "newUndatedSources": 23,
+  "currentPublishers": 15,
+  "currentTopics": 4,
+  "questions": 4,
+  "rejections": {
+    "fetch-unavailable": 18,
+    "not-public-article": 20,
+    "article-text-unavailable": 26
+  }
+}

@@ -1,11 +1,483 @@
 [
   {
-    "id": "fd799e67cd1fc3f1",
-    "url": "https://www.w3.org/blog/2026/from-brussels-to-geneva-threat-and-harm-modeling-from-digital-credentials-to-agentic-ai",
-    "title": "From Brussels to Geneva: Threat and Harm Modeling from Digital Credentials to Agentic AI | 2026 | Blog | W3C",
+    "id": "66ea9a42aee992b4",
+    "url": "https://www.itsnicethat.com/articles/nicer-tuesdays-new-york-september-no-ideas-201026",
+    "title": "Why self-publishing pays off: No Ideas studio on the journey behind building their own imprint",
+    "source": "itsnicethat.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
+  },
+  {
+    "id": "5b6f2d2a5ed4744b",
+    "url": "https://www.w3.org/blog/2026/whats-new-in-the-w3c-design-system-september-2026",
+    "title": "What’s new in the W3C Website Design System | 2026 | Blog | W3C",
     "source": "w3.org",
     "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
     "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
+  },
+  {
+    "id": "b7fc3cfa5b992439",
+    "url": "https://www.w3.org/TR/2026/NOTE-design-principles-20261123",
+    "title": "Web Platform Design Principles",
+    "source": "w3.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
+  },
+  {
+    "id": "a21f58a0cec219a4",
+    "url": "https://www.itsnicethat.com/articles/void-photography-publication-discover-081226",
+    "title": "Ten years of Void: The Athens-based publisher making beautiful, unusual books",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
+  },
+  {
+    "id": "4d30376490898303",
+    "url": "https://www.itsnicethat.com/articles/yuri-suzuki-onomatopia-art-project-081226",
+    "title": "Yuri Suzuki has made a miniature sonic fairground inspired by Epcot and utopian cities",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
+  },
+  {
+    "id": "3f687ae5d1506d76",
+    "url": "https://ki-briefing.com/p/medienbranche-einigt-sich-auf-ki-kennzeichnung",
+    "title": "Medienbranche einigt sich auf KI-Kennzeichnung",
+    "source": "ki-briefing.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-08T04:00:00.000Z",
+    "discoveredAt": "2026-12-08T04:02:34.000Z",
+    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
+  },
+  {
+    "id": "6174fc9a2a4a4764",
+    "url": "https://online.neuromentaltraining.com/ausbildung",
+    "title": "Ausbildung zum:r Zert. Neuromentaltrainer:in - Akademie für Neuromentaltraining",
+    "source": "online.neuromentaltraining.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-08T04:02:34.000Z",
+    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
+  },
+  {
+    "id": "9dc849ef974bf4ca",
+    "url": "https://openai.com/de-DE/index/people-must-remain-in-control-of-the-future",
+    "title": "Menschen müssen die Kontrolle über die Zukunft behalten | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-08T04:02:34.000Z",
+    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
+  },
+  {
+    "id": "ab534a9f94d36bb9",
+    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements | TechCrunch",
+    "source": "techcrunch.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-30T16:15:45.000Z",
+    "discoveredAt": "2026-12-08T04:02:34.000Z",
+    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
+  },
+  {
+    "id": "1c13fa6ec8aaefe6",
+    "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+    "title": "AWS MadPot findings: Exposed AI systems are a top target for attackers",
+    "source": "aboutamazon.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-03T16:30:28.503Z",
+    "discoveredAt": "2026-12-08T04:02:34.000Z",
+    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
+  },
+  {
+    "id": "d26656799fa51863",
+    "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+    "title": "Nvidia-backed Sakana AI CEO says foundation models depreciate fast",
+    "source": "cnbc.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-30T07:20:26.000Z",
+    "discoveredAt": "2026-12-08T04:02:34.000Z",
+    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
+  },
+  {
+    "id": "831bfd1e24bffca0",
+    "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+    "title": "AWS releases open-weight Ergo AI model after China crackdown reports",
+    "source": "cnbc.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-01T17:45:01.000Z",
+    "discoveredAt": "2026-12-08T04:02:34.000Z",
+    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
+  },
+  {
+    "id": "336bebe3b33331f1",
+    "url": "https://www.handelsblatt.com/technik/ki/cyberangriffe-wie-ki-hackern-die-macht-ueber-daten-konten-und-maschinen-verleiht/100273222.html",
+    "title": "Cyberangriffe: Wie KI Hackern die Macht über Daten, Konten und Maschinen verleiht",
+    "source": "handelsblatt.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-04T09:15:00.000Z",
+    "discoveredAt": "2026-12-08T04:02:34.000Z",
+    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
+  },
+  {
+    "id": "5ac9a620ffee4ba6",
+    "url": "https://www.handelsblatt.com/technik/ki/ki-nsa-empfiehlt-schnellen-wechsel-zu-neuer-verschluesselung/100274576.html",
+    "title": "KI: NSA empfiehlt schnellen Wechsel zu neuer Verschlüsselung",
+    "source": "handelsblatt.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-02T19:34:17.000Z",
+    "discoveredAt": "2026-12-08T04:02:34.000Z",
+    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
+  },
+  {
+    "id": "04ea1f2edb9fd18b",
+    "url": "https://readymag.com/websites-of-the-year/?_sc=%7BSOURCEEMAIL%7D",
+    "title": "Readymag Websites of the Year 2026",
+    "source": "readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T18:22:44.000Z",
+    "firstCollectedAt": "2026-12-07T18:22:44.000Z"
+  },
+  {
+    "id": "0e59441eb3bcd9cf",
+    "url": "https://adobe.design/ideas/creative-work-is-a-process-not-an-outcome",
+    "title": "Creative work is a process, not an outcome",
+    "source": "adobe.design",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T13:31:50.000Z",
+    "firstCollectedAt": "2026-12-07T13:31:50.000Z"
+  },
+  {
+    "id": "1c473bcd6af85de4",
+    "url": "https://design.google/library/google-ai-era-visual-identity",
+    "title": "Designing Google for the AI Era",
+    "source": "design.google",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T13:31:50.000Z",
+    "firstCollectedAt": "2026-12-07T13:31:50.000Z"
+  },
+  {
+    "id": "60d8ee0ba64faedc",
+    "url": "https://elchdl.com/notes/essays/designers-in-the-repo",
+    "title": "Will designers be granted access to the code repository? · elchdl",
+    "source": "elchdl.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T13:31:50.000Z",
+    "firstCollectedAt": "2026-12-07T13:31:50.000Z"
+  },
+  {
+    "id": "8e63904ebf39d222",
+    "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
+    "title": "The discipline of deletion — Gabriel Valdivia",
+    "source": "gabrielvaldivia.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-01T14:24:04.035Z",
+    "discoveredAt": "2026-12-07T13:31:50.000Z",
+    "firstCollectedAt": "2026-12-07T13:31:50.000Z"
+  },
+  {
+    "id": "b23f2a24018333ff",
+    "url": "https://www.w3.org/blog/2026/w3c-newsletter-november-2026",
+    "title": "W3C Newsletter - November 2026 | 2026 | Blog | W3C",
+    "source": "w3.org",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-07T13:29:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
+  },
+  {
+    "id": "237fcada2fd82532",
+    "url": "https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226",
+    "title": "How Dr. Martens’ Neil Cummings uses its storied past to create brand love and belief",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-07T11:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
+  },
+  {
+    "id": "71987170f03efaae",
+    "url": "https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226",
+    "title": "Alex Webb’s photographs are a vivid chronicle of our beautifully messy urban life",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T08:01:23.000Z",
+    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
+  },
+  {
+    "id": "0349379af4d7e363",
+    "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-301126",
+    "title": "“Great work and great balance is possible, but not in every studio.”",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T08:01:23.000Z",
+    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
+  },
+  {
+    "id": "3fdf6df5e40d106e",
+    "url": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
+    "title": "Estefan Richter’s geometric experimentations are graphic odes to MetroCards, clocks and missing your cat",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T08:01:23.000Z",
+    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
+  },
+  {
+    "id": "2801bc825224e790",
+    "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
+    "title": "Fluoro©’s bold refresh of Young Barbican demystifies the brutalist staple and brings audiences closer to culture",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T08:01:23.000Z",
+    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
+  },
+  {
+    "id": "3fedeb8c35435d05",
+    "url": "https://www.itsnicethat.com/articles/jack-orton-the-lift-tower-film-project-021226",
+    "title": "This meditative film goes to the heart of one of Britain’s last shoe factories – but don’t mistake it for a ‘heritage doc’",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T08:01:23.000Z",
+    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
+  },
+  {
+    "id": "7b1b1bb2858ebd86",
+    "url": "https://www.itsnicethat.com/articles/pov-finance-brands-need-creativity-to-earn-our-trust-creative-industry-301126",
+    "title": "Finance brands are using creative ingenuity to earn our trust, and a bigger share of our wallets",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T08:01:23.000Z",
+    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
+  },
+  {
+    "id": "78ced697c1bf9e89",
+    "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+    "title": "Saint-Urbain remixes nostalgia for food influencer Mike Chau’s family pizza joint",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T08:01:23.000Z",
+    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
+  },
+  {
+    "id": "671a4699dc7edc6b",
+    "url": "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
+    "title": "A poster and a kiss? Studio Vacarme has a “flirtatious” approach to building visual stories",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T08:01:23.000Z",
+    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
+  },
+  {
+    "id": "608d6bfadec9320a",
+    "url": "https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226",
+    "title": "How can brands authentically invest in creativity? WePresent shares its wisdom through six projects",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T08:01:23.000Z",
+    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
+  },
+  {
+    "id": "5fba4a3f62d7e6d9",
+    "url": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
+    "title": "Life is reborn: inside the iconic magazine’s relaunch",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T08:01:23.000Z",
+    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
+  },
+  {
+    "id": "319a969e89a6c205",
+    "url": "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
+    "title": "150 years of Iranian graphic design history documented and questioned in one book",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T08:01:23.000Z",
+    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
+  },
+  {
+    "id": "2a589fb8336d92b4",
+    "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-071226",
+    "title": "“You’re still learning – we all are”",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-07T08:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
+  },
+  {
+    "id": "00ec8baa6582935b",
+    "url": "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
+    "title": "Deniz Sabuncu’s “off” photographs feel less like urban photography and more like street magic",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-07T08:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
+  },
+  {
+    "id": "6079a8e1c4ad4552",
+    "url": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
+    "title": "Design harder, print slower: No Ideas’ publishing imprint is book design with artistic freedom",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-07T08:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
+  },
+  {
+    "id": "9876def134291b8d",
+    "url": "https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226",
+    "title": "One pen to rule them all: meet the calligrapher and map-maker behind The Lord of the Rings’ typographic worldbuilding",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-07T08:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
+  },
+  {
+    "id": "1778518010abc466",
+    "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
+    "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+    "source": "linkedin.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-07T07:59:47.046Z",
+    "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
   },
   {
@@ -14,214 +486,63 @@
     "title": "W3C and the State of the Web in the AI Era",
     "source": "w3.org",
     "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
     "publishedAt": null,
+    "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
   },
   {
-    "id": "3e8747e21783900c",
-    "url": "https://webaim.org/projects/million/?lang=en",
-    "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
-    "source": "webaim.org",
-    "sourceKind": "web crawl",
-    "publishedAt": null,
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "35a5566173bb57eb",
-    "url": "https://arxiv.org/abs/2611.29822",
-    "title": "[2611.29822] Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills",
-    "source": "arxiv.org",
-    "sourceKind": "web crawl",
-    "publishedAt": null,
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "cf003fd37598ef04",
-    "url": "https://www.w3.org/WAI/test-evaluate/tools/selecting",
-    "title": "Selecting Web Accessibility Evaluation Tools | Web Accessibility Initiative (WAI) | W3C",
-    "source": "w3.org",
-    "sourceKind": "web crawl",
-    "publishedAt": null,
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "8f0d80b2c196b8b0",
-    "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
-    "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
-    "source": "smashingmagazine.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-11-17T08:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "50cd91f82733177e",
-    "url": "https://github.com/mgifford/ACCESSIBILITY.md/blob/main/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md",
-    "title": "ACCESSIBILITY.md/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md at main · mgifford/ACCESSIBILITY.md · GitHub",
-    "source": "github.com",
-    "sourceKind": "web crawl",
-    "publishedAt": null,
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "3c430a3a345c914e",
-    "url": "https://mhclgdigital.blog.gov.uk/2026/07/23/building-local-transcribe-for-local-government",
-    "title": "Building Local Transcribe for local government – MHCLG Digital",
-    "source": "mhclgdigital.blog.gov.uk",
-    "sourceKind": "web crawl",
-    "publishedAt": null,
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "9d40c7a9e46c54d0",
-    "url": "https://webaim.org/projects/million/?directory=true",
-    "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
-    "source": "webaim.org",
-    "sourceKind": "web crawl",
-    "publishedAt": null,
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "f373c57ec4d290fe",
-    "url": "https://www.itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
-    "title": "Weekend Type reissues Central Avenue with a new lowercase and stencil",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-12-03T14:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "3fdf6df5e40d106e",
-    "url": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
-    "title": "Estefan Richter’s geometric experimentations are graphic odes to MetroCards, clocks and missing your cat",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-12-03T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "71987170f03efaae",
-    "url": "https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226",
-    "title": "Alex Webb’s photographs are a vivid chronicle of our beautifully messy urban life",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-12-03T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "cf69115d68c9a903",
-    "url": "https://www.itsnicethat.com/articles/stocksy-existential-grammar-trend-report-creative-industry-sponsored-content-021226",
-    "title": "More than a trend report – Stocksy’s Existential Grammar explores how images work",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-12-02T12:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "5fba4a3f62d7e6d9",
-    "url": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
-    "title": "Life is reborn: inside the iconic magazine’s relaunch",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-12-02T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "671a4699dc7edc6b",
-    "url": "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
-    "title": "A poster and a kiss? Studio Vacarme has a “flirtatious” approach to building visual stories",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-12-02T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "3fedeb8c35435d05",
-    "url": "https://www.itsnicethat.com/articles/jack-orton-the-lift-tower-film-project-021226",
-    "title": "This meditative film goes to the heart of one of Britain’s last shoe factories – but don’t mistake it for a ‘heritage doc’",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-12-02T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "78ced697c1bf9e89",
-    "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
-    "title": "Saint-Urbain remixes nostalgia for food influencer Mike Chau’s family pizza joint",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-12-01T10:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "608d6bfadec9320a",
-    "url": "https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226",
-    "title": "How can brands authentically invest in creativity? WePresent shares its wisdom through six projects",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-12-01T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "0349379af4d7e363",
-    "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-301126",
-    "title": "“Great work and great balance is possible, but not in every studio.”",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-11-30T10:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "7b1b1bb2858ebd86",
-    "url": "https://www.itsnicethat.com/articles/pov-finance-brands-need-creativity-to-earn-our-trust-creative-industry-301126",
-    "title": "Finance brands are using creative ingenuity to earn our trust, and a bigger share of our wallets",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-11-30T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "2801bc825224e790",
-    "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
-    "title": "Fluoro©’s bold refresh of Young Barbican demystifies the brutalist staple and brings audiences closer to culture",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-11-30T09:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "c3cc06c133ab5aa6",
-    "url": "https://www.smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist",
-    "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes — Smashing Magazine",
-    "source": "smashingmagazine.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-12-01T10:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "0995655a91c2dbc9",
-    "url": "https://www.smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026",
-    "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition) — Smashing Magazine",
-    "source": "smashingmagazine.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-11-30T10:00:00.000Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "f50f9f1c892580a6",
-    "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC?rcm=ACoAABW0mB8BYRHo8ehBcHiwAjpZoPAdJomSjQ0",
-    "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+    "id": "36f7b9bb148af547",
+    "url": "https://www.linkedin.com/company/postsdesign",
+    "title": "posts.design | LinkedIn",
     "source": "linkedin.com",
-    "sourceKind": "web crawl",
-    "publishedAt": "2026-12-07T07:59:47.046Z",
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-07T06:08:13.000Z",
+    "firstCollectedAt": "2026-12-07T06:08:13.000Z"
   },
   {
-    "id": "ad5bc128fb288392",
-    "url": "https://x.com/hwchase17/status/2121635683999883577?shem=dsdf,sharefoc,agadiscoversdl,adpsc,,sh/x/discover/m1/4",
+    "id": "ba28ed5b6e9c7667",
+    "url": "https://posts.design/brands",
+    "title": "Social media design by brand — posts.design",
+    "source": "posts.design",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-04T02:04:35.000Z",
+    "firstCollectedAt": "2026-12-04T02:04:35.000Z"
+  },
+  {
+    "id": "caebb5df6f36417b",
+    "url": "https://x.com/hwchase17/status/2121635683999883577",
     "title": "Harrison Chase on X: \"Goal Engineering: How to Design Goals\" / X",
     "source": "x.com",
     "sourceKind": "web crawl",
-    "publishedAt": "2026-12-07T07:59:47.231Z",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-11-14T16:05:39.000Z",
+    "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "fdd570ee794e9068",
+    "url": "https://microsoft.design/articles/designing-the-first-five-minutes",
+    "title": "Designing the first five minutes - Microsoft Design",
+    "source": "microsoft.design",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-08-13T13:41:17.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
   }
 ]
