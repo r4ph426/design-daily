@@ -6,8 +6,8 @@
   "date": "2026-12-07",
   "editionNumber": "038",
   "displayDate": "Week of 2026-12-07",
-  "headline": "AI design shifts **from mockups to repositories** and reviews",
-  "summary": "This week centers on where design work happens and who must inspect it as AI tools move earlier into the build process. The other clear thread is how brands and institutions are using more explicit visual and editorial systems to signal trust, authorship, and control.",
+  "headline": "**Repo proximity** and **AI disclosure** reshape design work",
+  "summary": "This week is led by two concrete shifts: designers moving closer to code and teams being pushed toward explicit AI disclosure and trust cues. A third thread is the counterpressure to slow AI-heavy production by making reduction and review more explicit.",
   "questions": [
     {
       "id": "22",
@@ -180,7 +180,7 @@
           "changes": "The studio says the goal was to make the restaurant feel distinctly Masani and avoid generic vintage treatment.",
           "verdict": "Read",
           "role": "Supports",
-          "evidence": "He was a little hesitant to lean into that too heavily – he didn’t want it to be overly cute or corny.” Part of Saint-Urbain’s role, Alex explains, was to convince Mike that “it was ok to be a family restaurant.” The des"
+          "evidence": "We wanted something that felt distinctly Masani, distinctly Mike and his family, and distinctly this restaurant in Forest Hills."
         },
         {
           "source": "itsnicethat.com",
@@ -198,7 +198,7 @@
           "changes": "The essay frames brand credibility as something built by long-term support, not one-off campaigns.",
           "verdict": "Read",
           "role": "Context",
-          "evidence": "But really, it has always come down to one simple truth: you have to actually care about safeguarding creativity in order to make anything lasting."
+          "evidence": "You must invest in the artists and communities who are best placed to bring that work to life, not just for a one-off campaign, but as part of a long term vision."
         }
       ],
       "further": [],
@@ -273,8 +273,8 @@
           "firstCollectedAt": "2026-12-07T08:01:23.000Z",
           "sourceId": "0349379af4d7e363",
           "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-301126",
-          "happened": "Advice for a studio says teams should stick with one AI tool for a few projects and start some work away from the screen.",
-          "changes": "The guidance responds to sloppy AI use by recommending slower, more deliberate processes and end-of-project washups.",
+          "happened": "Advice for a studio recommends sticking with one AI tool for a few projects and starting some work away from the screen.",
+          "changes": "The guidance responds to sloppy AI use by recommending slower, more deliberate processes and washups.",
           "verdict": "Read",
           "role": "Supports",
           "evidence": "If the team’s hopping between new AI tools every week without learning them, propose sticking with something for a few projects."
@@ -291,8 +291,8 @@
           "firstCollectedAt": "2026-12-08T10:45:03.815Z",
           "sourceId": "6079a8e1c4ad4552",
           "url": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
-          "happened": "No Ideas says faster tools prioritize speed over time, care, and detail.",
-          "changes": "The studio’s publishing imprint is framed as a deliberate counterweight to speed, with books demanding attention and time.",
+          "happened": "No Ideas says faster tools prioritize speed over time, care, and attention to detail.",
+          "changes": "The studio frames book work as a deliberate counterweight to speed and encourages slower making.",
           "verdict": "Read",
           "role": "Supports",
           "evidence": "“Everything is changing because of new technology, but these tools prioritise speed over time, care and attention to detail."
@@ -309,8 +309,8 @@
           "firstCollectedAt": "2026-12-08T10:45:03.815Z",
           "sourceId": "00ec8baa6582935b",
           "url": "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
-          "happened": "A photography profile stresses making images that are only a bit off, without overdoing the effect.",
-          "changes": "This is background for the broader taste-and-restraint theme, not direct evidence about AI workflows.",
+          "happened": "A photography profile values images that are only slightly off, without overdoing the effect.",
+          "changes": "This is background for the broader restraint theme, not direct evidence about AI workflows.",
           "verdict": "Track",
           "role": "Context",
           "evidence": "“I just pay attention to ordinary street moments and try to push their humour or strangeness slightly without overdoing it,” says Deniz, who wants his photographs to be just “a bit off.” And they most certainly are."
@@ -334,83 +334,47 @@
       ]
     },
     {
-      "id": "25",
-      "threadId": "2026-12-07:are-vendors-and-regulators-converging-on-stronger-proof-and-cont",
-      "slug": "are-vendors-and-regulators-converging-on-stronger-proof-and-cont",
-      "category": "Process",
+      "id": "29",
+      "threadId": "2026-12-07:are-product-teams-getting-pushed-toward-explicit-ai-disclosure-a",
+      "slug": "are-product-teams-getting-pushed-toward-explicit-ai-disclosure-a",
+      "category": "UI",
       "tags": [
-        "Process",
         "UI",
-        "UX"
+        "UX",
+        "Process"
       ],
       "aiLens": true,
-      "editorialTitle": "**Proof of oversight** in AI systems",
-      "question": "Are vendors and regulators converging on stronger proof and control for AI systems?",
-      "answer": "There is enough current evidence to say the pressure is real, but not that the rules are settled. AWS says exposed AI systems are now a fast-growing attack target, the NSA is pushing a quicker move to post-quantum cryptography, OpenAI is arguing for adaptable capability limits and safety thresholds, and W3C is still in discussion mode on agentic web governance and accessibility tooling. For designers, the immediate impact is not a new standard to follow, but a stronger expectation that interfaces, trust signals, and operational controls prove what the system is doing and who can rely on it.",
-      "why": "This affects product and system design because trust, safety, and governance are becoming visible interface requirements.",
-      "uncertainty": "These sources point in the same direction, but they are not a finalized cross-industry standard. I would revisit this if a concrete, adopted framework or audited implementation showed how teams are actually proving control in products.",
+      "editorialTitle": "**Transparency rules** for AI interfaces",
+      "question": "Are product teams getting pushed toward explicit AI disclosure and control patterns?",
+      "answer": "Yes. Current legal and standards material points in the same direction: the EU AI Act guidelines require people to be explicitly informed when they interact with AI, and W3C’s recent work shows related standards activity around agentic web governance and accessible authoring tools. The design consequence is concrete: disclosure, markings, and trust cues are becoming interface requirements, not just policy text, but the precise interaction patterns are still unsettled.",
+      "why": "You may need to design disclosure states, trust cues, and fallbacks as core UI rather than legal footnotes.",
+      "uncertainty": "The guidelines are legal expectations, not yet a settled cross-product pattern. I would revise this if we saw widely adopted interface conventions or enforced implementations that show how teams are actually surfacing AI status and provenance.",
       "counts": {
-        "total": 4,
-        "web": 1,
-        "newsletters": 3
+        "total": 2,
+        "web": 2,
+        "newsletters": 0
       },
-      "publisherCount": 4,
+      "publisherCount": 2,
       "firstSeen": "2026-12-08",
-      "lastUpdatedAt": "2026-12-08T10:45:03.815Z",
+      "lastUpdatedAt": "2026-12-08T10:53:36.099Z",
       "signals": [
         {
-          "source": "aboutamazon.com",
-          "title": "AWS MadPot findings: Exposed AI systems are a top target for attackers",
-          "kind": "Newsletter",
+          "source": "digital-strategy.ec.europa.eu",
+          "title": "Guidelines on transparency obligations for providers and deployers of certain AI systems | Shaping Europe’s digital future",
+          "kind": "Web",
           "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "2026-12-03",
-          "publishedAt": "2026-12-03T16:30:28.503Z",
-          "firstCollectedAt": "2026-12-08T04:02:34.000Z",
-          "sourceId": "1c13fa6ec8aaefe6",
-          "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
-          "happened": "AWS says AI has become its fastest-growing target and that exposed AI systems are drawing adversaries faster than other technologies.",
-          "changes": "The report quantifies attack growth and recommends treating model servers, inference APIs, and MCP endpoints as core production assets.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "AI has become the fastest-growing target As more companies adopt AI, they create new openings for adversaries, and AI systems are now drawing adversaries’ attention faster than all other technologies we track combined."
-        },
-        {
-          "source": "handelsblatt.com",
-          "title": "KI: NSA empfiehlt schnellen Wechsel zu neuer Verschlüsselung",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "2026-12-02",
-          "publishedAt": "2026-12-02T19:34:17.000Z",
-          "firstCollectedAt": "2026-12-08T04:02:34.000Z",
-          "sourceId": "5ac9a620ffee4ba6",
-          "url": "https://www.handelsblatt.com/technik/ki/ki-nsa-empfiehlt-schnellen-wechsel-zu-neuer-verschluesselung/100274576.html",
-          "happened": "The NSA is urging operators to move quickly to post-quantum cryptography while noting no immediate broad threat to current systems.",
-          "changes": "The article shows official pressure to modernize infrastructure even without declaring an acute present-day break.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "Die US-Regierung ruft unter Verweis auf Künstliche Intelligenz zu einem dringenden Umstieg auf modernere Verschlüsselungs-Verfahren auf."
-        },
-        {
-          "source": "openai.com",
-          "title": "Menschen müssen die Kontrolle über die Zukunft behalten | OpenAI",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
+            "web research"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
-          "firstCollectedAt": "2026-12-08T04:02:34.000Z",
-          "sourceId": "9dc849ef974bf4ca",
-          "url": "https://openai.com/de-DE/index/people-must-remain-in-control-of-the-future",
-          "happened": "OpenAI proposes adjustable capability limits and threshold-based proof of safeguards for more capable systems.",
-          "changes": "The essay argues for shared safety standards, but it remains a proposal rather than evidence of adoption.",
-          "verdict": "Read",
-          "role": "Context",
-          "evidence": "Wir schlagen zwei Grundsätze für die Gestaltung solcher Standards vor: Erstens sollte es anpassbare Grenzen dafür geben, wie intelligent Superintelligenz im Verhältnis zum Menschen werden darf."
+          "firstCollectedAt": "2026-12-08T10:53:36.099Z",
+          "sourceId": "01de7a09e4fc5401",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations",
+          "happened": "EU AI Act transparency rules apply from 2 August 2026 to certain AI systems.",
+          "changes": "The guidelines require direct disclosure, machine-readable marking, and practical examples of in-scope and out-of-scope cases.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "It sets out transparency obligations for providers and deployers of certain AI systems, including generative and interactive AI systems and deepfakes."
         },
         {
           "source": "w3.org",
@@ -424,8 +388,8 @@
           "firstCollectedAt": "2026-12-08T10:45:03.815Z",
           "sourceId": "b23f2a24018333ff",
           "url": "https://www.w3.org/blog/2026/w3c-newsletter-november-2026",
-          "happened": "W3C’s November newsletter says work on an Agentic Web Working Group charter and an accessibility charter is continuing.",
-          "changes": "This indicates standards work is active, but it is still pre-adoption and not yet a concrete rule for teams.",
+          "happened": "W3C continues work on an Agentic Web Working Group charter.",
+          "changes": "This shows standards work is active, but still pre-adoption and not a concrete rule for teams.",
           "verdict": "Track",
           "role": "Context",
           "evidence": "AI @ W3C Work on the draft charter for an Agentic Web Working Group continues with 12 pull requests merged in November and 12 more under consideration , aiming to start a W3C Member review in the upcoming weeks, with a t"
@@ -434,15 +398,13 @@
       "further": [],
       "history": [
         {
-          "at": "2026-12-08T10:45:03.815Z",
+          "at": "2026-12-08T10:53:36.099Z",
           "kind": "New",
-          "reason": "Current primary-source and reporting evidence show mounting governance pressure, even though the standards are still unsettled.",
+          "reason": "This adds a current, designer-facing obligation around disclosure and trust signaling that is separate from the repo and trust-brand questions.",
           "before": null,
-          "after": "There is enough current evidence to say the pressure is real, but not that the rules are settled. AWS says exposed AI systems are now a fast-growing attack target, the NSA is pushing a quicker move to post-quantum cryptography, OpenAI is arguing for adaptable capability limits and safety thresholds, and W3C is still in discussion mode on agentic web governance and accessibility tooling. For designers, the immediate impact is not a new standard to follow, but a stronger expectation that interfaces, trust signals, and operational controls prove what the system is doing and who can rely on it.",
+          "after": "Yes. Current legal and standards material points in the same direction: the EU AI Act guidelines require people to be explicitly informed when they interact with AI, and W3C’s recent work shows related standards activity around agentic web governance and accessible authoring tools. The design consequence is concrete: disclosure, markings, and trust cues are becoming interface requirements, not just policy text, but the precise interaction patterns are still unsettled.",
           "sourceIds": [
-            "1c13fa6ec8aaefe6",
-            "5ac9a620ffee4ba6",
-            "9dc849ef974bf4ca",
+            "01de7a09e4fc5401",
             "b23f2a24018333ff"
           ]
         }
@@ -637,17 +599,132 @@
           ]
         }
       ]
+    },
+    {
+      "id": "25",
+      "threadId": "2026-12-07:are-vendors-and-regulators-converging-on-stronger-proof-and-cont",
+      "slug": "are-vendors-and-regulators-converging-on-stronger-proof-and-cont",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UI",
+        "UX"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Proof of oversight** in AI systems",
+      "question": "Are vendors and regulators converging on stronger proof and control for AI systems?",
+      "answer": "There is enough current evidence to say the pressure is real, but not that the rules are settled. AWS says exposed AI systems are now a fast-growing attack target, the NSA is pushing a quicker move to post-quantum cryptography, OpenAI is arguing for adaptable capability limits and safety thresholds, and W3C is still in discussion mode on agentic web governance and accessibility tooling. For designers, the immediate impact is not a new standard to follow, but a stronger expectation that interfaces, trust signals, and operational controls prove what the system is doing and who can rely on it.",
+      "why": "This affects product and system design because trust, safety, and governance are becoming visible interface requirements.",
+      "uncertainty": "These sources point in the same direction, but they are not a finalized cross-industry standard. I would revisit this if a concrete, adopted framework or audited implementation showed how teams are actually proving control in products.",
+      "counts": {
+        "total": 4,
+        "web": 1,
+        "newsletters": 3
+      },
+      "publisherCount": 4,
+      "firstSeen": "2026-12-08",
+      "lastUpdatedAt": "2026-12-08T10:45:03.815Z",
+      "signals": [
+        {
+          "source": "aboutamazon.com",
+          "title": "AWS MadPot findings: Exposed AI systems are a top target for attackers",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "2026-12-03",
+          "publishedAt": "2026-12-03T16:30:28.503Z",
+          "firstCollectedAt": "2026-12-08T04:02:34.000Z",
+          "sourceId": "1c13fa6ec8aaefe6",
+          "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+          "happened": "AWS says AI has become its fastest-growing target and that exposed AI systems are drawing adversaries faster than other technologies.",
+          "changes": "The report quantifies attack growth and recommends treating model servers, inference APIs, and MCP endpoints as core production assets.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "AI has become the fastest-growing target As more companies adopt AI, they create new openings for adversaries, and AI systems are now drawing adversaries’ attention faster than all other technologies we track combined."
+        },
+        {
+          "source": "handelsblatt.com",
+          "title": "KI: NSA empfiehlt schnellen Wechsel zu neuer Verschlüsselung",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "2026-12-02",
+          "publishedAt": "2026-12-02T19:34:17.000Z",
+          "firstCollectedAt": "2026-12-08T04:02:34.000Z",
+          "sourceId": "5ac9a620ffee4ba6",
+          "url": "https://www.handelsblatt.com/technik/ki/ki-nsa-empfiehlt-schnellen-wechsel-zu-neuer-verschluesselung/100274576.html",
+          "happened": "The NSA is urging operators to move quickly to post-quantum cryptography while noting no immediate broad threat to current systems.",
+          "changes": "The article shows official pressure to modernize infrastructure even without declaring an acute present-day break.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Die US-Regierung ruft unter Verweis auf Künstliche Intelligenz zu einem dringenden Umstieg auf modernere Verschlüsselungs-Verfahren auf."
+        },
+        {
+          "source": "openai.com",
+          "title": "Menschen müssen die Kontrolle über die Zukunft behalten | OpenAI",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-08T04:02:34.000Z",
+          "sourceId": "9dc849ef974bf4ca",
+          "url": "https://openai.com/de-DE/index/people-must-remain-in-control-of-the-future",
+          "happened": "OpenAI proposes adjustable capability limits and threshold-based proof of safeguards for more capable systems.",
+          "changes": "The essay argues for shared safety standards, but it remains a proposal rather than evidence of adoption.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Wir schlagen zwei Grundsätze für die Gestaltung solcher Standards vor: Erstens sollte es anpassbare Grenzen dafür geben, wie intelligent Superintelligenz im Verhältnis zum Menschen werden darf."
+        },
+        {
+          "source": "w3.org",
+          "title": "W3C Newsletter - November 2026 | 2026 | Blog | W3C",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-07",
+          "publishedAt": "2026-12-07T13:29:00.000Z",
+          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
+          "sourceId": "b23f2a24018333ff",
+          "url": "https://www.w3.org/blog/2026/w3c-newsletter-november-2026",
+          "happened": "W3C’s November newsletter says work on an Agentic Web Working Group charter and an accessibility charter is continuing.",
+          "changes": "This indicates standards work is active, but it is still pre-adoption and not yet a concrete rule for teams.",
+          "verdict": "Track",
+          "role": "Context",
+          "evidence": "AI @ W3C Work on the draft charter for an Agentic Web Working Group continues with 12 pull requests merged in November and 12 more under consideration , aiming to start a W3C Member review in the upcoming weeks, with a t"
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-08T10:45:03.815Z",
+          "kind": "New",
+          "reason": "Current primary-source and reporting evidence show mounting governance pressure, even though the standards are still unsettled.",
+          "before": null,
+          "after": "There is enough current evidence to say the pressure is real, but not that the rules are settled. AWS says exposed AI systems are now a fast-growing attack target, the NSA is pushing a quicker move to post-quantum cryptography, OpenAI is arguing for adaptable capability limits and safety thresholds, and W3C is still in discussion mode on agentic web governance and accessibility tooling. For designers, the immediate impact is not a new standard to follow, but a stronger expectation that interfaces, trust signals, and operational controls prove what the system is doing and who can rely on it.",
+          "sourceIds": [
+            "1c13fa6ec8aaefe6",
+            "5ac9a620ffee4ba6",
+            "9dc849ef974bf4ca",
+            "b23f2a24018333ff"
+          ]
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-08T10:45:03.815Z",
-  "lastCollectedAt": "2026-12-08T10:45:03.815Z",
-  "crawlCompletedAt": "11:45",
+  "generatedAt": "2026-12-08T10:53:36.099Z",
+  "lastCollectedAt": "2026-12-08T10:53:36.099Z",
+  "crawlCompletedAt": "11:53",
   "finalizedAt": null,
-  "revision": "47617122d106",
-  "sourceCount": 42,
+  "revision": "c1de7402ef16",
+  "sourceCount": 44,
   "webSourceCount": 7,
-  "teamContributionCount": 8,
+  "teamContributionCount": 7,
   "sourceWarnings": [
-    "64 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "66 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }

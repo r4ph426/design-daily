@@ -1,5 +1,70 @@
 [
   {
+    "id": "8c16b320520a3c4e",
+    "url": "https://design.google/library/code-is-a-design-material",
+    "title": "Code is a Design Material",
+    "source": "design.google",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:53:36.099Z"
+  },
+  {
+    "id": "67e05ad5bba77e8c",
+    "url": "https://design.google/library/control-and-simplicity",
+    "title": "Control and Simplicity in the Age of AI",
+    "source": "design.google",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:53:36.099Z"
+  },
+  {
+    "id": "887cd7c5491cb0dd",
+    "url": "https://design.google/library/design-company-of-year-2026",
+    "title": "Google is Fast Company’s Design Company of the Year",
+    "source": "design.google",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:53:36.099Z"
+  },
+  {
+    "id": "6386ae6f19a9ce7a",
+    "url": "https://design.google/library/the-next-interface-gemini",
+    "title": "Designing the Next Interface with Gemini",
+    "source": "design.google",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:53:36.099Z"
+  },
+  {
+    "id": "01de7a09e4fc5401",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations",
+    "title": "Guidelines on transparency obligations for providers and deployers of certain AI systems | Shaping Europe’s digital future",
+    "source": "digital-strategy.ec.europa.eu",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-08T10:53:36.099Z"
+  },
+  {
     "id": "66ea9a42aee992b4",
     "url": "https://www.itsnicethat.com/articles/nicer-tuesdays-new-york-september-no-ideas-201026",
     "title": "Why self-publishing pays off: No Ideas studio on the journey behind building their own imprint",
@@ -17,9 +82,10 @@
     "url": "https://www.w3.org/blog/2026/whats-new-in-the-w3c-design-system-september-2026",
     "title": "What’s new in the W3C Website Design System | 2026 | Blog | W3C",
     "source": "w3.org",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -113,19 +179,6 @@
       "newsletter inbox"
     ],
     "publishedAt": "2026-11-30T16:15:45.000Z",
-    "discoveredAt": "2026-12-08T04:02:34.000Z",
-    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
-  },
-  {
-    "id": "1c13fa6ec8aaefe6",
-    "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
-    "title": "AWS MadPot findings: Exposed AI systems are a top target for attackers",
-    "source": "aboutamazon.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-03T16:30:28.503Z",
     "discoveredAt": "2026-12-08T04:02:34.000Z",
     "firstCollectedAt": "2026-12-08T04:02:34.000Z"
   },
@@ -494,19 +547,6 @@
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
   },
   {
-    "id": "36f7b9bb148af547",
-    "url": "https://www.linkedin.com/company/postsdesign",
-    "title": "posts.design | LinkedIn",
-    "source": "linkedin.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T06:08:13.000Z",
-    "firstCollectedAt": "2026-12-07T06:08:13.000Z"
-  },
-  {
     "id": "ba28ed5b6e9c7667",
     "url": "https://posts.design/brands",
     "title": "Social media design by brand — posts.design",
@@ -530,19 +570,6 @@
     ],
     "publishedAt": "2026-11-14T16:05:39.000Z",
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
-    "id": "fdd570ee794e9068",
-    "url": "https://microsoft.design/articles/designing-the-first-five-minutes",
-    "title": "Designing the first five minutes - Microsoft Design",
-    "source": "microsoft.design",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-08-13T13:41:17.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
+    "firstCollectedAt": "2026-12-08T10:53:36.099Z"
   }
 ]
