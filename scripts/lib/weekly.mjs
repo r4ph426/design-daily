@@ -19,7 +19,10 @@ export function mergeInventory(previous, incoming, now=new Date()) {
     const firstCollectedAt=[existing?.firstCollectedAt,item.firstCollectedAt].filter(d=>Number.isFinite(Date.parse(d))).sort((a,b)=>Date.parse(a)-Date.parse(b))[0]||item.discoveredAt||now.toISOString();
     inventory.set(url,{id:itemId({url}),url,title:item.title,source:item.source,sourceKind:discoveryKinds.includes('newsletter inbox')?'newsletter inbox':item.sourceKind||existing?.sourceKind||'web crawl',discoveryKinds,publishedAt:item.publishedAt||existing?.publishedAt||null,discoveredAt:existing?.discoveredAt||item.discoveredAt||null,firstCollectedAt});
   }
-  return [...inventory.values()].slice(-200);
+  // Gmail lists newest messages first. Keeping the last entries discarded the
+  // newest newsletters whenever a multi-link import exceeded the queue bound.
+  const date=s=>Date.parse(s.discoveredAt||s.publishedAt||s.firstCollectedAt)||0;
+  return [...inventory.values()].sort((a,b)=>date(b)-date(a)).slice(0,200);
 }
 export function articleText(html) {
   const region=html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i)?.[1] || html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1];

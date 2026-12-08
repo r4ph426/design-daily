@@ -69,6 +69,10 @@ test('inventory retains original dates and newsletter discovery when a feed find
   const first=mergeInventory([],[source(undefined,{sourceKind:'newsletter inbox',firstCollectedAt:'2026-11-23T08:00:00Z',discoveredAt:'2026-11-23T07:00:00Z',excerpt:'private inbox text',gmailMessageId:'private'})],now);
   const merged=mergeInventory(first,[source()],now);assert.equal(merged[0].firstCollectedAt,'2026-11-23T08:00:00Z');assert.equal(merged[0].sourceKind,'newsletter inbox');assert.ok(merged[0].discoveryKinds.includes('web crawl'));assert.ok(!JSON.stringify(merged).includes('private'));
 });
+test('bounded inventory keeps newest newsletter discoveries when Gmail returns newest first',()=>{
+  const incoming=Array.from({length:250},(_,i)=>source(`https://one.example/${i}`,{sourceKind:'newsletter inbox',publishedAt:null,discoveredAt:new Date(now.getTime()-i*60000).toISOString()}));
+  const inventory=mergeInventory([],incoming,now);assert.equal(inventory.length,200);assert.equal(inventory[0].url,incoming[0].url);assert.ok(!inventory.some(s=>s.url===incoming[249].url));
+});
 test('stale previous-week debates cannot return using only old evidence',()=>{
   const old=source(undefined,{publishedAt:'2026-11-23T08:00:00Z',firstCollectedAt:'2026-11-23T08:00:00Z'}),previous={questions:[{signals:[old]}]},edition={questions:[{id:'21',signals:[old]}]};
   assert.throws(()=>validateCurrentEdition(edition,previous,[old],now),/no current evidence/);
