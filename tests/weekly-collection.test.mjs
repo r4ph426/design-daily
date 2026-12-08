@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {extractNewsletterArticles,publicArticleUrl,unwrapNewsletterUrl} from '../scripts/lib/newsletter.mjs';
 import {readNewsletterInbox} from '../scripts/daily-crawl.mjs';
 import {assessCrawlHealth,inspectWeeklyCandidates,selectWeeklyCandidates,validateCurrentEdition} from '../scripts/lib/weekly-collection.mjs';
-import {applyWeeklyReview,articleText,mergeInventory} from '../scripts/lib/weekly.mjs';
+import {applyWeeklyReview,articleText,mergeInventory,passages} from '../scripts/lib/weekly.mjs';
 
 const now=new Date('2026-12-08T11:00:00Z');
 const message=(html,plain='')=>({id:'private-message-id',internalDate:String(now.getTime()),payload:{headers:[{name:'From',value:'Design Digest <private@example.com>'},{name:'Subject',value:'Private newsletter subject'}],mimeType:'multipart/alternative',parts:[{mimeType:'text/html',body:{data:Buffer.from(html).toString('base64url')}},{mimeType:'text/plain',body:{data:Buffer.from(plain).toString('base64url')}}]}});
@@ -75,15 +75,24 @@ test('bounded inventory keeps newest newsletter discoveries when Gmail returns n
 });
 test('stale previous-week debates cannot return using only old evidence',()=>{
   const old=source(undefined,{publishedAt:'2026-11-23T08:00:00Z',firstCollectedAt:'2026-11-23T08:00:00Z'}),previous={questions:[{signals:[old]}]},edition={questions:[{id:'21',signals:[old]}]};
-  assert.throws(()=>validateCurrentEdition(edition,previous,[old],now),/no current evidence/);
+  assert.throws(()=>validateCurrentEdition(edition,previous,[old],now),/no current supporting/);
   const fresh=source('https://new.example/article');edition.questions[0].signals.push(fresh);assert.equal(validateCurrentEdition(edition,previous,[old,fresh],now),edition);
 });
 test('recent newsletter discovery can seed an undated public article without relabeling old sources',()=>{
-  const undated=source(undefined,{publishedAt:null}),edition={questions:[{id:'01',signals:[undated]}]};
+  const undated=source(undefined,{publishedAt:null}),edition={questions:[{id:'01',signals:[undated],uncertainty:'One publisher only.'}]};
   assert.equal(validateCurrentEdition(edition,{questions:[]},[undated],now),edition);
   assert.equal(validateCurrentEdition(edition,{questions:[{signals:[undated]}]},[undated],now),edition);
   const stale={...undated,firstCollectedAt:'2026-11-23T08:00:00Z'};
-  assert.throws(()=>validateCurrentEdition({questions:[{id:'01',signals:[stale]}]},{questions:[{signals:[stale]}]},[stale],now),/no current evidence/);
+  assert.throws(()=>validateCurrentEdition({questions:[{id:'01',signals:[stale]}]},{questions:[{signals:[stale]}]},[stale],now),/no current supporting/);
+});
+test('new unrelated context cannot keep an unchanged old answer in the current week',()=>{
+  const fresh=source(),prior={id:'21',firstSeen:'2026-11-23',answer:'The old answer.',signals:[]};
+  assert.throws(()=>validateCurrentEdition({questions:[{...prior,signals:[fresh]}]},{questions:[prior]},[fresh],now),/unchanged prior-week answer/);
+  const changed={...prior,answer:'A materially revised answer.',uncertainty:'One publisher only.',signals:[{...fresh,role:'Context'}]};
+  assert.throws(()=>validateCurrentEdition({questions:[changed]},{questions:[prior]},[fresh],now),/no current supporting/);
+});
+test('source passages preserve decimal statistics instead of losing the leading digits',()=>{
+  assert.equal(passages('In 2026, 93.9% of home pages had detected WCAG 2 failures. More independent testing is required.')[0].text,'In 2026, 93.9% of home pages had detected WCAG 2 failures.');
 });
 test('health distinguishes messages, article links, verified sources, dated freshness and current topics',()=>{
   const verified=[source(),source('https://two.example/article'),source('https://three.example/article',{sourceKind:'newsletter inbox'})];

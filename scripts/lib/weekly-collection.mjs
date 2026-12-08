@@ -18,8 +18,18 @@ export function currentSource(source,previousUrls,now=new Date()) {
 export function validateCurrentEdition(edition,previous,verified,now=new Date()) {
   const priorUrls=new Set((previous?.questions||[]).flatMap(q=>q.signals.map(s=>s.url)));
   const current=new Set(verified.filter(s=>currentSource(s,priorUrls,now)).map(s=>s.url));
-  for(const question of edition.questions)if(!question.signals.some(s=>current.has(s.url))){
-    throw new Error(`Question ${question.id} has no current evidence. Omit stale prior-week debates from this week's selection; do not relabel old sources as new. Their archive identities remain available.`);
+  for(const question of edition.questions){
+    const prior=previous?.questions?.find(q=>q.threadId===question.threadId||q.id===question.id);
+    if(prior?.firstSeen<weekWindow(now).start&&question.answer===prior.answer){
+      throw new Error(`Question ${question.id} carries an unchanged prior-week answer. Background citations cannot make an old debate this week's story. Omit it unless current relevant evidence materially changes the answer; preserve its archive identity.`);
+    }
+    if(!question.signals.some(s=>current.has(s.url)&&s.role!=='Context')){
+      throw new Error(`Question ${question.id} has no current supporting or challenging evidence. Omit stale prior-week debates from this week's selection; do not relabel old sources as new. Their archive identities remain available.`);
+    }
+    const publishers=new Set(question.signals.map(s=>publisher(s.url)));
+    if(publishers.size===1&&!/single (?:publisher|source)|one (?:publisher|source)|same publisher|one publication|illustrative|not independent|(?:not|cannot|doesn.t).*establish.*(?:trend|consensus)/i.test(`${question.answer} ${question.uncertainty}`)){
+      throw new Error(`Question ${question.id} has only one source publisher. Explicitly identify that evidence limit in uncertainty; frame examples as illustrative, not as evidence of an industry-wide trend.`);
+    }
   }
   return edition;
 }

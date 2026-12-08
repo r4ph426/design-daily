@@ -38,7 +38,7 @@ export function articleText(html) {
   return region.replace(/<(script|style|nav|header|footer|aside)\b[^>]*>[\s\S]*?<\/\1>/gi,' ');
 }
 export function passages(text) {
-  return (text.match(/[^.!?]+[.!?]+(?:\s|$)|[^.!?]+$/g)||[]).map(s=>s.trim()).filter(s=>s.length>=30).slice(0,100).map((text,i)=>({id:`p${i}`,text:text.slice(0,220)}));
+  return text.split(/(?<=[.!?])\s+/u).map(s=>s.trim()).filter(s=>s.length>=30).slice(0,100).map((text,i)=>({id:`p${i}`,text:text.slice(0,220)}));
 }
 const str={type:'string'}, arr={type:'array',items:str};
 const signalProperties={sourceId:str,passageId:str,happened:str,changes:str,verdict:{type:'string',enum:['Must read','Read','Track']},role:{type:'string',enum:['Supports','Challenges','Context']}};
