@@ -85,7 +85,7 @@ export function applyWeeklyReview(previous, review, sources, now=new Date(), {al
     const changed=!prior||changedFields.length>0;
     const newEvidence=signals.some(s=>!prior?.signals.some(p=>p.url===s.url));
     if(prior&&proposal.change==='Unchanged'&&(changed||newEvidence))throw new Error(`An unchanged question cannot silently change. Question ${id}; changed fields: ${changedFields.join(', ')||'none'}; new evidence: ${newEvidence}. Restore unchanged text verbatim or declare and explain a supported material change.`);
-    if(prior&&proposal.answer!==prior.answer&&!['Answer revised','Correction'].includes(proposal.change))throw new Error('Changed answers must be explicitly identified.');
+    if(prior&&proposal.answer!==prior.answer&&!['Answer revised','Correction'].includes(proposal.change))throw new Error(`Changed answers must be explicitly identified. Question ${id} declares ${proposal.change}; retain the exact previous answer or use Answer revised with genuinely new relevant evidence. Older unchanged questions belong in the archive.`);
     if(prior&&changed&&!newEvidence&&proposal.change!=='Correction')throw new Error('Answer changes need new evidence or an explicit correction.');
     if((changed||newEvidence)&&!proposal.changeReason.trim())throw new Error('Material changes need an explanation.');
     if(!prior&&proposal.change!=='New')throw new Error('New questions must be identified as new.');
