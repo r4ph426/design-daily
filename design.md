@@ -164,7 +164,7 @@ In the seven-module Today field, each numbered editorial title starts in the lef
 
 The Today panel eyebrows (`The question`, `Editorial context`, and `Sources`) use coral. Bookmark controls and the source disclosure use sage. The disclosure is a 48px-high transparent secondary button with 14px horizontal padding, a complete sage outline, a semibold label and a bold trailing chevron. Reuse the shared full-row hover surface and yellow keyboard focus outline; do not add hover underlines.
 
-As of 6 October 2026, `What I came across` is suspended from the current product interface. Remove its navigation, mounted route, manifest link and service-worker registration from the main entry. Preserve its implementation and private data for a separate conversation.
+As of 8 December 2026, `What I came across` is retired. Remove it from desktop and mobile navigation and unmount its public and private views. Former inspiration URLs return to Today in both app entries. Keep its manifest and service worker unregistered, release any earlier inspiration service-worker registration, disable the Vite companion service, and pause the recurring Savee refresh. Preserve its implementation, published reference data, private collections, drafts and credentials. Earlier inspiration designs below are historical reference, not active product direction.
 
 ### Archive
 
@@ -290,6 +290,8 @@ Simple Close icon (6 October 2026): all Close actions use the same shared X made
 
 
 ### Inspiration canvas published · 6 October 2026
+
+Historical specification. This feature was retired on 8 December 2026; the retirement direction above supersedes its navigation, route and refresh behavior.
 
 The user authorised publishing What I came across to main. Use V2 Image bands by default, retain week pagination and earlier layouts, and expose the inspiration tab across the shared navigation with Privacy at the right. Keep personal records in private per-browser IndexedDB and never ship owner captures. Public capture/import/export and crawler-to-personal saving work without credentials; enrichment and provider sync remain local-service capabilities. Header, point cursor and simple line Close icons use the existing shared system.
 

@@ -9,7 +9,7 @@ import { GridHeader } from "./GridHeader.jsx";
 import { validateEditionTaxonomy } from "./taxonomy.js";
 import { normalizeArchiveDays } from "./archive.jsx";
 import { PrototypeArchive, PrototypeToolbox } from "./grid-prototype-routes.jsx";
-import { editorialHref, publishedHref } from "./editorial-routes.js";
+import { editorialHref, publishedHref, redirectRetiredInspiration } from "./editorial-routes.js";
 import { useSquareLayouts } from "./useSquareLayouts.js";
 import { HighlightedText } from "./HighlightedText.jsx";
 import { SecondaryButton } from "./SecondaryButton.jsx";
@@ -47,6 +47,7 @@ function sourceDomain(signal) {
 }
 
 function prototypeRoute() {
+  redirectRetiredInspiration();
   const hash = window.location.hash;
   const [path, query = ""] = hash.replace(/^#\/?/, "").split("?");
   if (readingDesk && path.startsWith("questions/")) return { name: "archive", category: "All" };

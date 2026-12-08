@@ -20,7 +20,6 @@ const descriptors = {
   archive: "A searchable record of questions shaping design",
   toolbox: "An editorial guide to tools for design teams",
   privacy: "",
-  inspiration: "ra.re · Design Assets & Sources",
 };
 
 export function GridHeader({ date, route, hidden = false, quiet = false, onReveal }) {
@@ -40,7 +39,6 @@ export function GridHeader({ date, route, hidden = false, quiet = false, onRevea
     {name:'today',label:'This week',href:editorialHref()},
     {name:'archive',label:'Archive',href:editorialHref('/archive')},
     {name:'toolbox',label:'Toolbox',href:editorialHref('/toolbox')},
-    {name:'inspiration',label:'What I came across',href:`${import.meta.env.BASE_URL}#/inspiration`},
     {name:'privacy',label:'Privacy',href:publishedHref('/privacy')},
   ];
   function link(destination,extra=''){return <a key={destination.name} className={`${destination.name}-nav-link ${route===destination.name?'active':''} ${extra}`} aria-current={route===destination.name?'page':undefined} href={destination.href} onClick={()=>setMoreOpen(false)}>{destination.label}</a>;}

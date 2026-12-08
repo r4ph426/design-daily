@@ -1,3 +1,8 @@
+export function redirectRetiredInspiration() {
+  if (!/^#\/?inspiration(?:[/?]|$)/.test(window.location.hash)) return;
+  window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}#/`);
+}
+
 export function publishedHref(route = "") {
   return `${import.meta.env.BASE_URL}#${route}`;
 }

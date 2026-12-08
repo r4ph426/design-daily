@@ -43,7 +43,6 @@
  .prototype-nav .privacy-nav-link::after {display:none;}
 }
 
-.prototype-nav .inspiration-nav-link {grid-column:4 / 7;}
 
 .prototype-more-trigger,.prototype-more-panel {display:none;}
 .prototype-nav-sr {position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}

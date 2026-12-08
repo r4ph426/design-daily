@@ -93,6 +93,8 @@ Public crawls use DNS validation and socket pinning on each redirect, HTTP/HTTPS
 
 ## What I came across: Rapha’s public weekly journal
 
+Retired on 8 December 2026. The app no longer mounts this feature or runs its Vite companion service, its navigation entry is removed, and old inspiration URLs return to the current edition. The recurring Savee refresh is paused. Source files and collection data are preserved; the notes below describe the archived implementation.
+
 The live `#/inspiration` route reads a shared public snapshot from `public/data/inspiration.json`. Visitors see the same approved discoveries, including image and video references, grouped by publication week. They can search, open details, browse and follow source links. They cannot edit, capture into or connect accounts to the published journal. The initial Week 41 publication contains the six new Savee references explicitly approved on 7 October 2026. Original Savee save dates are unavailable; the week is confirmed by the owner.
 
 Loopback origins retain the private capture/import/export and account workspace; `?audience=public` previews the public journal locally. Private SQLite data, IndexedDB records, notes, projects, raw account batches and tokens are never copied into the public snapshot. The existing scheduled Savee connector still imports privately and does not publish automatically.

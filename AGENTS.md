@@ -1,5 +1,7 @@
 # Prototype Instructions
 
+- On 8 December 2026 the user retired `What I came across`. Remove it from desktop and mobile navigation, unmount both public and private inspiration views, redirect former inspiration URLs to Today in the main and prototype entries, and disable the Vite inspiration service and recurring Savee refresh. Preserve source files, published reference data, private collections, drafts, and provider credentials. This supersedes earlier inspiration review and activation instructions; do not restore the feature without a new user request.
+
 ## Footer consistency
 
 - All raster-aligned surfaces use the shared `--grid-inset: 0.75px` token, including header cells, content panels, Privacy surfaces, and footer cells. Keep the raster strokes at 1px and subtract twice the inset from snapped panel dimensions.
