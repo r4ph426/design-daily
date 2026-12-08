@@ -189,3 +189,11 @@ Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts
 - The user selected a 5–9 minute weekday reading experience, between a quick update and a long newspaper read. Support orientation, current answers and optional deeper source notes without inflating weak content.
 
 - On 26 October 2026 the user explicitly approved publishing the reviewed three-question editorial correction: remove the peripheral IoT charter question from the weekly selection, qualify workflow and culture claims, and add dated METR research together with its later methodological limitations. Preserve the question URLs and dated correction history.
+
+
+## Crawl repair and early warnings, 8 December 2026
+
+- Read the newsforrapha newsletter inbox in detail with the existing read-only Gmail authorization. Extract individual article links from the full HTML/plain MIME bodies, including pagination and attachment-backed text. Resolve tracking links through the bounded public fetcher; never trigger unsubscribe, feedback, survey or subscription actions. Verify the configured mailbox before reading messages.
+- Keep raw inbox content, recipient addresses, message IDs and personalized tracking URLs private. Only independently fetched clean public articles may become model evidence or published citations. Preserve newsletter discovery provenance and count mails, discovered links, verified articles and selected questions separately. Newsletter receipt is never an article publication date.
+- Give current newsletter discoveries and regular web feeds fair consideration independently of prior questions. Do not retain unchanged prior-week debates without current evidence. Preserve archived questions, stable URLs, history and original dates. Keep the four-question ceiling and do not pad weak weeks.
+- Flag insufficient material during the week through a notification. The current-chat weekday check runs at 10:00 Europe/Berlin; report a failed inbox/crawl, only unchanged older questions, fewer than three current independent source publishers, or fewer than two current topics by Wednesday. Keep diagnostics factual and distinguish undated discoveries from dated fresh reporting.

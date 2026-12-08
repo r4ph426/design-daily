@@ -30,7 +30,7 @@ export function normalizeWeeklyReview(previous,review,sources) {
 
 // Every attempt passes the same editorial validator. Nothing is saved until
 // a complete review succeeds; retries do not repeat collection or publication.
-export async function reviewWithRetry(previous, sources, now, generate, {warn=console.warn}={}) {
+export async function reviewWithRetry(previous, sources, now, generate, {warn=console.warn,validate=edition=>edition,applyOptions={}}={}) {
   let repair=null;
   for(let attempt=1;attempt<=3;attempt++){
     // Transport/API failures propagate rather than being called editorial errors.
@@ -38,7 +38,7 @@ export async function reviewWithRetry(previous, sources, now, generate, {warn=co
     let review;
     try {
       review=JSON.parse(output);
-      return applyWeeklyReview(previous,normalizeWeeklyReview(previous,review,sources),sources,now);
+      return validate(applyWeeklyReview(previous,normalizeWeeklyReview(previous,review,sources),sources,now,applyOptions));
     } catch(error) {
       const reason=error instanceof SyntaxError?'The review is not valid JSON.':error.message;
       warn(`Weekly review validation rejected attempt ${attempt}/3: ${reason}`);
