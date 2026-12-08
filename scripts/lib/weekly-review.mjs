@@ -1,4 +1,4 @@
-import {applyWeeklyReview} from './weekly.mjs';
+import {applyWeeklyReview,publisher} from './weekly.mjs';
 
 // "Unchanged" is a carry-forward operation, not a request to rewrite stored
 // editorial text. Repeated valid references count once; invalid references stay
@@ -19,7 +19,17 @@ export function normalizeWeeklyReview(previous,review,sources) {
       const source=sourceMap.get(signal.sourceId),old=unchanged&&prior.signals.find(s=>s.url===source?.url);
       return old?{...signal,happened:old.happened,changes:old.changes,verdict:old.verdict,role:old.role}:signal;
     });
-    if(!unchanged)return {...proposal,signals};
+    if(!unchanged){
+      const result={...proposal,signals};
+      const publishers=new Set(signals.map(s=>sourceMap.get(s.sourceId)).filter(Boolean).map(s=>publisher(s.url)));
+      // Provenance is a computed fact, not a model wording requirement. Add this
+      // limit before a new question's initial history is created; never rewrite
+      // an existing question's stored uncertainty on a no-change operation.
+      if(!prior&&publishers.size===1&&!/single (?:publisher|source)|one (?:publisher|source)|same publisher|one publication|illustrative|not independent/i.test(result.uncertainty||'')){
+        result.uncertainty=`${result.uncertainty||''} These examples come from a single publisher and do not establish an industry-wide trend.`.trim();
+      }
+      return result;
+    }
     const retained={...proposal,signals,changeReason:''};
     for(const key of ['answer','question','why','uncertainty','editorialTitle','category','tags','aiLens'])retained[key]=prior[key];
     const added=[...new Map(signals.map(s=>sourceMap.get(s.sourceId)).filter(s=>s&&!prior.signals.some(p=>p.url===s.url)).map(s=>[s.url,s])).values()];
