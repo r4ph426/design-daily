@@ -122,7 +122,7 @@ function SignalDetails({ question, records, date, onClose }) {
   );
 }
 
-function EditorialSpread({ question, records, date, editorialTitle, isOpen, isSaved, onToggle, onSave }) {
+function EditorialSpread({ question, number, records, date, editorialTitle, isOpen, isSaved, onToggle, onSave }) {
   const detailId = `prototype-details-${question.id}`;
   const disclosureRef = useRef(null);
   const closeNotes = () => {
@@ -141,7 +141,7 @@ function EditorialSpread({ question, records, date, editorialTitle, isOpen, isSa
       }
     }}>
       <div className="editorial-heading content-panel">
-        <span className="editorial-sequence" aria-hidden="true">{question.id}</span>
+        <span className="editorial-sequence" aria-hidden="true">{number}</span>
         <div className="editorial-heading-copy">
           <h2 id={`prototype-title-${question.id}`}><button type="button" aria-expanded={isOpen} aria-controls={detailId} onClick={onToggle}><HighlightedText text={editorialTitle} as="em" /></button></h2>
           <div className="editorial-tags" aria-label="Question categories">{categories.map((category) => <a key={category} href={editorialHref(`/archive?category=${encodeURIComponent(category)}`)}>{category} <span aria-hidden="true">↗</span></a>)}{question.aiLens && <AiLensBadge />}</div>
@@ -298,10 +298,10 @@ export function GridPrototype() {
           {route.name === "today" && <>
           <TodayOpening edition={edition} questions={questions} headline={headline} summary={summary} mobile={mobile} />
 
-          {questions.map((question) => {
+          {questions.map((question, index) => {
             const savedKey = `${edition.date}:${question.slug}`;
             const editorialTitle = question.editorialTitle || editorialTitles[question.slug] || question.question;
-            return <EditorialSpread key={question.id} question={question} records={archiveRecords} date={edition.date} editorialTitle={editorialTitle} isOpen={Boolean(openQuestions[question.id])} isSaved={Boolean(savedQuestions[savedKey])} onToggle={() => setOpenQuestions((state) => ({ ...state, [question.id]: !state[question.id] }))} onSave={() => setSavedQuestions((state) => ({ ...state, [savedKey]: !state[savedKey] }))} />;
+            return <EditorialSpread key={question.id} question={question} number={String(index + 1).padStart(2, "0")} records={archiveRecords} date={edition.date} editorialTitle={editorialTitle} isOpen={Boolean(openQuestions[question.id])} isSaved={Boolean(savedQuestions[savedKey])} onToggle={() => setOpenQuestions((state) => ({ ...state, [question.id]: !state[question.id] }))} onSave={() => setSavedQuestions((state) => ({ ...state, [savedKey]: !state[savedKey] }))} />;
           })}
           {mobile && <section className="today-contribution" aria-label="Contribute an article"><TodayIntake /></section>}
           </>}

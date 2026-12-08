@@ -1,0 +1,104 @@
+name: Check weekly crawl health
+
+on:
+  schedule:
+    - cron: "0 10 * * 1-5"
+      timezone: "Europe/Berlin"
+  workflow_run:
+    workflows: [Collect and publish the weekly edition]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      check_only:
+        description: Inspect real crawl health and email configuration without sending or changing delivery state
+        type: boolean
+        default: true
+  push:
+    branches: [main, codex/github-crawl-alerts]
+    paths:
+      - .github/workflows/weekly-health.yml
+      - scripts/weekly-health.mjs
+      - scripts/lib/weekly-health.mjs
+      - scripts/lib/weekly-health-store.mjs
+      - tests/weekly-health.test.mjs
+
+concurrency:
+  group: design-daily-weekly-health
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  check:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.head_repository.full_name == github.repository && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.event != 'push')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: ${{ github.ref == 'refs/heads/main' && 'github-pages' || 'weekly-review-validation' }}
+    steps:
+      - name: Check out trusted source
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref == 'refs/heads/main' && 'main' || github.sha }}
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: Test alert thresholds and delivery boundaries
+        run: node --test tests/weekly-health.test.mjs tests/toolbox-email.test.mjs
+
+      - name: Find the latest production crawl
+        id: crawl
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/weekly-health.mjs --discover
+
+      - name: Read current crawl diagnostics
+        if: steps.crawl.outputs.has_health_artifact == 'true'
+        uses: actions/download-artifact@v5
+        with:
+          name: weekly-crawl-health
+          run-id: ${{ steps.crawl.outputs.crawl_run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: .private/weekly-health/current-crawl
+
+      - name: Assess coverage and suppress repeated incidents
+        id: health
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/weekly-health.mjs --prepare
+
+      - name: Verify the existing weekly email configuration
+        if: github.ref == 'refs/heads/main' && (steps.health.outputs.should_send == 'true' || github.event_name == 'workflow_dispatch')
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          TOOLBOX_EMAIL_FROM: ${{ secrets.TOOLBOX_EMAIL_FROM || vars.TOOLBOX_EMAIL_FROM || 'hello@ra-re.agency' }}
+          TOOLBOX_EMAIL_TO: ${{ secrets.TOOLBOX_EMAIL_TO }}
+        run: node scripts/weekly-health.mjs --check-mail
+
+      - name: Deliver a new incident or record recovery
+        if: github.ref == 'refs/heads/main' && github.event_name != 'push' && !inputs.check_only
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WEEKLY_HEALTH_SEND_ALLOWED: 'true'
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          TOOLBOX_EMAIL_FROM: ${{ secrets.TOOLBOX_EMAIL_FROM || vars.TOOLBOX_EMAIL_FROM || 'hello@ra-re.agency' }}
+          TOOLBOX_EMAIL_TO: ${{ secrets.TOOLBOX_EMAIL_TO }}
+        run: node scripts/weekly-health.mjs --deliver
+
+      - name: Retain health assessment for inspection
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-health-assessment
+          path: |
+            .private/weekly-health/assessment.json
+            .private/weekly-health/preview.html
+            .private/weekly-health/preview.txt
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 30

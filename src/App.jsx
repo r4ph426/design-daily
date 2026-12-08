@@ -298,11 +298,11 @@ function SourceList({ question }) {
   );
 }
 
-function QuestionBlock({ question, isOpen, isSaved, onToggle, onSave }) {
+function QuestionBlock({ question, number, isOpen, isSaved, onToggle, onSave }) {
   return (
     <article className={`question-block ${isOpen ? "open" : ""}`} id={question.slug}>
       <div className="question-number">
-        <span className="question-sequence">{question.id}</span>
+        <span className="question-sequence">{number}</span>
         <small className="category-list">{[question.category, ...question.tags.filter((tag) => tag !== question.category)].join(" · ")}</small>
         {question.aiLens && <AiLensBadge />}
       </div>
@@ -721,9 +721,9 @@ export function App() {
         <ArticleIntake />
       </section>
       <section className="questions" aria-label="Today’s questions">
-        {questions.map((question) => {
+        {questions.map((question, index) => {
           const bookmarkKey = `${edition.date}:${question.slug}`;
-          return <QuestionBlock key={question.id} question={question} isOpen={Boolean(openQuestions[question.id])} isSaved={Boolean(savedQuestions[bookmarkKey])} onToggle={() => setOpenQuestions((state) => ({ ...state, [question.id]: !state[question.id] }))} onSave={() => toggleBookmark(bookmarkKey)} />;
+          return <QuestionBlock key={question.id} question={question} number={String(index + 1).padStart(2, "0")} isOpen={Boolean(openQuestions[question.id])} isSaved={Boolean(savedQuestions[bookmarkKey])} onToggle={() => setOpenQuestions((state) => ({ ...state, [question.id]: !state[question.id] }))} onSave={() => toggleBookmark(bookmarkKey)} />;
         })}
       </section>
       </>}
