@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {extractNewsletterArticles,publicArticleUrl,unwrapNewsletterUrl} from '../scripts/lib/newsletter.mjs';
 import {readNewsletterInbox} from '../scripts/daily-crawl.mjs';
-import {assessCrawlHealth,editorialEvidence,inspectWeeklyCandidates,selectWeeklyCandidates,validateCurrentEdition} from '../scripts/lib/weekly-collection.mjs';
-import {applyWeeklyReview,articleText,mergeInventory,passages} from '../scripts/lib/weekly.mjs';
+import {assessCrawlHealth,currentEditorialEvidence,editorialEvidence,inspectWeeklyCandidates,selectWeeklyCandidates,validateCurrentEdition} from '../scripts/lib/weekly-collection.mjs';
+import {applyWeeklyReview,articleText,mergeInventory,passages,weeklySchemaForSources} from '../scripts/lib/weekly.mjs';
 
 const now=new Date('2026-12-08T11:00:00Z');
 const message=(html,plain='')=>({id:'private-message-id',internalDate:String(now.getTime()),payload:{headers:[{name:'From',value:'Design Digest <private@example.com>'},{name:'Subject',value:'Private newsletter subject'}],mimeType:'multipart/alternative',parts:[{mimeType:'text/html',body:{data:Buffer.from(html).toString('base64url')}},{mimeType:'text/plain',body:{data:Buffer.from(plain).toString('base64url')}}]}});
@@ -98,6 +98,11 @@ test('editor receives explicit evidence eligibility while old publication dates 
   const fresh=source(),old=source('https://old.example/article',{publishedAt:'2026-11-23T08:00:00Z',firstCollectedAt:'2026-11-23T08:00:00Z',text:'not needed by the model'}),undated=source('https://new.example/article',{publishedAt:null});
   const evidence=editorialEvidence([fresh,old,undated],{questions:[{signals:[old]}]},now);
   assert.deepEqual(evidence.map(s=>s.currentEvidence),[true,false,true]);assert.equal(evidence[1].freshness,'Background evidence only');assert.ok(!('text' in evidence[1]));assert.equal(evidence[1].publishedAt,old.publishedAt);
+});
+test('old background articles cannot be selected as current citations by the generation schema',()=>{
+  const fresh=source(undefined,{passages:[{id:'p0',text:'Current original public evidence.'}]}),old=source('https://old.example/article',{publishedAt:'2026-08-13T08:00:00Z',passages:[{id:'p1',text:'Older background only.'}]});
+  const evidence=currentEditorialEvidence([fresh,old],{questions:[]},now),schema=weeklySchemaForSources(evidence);
+  assert.deepEqual(evidence.map(s=>s.url),[fresh.url]);assert.deepEqual(schema.properties.questions.items.properties.signals.items.properties.sourceId.enum,[fresh.id]);assert.equal(old.publishedAt,'2026-08-13T08:00:00Z');
 });
 test('health distinguishes messages, article links, verified sources, dated freshness and current topics',()=>{
   const verified=[source(),source('https://two.example/article'),source('https://three.example/article',{sourceKind:'newsletter inbox'})];

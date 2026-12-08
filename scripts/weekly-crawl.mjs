@@ -2,7 +2,7 @@ import {reviewWithRetry} from './lib/weekly-review.mjs';
 import {researchWeeklyQuestions} from './lib/weekly-research.mjs';
 import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {crawlSource,readNewsletterInbox,readSharedArticles,markSharedArticlesProcessed,writeEdition} from './daily-crawl.mjs';
-import {assessCrawlHealth,editorialEvidence,inspectWeeklyCandidates,selectWeeklyCandidates,validateCurrentEdition} from './lib/weekly-collection.mjs';
+import {assessCrawlHealth,currentEditorialEvidence,inspectWeeklyCandidates,selectWeeklyCandidates,validateCurrentEdition} from './lib/weekly-collection.mjs';
 import {canonicalUrl,dedupeItems,extractResponseText} from './lib/crawler.mjs';
 import {mergeInventory,weeklySchemaForSources,weekWindow} from './lib/weekly.mjs';
 
@@ -40,7 +40,7 @@ async function main(){
   let {verified,rejections}=await inspectWeeklyCandidates(selected,{now});
   // Research only independently fetched public article titles, never inbox text,
   // subjects, recipient identities or personalized redirect links.
-  const researched=collectOnly?[]:await researchWeeklyQuestions(activePrevious,verified,now).catch(()=>{warnings.push('Targeted research was unavailable; this review used the verified regular-feed sources.');return [];});
+  const researched=collectOnly?[]:await researchWeeklyQuestions(activePrevious,currentEditorialEvidence(verified,previous,now),now).catch(()=>{warnings.push('Targeted research was unavailable; this review used the verified regular-feed sources.');return [];});
   const researchCandidates=mergeInventory([],researched,now).filter(s=>!verified.some(v=>v.url===s.url));
   if(researchCandidates.length){
     const research=await inspectWeeklyCandidates(researchCandidates,{now});
@@ -59,6 +59,10 @@ async function main(){
     return;
   }
   let generationAttempt=0;
+  // Enforce eligibility in the evidence inventory and schema, not just in prose.
+  // Earlier citations remain attached to existing threads automatically.
+  const generationSources=currentEditorialEvidence(verified,previous,now);
+  if(!generationSources.length)throw new Error('No current public evidence is available for this week. Keeping the existing edition.');
   const archiveContext=(previous?.questions||[]).filter(q=>!activePrevious.includes(q)).map(q=>({id:q.id,question:q.question}));
   const edition=await reviewWithRetry(existing||latest,verified,now,async repair=>{
     const response=await fetch('https://api.openai.com/v1/responses',{
@@ -75,11 +79,12 @@ async function main(){
         'Keep the current answer substantial but concise (80 to 130 words), provisional where necessary. Aim for a 5 to 9 minute complete edition, including source notes; never pad to meet a word count. Why should explain the concrete consequence for my work, without repeating the answer. Uncertainty must state what remains unknown and what evidence would change the answer. Never force a definitive answer by Friday.',
         'For existing questions preserve question, answer, why, uncertainty and editorialTitle verbatim when nothing material changed and set change Unchanged. With new citations only use Evidence added; with changed conclusions use Answer revised. Corrections without new sources must explicitly use Correction and name the error. New questions use New and empty existingId. Every material change needs changeReason explaining its actual consequence, not a stylistic rewrite.',
         'Write a concrete 8 to 11 word headline with one meaningful phrase in double asterisks and a 3 to 6 word editorialTitle per question, also with one emphasized phrase. Summary is two concise sentences about the state of the week. English, natural sentence case, no em dashes, no all caps. Category tags use only UI, UX, Process or Culture; AI is a separate aiLens boolean.',
+        'The headline and summary must describe only the questions you actually select. Do not mention an onboarding, standards, W3C, or other story merely because it occurs in the source inventory when it is absent from the selected questions.',
         'Do not mistake newsletter discovery dates for publication dates. Unknown publication dates must be identified as undated discoveries, not fresh releases. Every selected question needs at least one current supporting or challenging source: published in the past seven days, or an undated public source newly discovered this week. Older sources can only support background. A prior-week question with an unchanged answer must move to the archive, even if background citations were added. It may return only when relevant current evidence materially changes the answer, not through a stylistic rewrite. Every citation must actually address the question; unrelated AI transparency news cannot support an accessibility-testing question.',
         'Each source has a server-computed currentEvidence boolean and freshness label. Every selected question MUST cite at least one source with currentEvidence true in a Supports or Challenges role. Do not select a question whose only current source is Context. currentEvidence false sources may be background only; never infer or override the eligibility flag from an article title or newsletter receipt.',
         'If all citations for a question share one publisher, state that explicitly in uncertainty and describe the examples as illustrative. Do not infer an industry-wide trend from that set. Count independent articles separately from anecdotes within one article; never describe two cited articles as three sources. Keep claims within what the cited public text establishes.',
         'If validation feedback is supplied, repair the rejected review against the original previous questions and source passages. Restore verbatim text for stylistic drift; do not label a stylistic rewrite as Correction. Correction requires a factual error. Do not remove a current question merely to evade validation; omit stale prior-week questions that have no current evidence and leave them in the archive.',
-      ].join(' '),input:JSON.stringify({repair,week:window,previous:activePrevious,archiveContext,sources:editorialEvidence(verified,previous,now)}),text:{format:{type:'json_schema',name:'weekly_edition',strict:true,schema:weeklySchemaForSources(verified)}}}),signal:AbortSignal.timeout(180000)
+      ].join(' '),input:JSON.stringify({repair,week:window,previous:activePrevious,archiveContext,sources:generationSources}),text:{format:{type:'json_schema',name:'weekly_edition',strict:true,schema:weeklySchemaForSources(generationSources)}}}),signal:AbortSignal.timeout(180000)
     });
     if(!response.ok)throw new Error(`Weekly review failed (HTTP ${response.status}); previous edition retained.`);
     const output=extractResponseText(await response.json());

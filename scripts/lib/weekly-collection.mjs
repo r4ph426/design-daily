@@ -20,6 +20,10 @@ export function editorialEvidence(sources,previous,now=new Date()) {
   return sources.map(({text,...source})=>({...source,currentEvidence:currentSource(source,priorUrls,now),freshness:recentSource(source,now)?'Published in the past seven days':currentSource(source,priorUrls,now)?'New undated discovery':'Background evidence only'}));
 }
 
+export function currentEditorialEvidence(sources,previous,now=new Date()) {
+  return editorialEvidence(sources,previous,now).filter(source=>source.currentEvidence);
+}
+
 export function validateCurrentEdition(edition,previous,verified,now=new Date()) {
   const priorUrls=new Set((previous?.questions||[]).flatMap(q=>q.signals.map(s=>s.url)));
   const current=new Set(verified.filter(s=>currentSource(s,priorUrls,now)).map(s=>s.url));
