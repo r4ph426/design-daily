@@ -202,3 +202,9 @@ test('valid repeated citations count once while an invalid repeated passage stil
  p.signals[1].passageId='invented';
  await assert.rejects(()=>reviewWithRetry(null,[source],monday,async()=>JSON.stringify(review(p)),{warn:()=>{}}),/verified source passage/);
 });
+test('a new single-publisher question receives a factual evidence limit without altering the input',async()=>{
+ const {reviewWithRetry}=await import('../scripts/lib/weekly-review.mjs');
+ const p={...proposal(),uncertainty:'Broader adoption remains unknown.'},input=review(p),snapshot=structuredClone(input);
+ const next=await reviewWithRetry(null,[source],monday,async()=>JSON.stringify(input));
+ assert.match(next.questions[0].uncertainty,/single publisher/);assert.match(next.questions[0].uncertainty,/do not establish an industry-wide trend/);assert.deepEqual(input,snapshot);assert.equal(next.questions[0].history.length,1);
+});

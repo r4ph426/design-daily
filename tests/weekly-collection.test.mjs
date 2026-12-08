@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {extractNewsletterArticles,publicArticleUrl,unwrapNewsletterUrl} from '../scripts/lib/newsletter.mjs';
 import {readNewsletterInbox} from '../scripts/daily-crawl.mjs';
-import {assessCrawlHealth,inspectWeeklyCandidates,selectWeeklyCandidates,validateCurrentEdition} from '../scripts/lib/weekly-collection.mjs';
+import {assessCrawlHealth,editorialEvidence,inspectWeeklyCandidates,selectWeeklyCandidates,validateCurrentEdition} from '../scripts/lib/weekly-collection.mjs';
 import {applyWeeklyReview,articleText,mergeInventory,passages} from '../scripts/lib/weekly.mjs';
 
 const now=new Date('2026-12-08T11:00:00Z');
@@ -93,6 +93,11 @@ test('new unrelated context cannot keep an unchanged old answer in the current w
 });
 test('source passages preserve decimal statistics instead of losing the leading digits',()=>{
   assert.equal(passages('In 2026, 93.9% of home pages had detected WCAG 2 failures. More independent testing is required.')[0].text,'In 2026, 93.9% of home pages had detected WCAG 2 failures.');
+});
+test('editor receives explicit evidence eligibility while old publication dates stay background',()=>{
+  const fresh=source(),old=source('https://old.example/article',{publishedAt:'2026-11-23T08:00:00Z',firstCollectedAt:'2026-11-23T08:00:00Z',text:'not needed by the model'}),undated=source('https://new.example/article',{publishedAt:null});
+  const evidence=editorialEvidence([fresh,old,undated],{questions:[{signals:[old]}]},now);
+  assert.deepEqual(evidence.map(s=>s.currentEvidence),[true,false,true]);assert.equal(evidence[1].freshness,'Background evidence only');assert.ok(!('text' in evidence[1]));assert.equal(evidence[1].publishedAt,old.publishedAt);
 });
 test('health distinguishes messages, article links, verified sources, dated freshness and current topics',()=>{
   const verified=[source(),source('https://two.example/article'),source('https://three.example/article',{sourceKind:'newsletter inbox'})];

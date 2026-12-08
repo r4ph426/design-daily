@@ -15,6 +15,11 @@ export function currentSource(source,previousUrls,now=new Date()) {
   return recentSource(source,now)||(!source.publishedAt&&(!previousUrls.has(source.url)||first?.slice(0,10)>=weekWindow(now).start)&&Date.parse(first)>=now.getTime()-7*86400000);
 }
 
+export function editorialEvidence(sources,previous,now=new Date()) {
+  const priorUrls=new Set((previous?.questions||[]).flatMap(q=>q.signals.map(s=>s.url)));
+  return sources.map(({text,...source})=>({...source,currentEvidence:currentSource(source,priorUrls,now),freshness:recentSource(source,now)?'Published in the past seven days':currentSource(source,priorUrls,now)?'New undated discovery':'Background evidence only'}));
+}
+
 export function validateCurrentEdition(edition,previous,verified,now=new Date()) {
   const priorUrls=new Set((previous?.questions||[]).flatMap(q=>q.signals.map(s=>s.url)));
   const current=new Set(verified.filter(s=>currentSource(s,priorUrls,now)).map(s=>s.url));
