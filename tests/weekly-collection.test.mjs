@@ -98,6 +98,7 @@ test('health distinguishes messages, article links, verified sources, dated fres
   const verified=[source(),source('https://two.example/article'),source('https://three.example/article',{sourceKind:'newsletter inbox'})];
   const health=assessCrawlHealth({verified,newsletter:{status:'ok',messages:2,articleLinks:16},edition:{questions:[{signals:[verified[0]]},{signals:[verified[2]]}]},now:new Date('2026-12-09T10:00:00Z')});
   assert.equal(health.needsAttention,false);assert.equal(health.newsletter.messages,2);assert.equal(health.newsletter.articleLinks,16);assert.equal(health.newsletter.verifiedSources,1);assert.equal(health.currentTopics,2);
+  const empty=assessCrawlHealth({verified,newsletter:{status:'ok',messages:2,articleLinks:16},edition:{questions:[]},now});assert.equal(empty.needsAttention,true);assert.ok(empty.reasons.some(r=>r.includes('No current editorial questions')));
   const weak=assessCrawlHealth({verified:[],newsletter:{status:'failed'},edition:{questions:[{signals:[]}]},now:new Date('2026-12-09T10:00:00Z'),status:'failed'});assert.equal(weak.needsAttention,true);assert.ok(weak.reasons.some(s=>s.includes('midweek')));assert.ok(weak.reasons.some(s=>s.includes('Newsletter collection failed')));
 });
 test('weekly publication counts newsletter-discovered public evidence accurately',()=>{

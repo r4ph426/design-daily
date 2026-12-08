@@ -91,7 +91,7 @@ export function assessCrawlHealth({edition,previous,verified=[],newsletter={},ca
   else if(!newsletter.messages)reasons.push('No newsletter messages found in the configured lookback.');
   else if(!verified.some(s=>sourceKinds(s).includes('newsletter inbox')))reasons.push('Newsletter messages arrived but no article destinations could be verified.');
   if(publishers<3)reasons.push(`Only ${publishers} independent publishers have current verifiable candidates (minimum 3).`);
-  if(questions.length&&!currentTopics)reasons.push('The edition contains only older questions without current evidence.');
+  if(!currentTopics)reasons.push(questions.length?'The edition contains only older questions without current evidence.':'No current editorial questions have been selected.');
   if(window.weekday>=3&&currentTopics<2)reasons.push(`Only ${currentTopics} current topics by midweek (minimum 2).`);
   if(status!=='ok')reasons.push('The crawl did not finish successfully.');
   return {schemaVersion:1,weekStart:window.start,collectedAt:now.toISOString(),status,needsAttention:reasons.length>0,reasons,newsletter:{status:newsletter.status||'failed',messages:newsletter.messages||0,articleLinks:newsletter.articleLinks||0,verifiedSources:verified.filter(s=>sourceKinds(s).includes('newsletter inbox')).length},candidates,verifiedSources:verified.length,knownFreshSources:verified.filter(s=>recentSource(s,now)).length,newUndatedSources:current.filter(s=>!s.publishedAt).length,currentPublishers:publishers,currentTopics,questions:questions.length,rejections:rejections.reduce((o,r)=>(o[r.reason]=(o[r.reason]||0)+1,o),{})};

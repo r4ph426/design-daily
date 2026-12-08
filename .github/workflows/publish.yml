@@ -70,7 +70,8 @@ jobs:
         run: |
           git config user.name "design-daily bot"
           git config user.email "design-daily-bot@users.noreply.github.com"
-          git add public/data data/weekly-inputs data/weekly-health.json
+          git add public/data data/weekly-inputs
+          if test -f data/weekly-health.json; then git add data/weekly-health.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Update the weekly edition"
             git push
