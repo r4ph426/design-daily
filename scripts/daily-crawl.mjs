@@ -16,6 +16,7 @@ import {
 } from "./lib/crawler.mjs";
 import { CATEGORIES, validateCategoryRecord } from "../src/taxonomy.js";
 import { fetchPublicText } from "./lib/public-fetch.mjs";
+import {extractNewsletterArticles} from './lib/newsletter.mjs';
 
 const root = process.cwd();
 const sourcesPath = path.join(root, "data", "sources.json");
@@ -98,13 +99,16 @@ async function gmailJson(pathname, accessToken) {
   return response.json();
 }
 
-export async function readNewsletterInbox() {
-  const accessToken = await getGoogleAccessToken();
+export async function readNewsletterInbox({articles = false, diagnostics = {}, request = gmailJson, token = getGoogleAccessToken} = {}) {
+  const accessToken = await token();
+  const profile = await request('profile', accessToken);
+  const expected = process.env.GMAIL_EXPECTED_ACCOUNT || 'newsforrapha';
+  if(profile.emailAddress?.toLowerCase().split('@')[0] !== expected.toLowerCase().split('@')[0]) throw new Error('Configured newsletter mailbox does not match the expected account.');
   const query = encodeURIComponent(process.env.GMAIL_QUERY || "newer_than:2d -in:spam -in:trash");
   const messages = [];
   let pageToken = "";
   do {
-    const listing = await gmailJson(`messages?q=${query}&maxResults=100${pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : ""}`, accessToken);
+    const listing = await request(`messages?q=${query}&maxResults=100${pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : ""}`, accessToken);
     messages.push(...(listing.messages ?? []));
     pageToken = listing.nextPageToken || "";
     if (pageToken && messages.length >= 500) throw new Error("Newsletter discovery exceeded its bounded page limit.");
@@ -112,9 +116,18 @@ export async function readNewsletterInbox() {
   const output = [];
   for (let index = 0; index < messages.length; index += 8) {
     const batch = messages.slice(index, index + 8);
-    const detailed = await Promise.all(batch.map(({ id }) => gmailJson(`messages/${id}?format=full`, accessToken)));
-    output.push(...detailed.map(extractGmailMessage));
+    const detailed = await Promise.all(batch.map(async ({id}) => {
+      const message = await request(`messages/${id}?format=full`, accessToken);
+      async function hydrate(part) {
+        if(/^text\/(html|plain)$/.test(part.mimeType) && !part.body?.data && part.body?.attachmentId) part.body = await request(`messages/${id}/attachments/${encodeURIComponent(part.body.attachmentId)}`, accessToken);
+        await Promise.all((part.parts || []).map(hydrate));
+      }
+      await hydrate(message.payload);
+      return message;
+    }));
+    output.push(...(articles ? detailed.flatMap(extractNewsletterArticles) : detailed.map(extractGmailMessage)));
   }
+  Object.assign(diagnostics, {status:'ok',messages:messages.length,articleLinks:output.length});
   return output;
 }
 

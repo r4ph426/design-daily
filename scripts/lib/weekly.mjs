@@ -15,13 +15,23 @@ export function mergeInventory(previous, incoming, now=new Date()) {
   for(const item of incoming){
     const url=canonicalUrl(item.url); if(!url)continue;
     const existing=inventory.get(url);
-    inventory.set(url,{id:itemId({url}),url,title:item.title,source:item.source,sourceKind:item.sourceKind||'web crawl',publishedAt:item.publishedAt||null,firstCollectedAt:existing?.firstCollectedAt||now.toISOString()});
+    const discoveryKinds=[...new Set([...(existing?.discoveryKinds||[]),existing?.sourceKind,...(item.discoveryKinds||[]),item.sourceKind,item.kind==='Newsletter'?'newsletter inbox':null].filter(Boolean))];
+    const firstCollectedAt=[existing?.firstCollectedAt,item.firstCollectedAt].filter(d=>Number.isFinite(Date.parse(d))).sort((a,b)=>Date.parse(a)-Date.parse(b))[0]||item.discoveredAt||now.toISOString();
+    inventory.set(url,{id:itemId({url}),url,title:item.title,source:item.source,sourceKind:discoveryKinds.includes('newsletter inbox')?'newsletter inbox':item.sourceKind||existing?.sourceKind||'web crawl',discoveryKinds,publishedAt:item.publishedAt||existing?.publishedAt||null,discoveredAt:existing?.discoveredAt||item.discoveredAt||null,firstCollectedAt});
   }
   return [...inventory.values()].slice(-200);
 }
 export function articleText(html) {
   const region=html.match(/<article\b[^>]*>([\s\S]*?)<\/article>/i)?.[1] || html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1];
-  if(!region)return ''; // Homepage and navigation text cannot establish article evidence.
+  if(!region){
+    for(const match of html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
+      try{const queue=[JSON.parse(match[1])];while(queue.length){const value=queue.shift();if(Array.isArray(value)){queue.push(...value);continue;}if(value&&typeof value==='object'){if(/Article|BlogPosting/.test(String(value['@type']))&&typeof value.articleBody==='string')return value.articleBody;queue.push(...Object.values(value).filter(x=>x&&typeof x==='object'));}}}catch{}
+    }
+    // Older editorial sites often lack semantic article/main wrappers. Require
+    // explicit article metadata before accepting a cleaned body; never homepage chrome.
+    if(!/<meta\b[^>]*(?:article:published_time|datePublished|["']article["'])/i.test(html))return '';
+    return (html.match(/<body\b[^>]*>([\s\S]*?)<\/body>/i)?.[1]||'').replace(/<(script|style|nav|header|footer|aside|form)\b[^>]*>[\s\S]*?<\/\1>/gi,' ');
+  }
   return region.replace(/<(script|style|nav|header|footer|aside)\b[^>]*>[\s\S]*?<\/\1>/gi,' ');
 }
 export function passages(text) {
@@ -41,7 +51,7 @@ export function weeklySchemaForSources(sources) {
   return schema;
 }
 
-export function applyWeeklyReview(previous, review, sources, now=new Date()) {
+export function applyWeeklyReview(previous, review, sources, now=new Date(), {allowEmpty=false}={}) {
   const window=weekWindow(now), same=previous?.weekStart===window.start;
   if(!Array.isArray(review?.questions)||review.questions.length>4)throw new Error('A weekly review may contain at most four questions.');
   const sourceMap=new Map(sources.map(s=>[s.id,s])), old=previous?.cadence==='weekly'?previous.questions:[], seen=new Set();
@@ -62,7 +72,8 @@ export function applyWeeklyReview(previous, review, sources, now=new Date()) {
       if(urls.has(source.url))throw new Error('Repeated citation is not additional evidence.');urls.add(source.url);
       if(!['Supports','Challenges','Context'].includes(signal.role))throw new Error('Invalid evidence role.');
       const existing=prior?.signals.find(s=>s.url===source.url);
-      return {source:source.source,title:source.title,kind:'Web',timing:source.publishedAt?source.publishedAt.slice(0,10):'Date unavailable',publishedAt:source.publishedAt,firstCollectedAt:existing?.firstCollectedAt||source.firstCollectedAt,sourceId:source.id,url:source.url,happened:signal.happened,changes:signal.changes,verdict:signal.verdict,role:signal.role,evidence:passage.text};
+      const discoveryKinds=[...new Set([...(source.discoveryKinds||[]),source.sourceKind,existing?.kind==='Newsletter'?'newsletter inbox':null].filter(Boolean))];
+      return {source:source.source,title:source.title,kind:discoveryKinds.includes('newsletter inbox')?'Newsletter':'Web',discoveryKinds,timing:source.publishedAt?source.publishedAt.slice(0,10):'Date unavailable',publishedAt:source.publishedAt,firstCollectedAt:existing?.firstCollectedAt||source.firstCollectedAt,sourceId:source.id,url:source.url,happened:signal.happened,changes:signal.changes,verdict:signal.verdict,role:signal.role,evidence:passage.text};
     });
     // Keep earlier evidence when an article becomes temporarily unavailable.
     for(const signal of prior?.signals||[])if(!urls.has(signal.url))signals.push(signal);
@@ -79,9 +90,10 @@ export function applyWeeklyReview(previous, review, sources, now=new Date()) {
     const entry={at:now.toISOString(),kind:proposal.change,reason:proposal.changeReason,before:prior?.answer||null,after:proposal.answer,sourceIds:signals.map(s=>s.sourceId).filter(Boolean)};
     const history=[...(prior?.history||[])];
     if(changed||newEvidence)history.push(entry);
-    return {id,threadId:prior?.threadId||`${window.start}:${slugify(proposal.question)}`,slug:prior?.slug||slugify(proposal.question),category:proposal.category,tags:proposal.tags,aiLens:proposal.aiLens,editorialTitle:proposal.editorialTitle,question:proposal.question,answer:proposal.answer,why:proposal.why,uncertainty:proposal.uncertainty,counts:{total:signals.length,web:signals.length,newsletters:0},publisherCount:publishers.size,firstSeen:prior?.firstSeen||window.date,lastUpdatedAt:changed||newEvidence?now.toISOString():prior.lastUpdatedAt,signals,further:[],history};
+    const newsletters=signals.filter(s=>s.kind==='Newsletter').length;
+    return {id,threadId:prior?.threadId||`${window.start}:${slugify(proposal.question)}`,slug:prior?.slug||slugify(proposal.question),category:proposal.category,tags:proposal.tags,aiLens:proposal.aiLens,editorialTitle:proposal.editorialTitle,question:proposal.question,answer:proposal.answer,why:proposal.why,uncertainty:proposal.uncertainty,counts:{total:signals.length,web:signals.length-newsletters,newsletters},publisherCount:publishers.size,firstSeen:prior?.firstSeen||window.date,lastUpdatedAt:changed||newEvidence?now.toISOString():prior.lastUpdatedAt,signals,further:[],history};
   });
-  if(!questions.length && same && old.length)throw new Error('An empty review cannot erase the existing edition.');
+  if(!allowEmpty && !questions.length && same && old.length)throw new Error('An empty review cannot erase the existing edition.');
   const retired=[...(same?previous.retiredQuestions||[]:[]),...(same?old.filter(q=>!seen.has(q.id)):[])];
   const state={schemaVersion:2,cadence:'weekly',weekStart:window.start,weekEnd:window.end,date:window.start,editionNumber:same?previous.editionNumber:String(Number(previous?.editionNumber||0)+1).padStart(3,'0'),displayDate:`Week of ${window.start}`,headline:review.headline,summary:review.summary,questions,retiredQuestions:[...new Map(retired.filter(q=>!questions.some(active=>active.slug===q.slug)).map(q=>[q.slug,q])).values()],generatedAt:now.toISOString(),lastCollectedAt:now.toISOString(),crawlCompletedAt:new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit',hour12:false}).format(now),finalizedAt:same?previous.finalizedAt||null:null};
   state.revision=createHash('sha256').update(JSON.stringify(questions)).digest('hex').slice(0,12);

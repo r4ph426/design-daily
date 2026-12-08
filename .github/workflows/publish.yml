@@ -58,6 +58,7 @@ jobs:
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          GMAIL_EXPECTED_ACCOUNT: newsforrapha
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5.4-mini' }}
           GMAIL_QUERY: ${{ vars.GMAIL_QUERY || 'newer_than:7d -in:spam -in:trash' }}
@@ -69,7 +70,7 @@ jobs:
         run: |
           git config user.name "design-daily bot"
           git config user.email "design-daily-bot@users.noreply.github.com"
-          git add public/data data/weekly-inputs
+          git add public/data data/weekly-inputs data/weekly-health.json
           if ! git diff --cached --quiet; then
             git commit -m "Update the weekly edition"
             git push
@@ -106,3 +107,20 @@ jobs:
           include-hidden-files: true
           if-no-files-found: ignore
           retention-days: 7
+
+      - name: Retain crawl health diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-crawl-health
+          path: .private/weekly-review/health.json
+          include-hidden-files: true
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Flag insufficient weekly material
+        if: always()
+        run: |
+          if test -f .private/weekly-review/health.json; then
+            node --input-type=module -e 'import {readFileSync,appendFileSync} from "node:fs"; const h=JSON.parse(readFileSync(".private/weekly-review/health.json")); appendFileSync(process.env.GITHUB_STEP_SUMMARY, `## Weekly crawl health\n\n${h.newsletter.messages} newsletters, ${h.newsletter.articleLinks} discovered article links, ${h.newsletter.verifiedSources} verified newsletter sources, ${h.currentTopics} current topics.\n\n${h.reasons.map(r=>`- ${r}`).join("\n")}\n`); if(h.needsAttention) console.log("::warning::Weekly material needs attention. See crawl health diagnostics.");'
+          fi
