@@ -6,9 +6,136 @@
   "date": "2026-12-07",
   "editionNumber": "038",
   "displayDate": "Week of 2026-12-07",
-  "headline": "**Repo proximity** and **AI disclosure** reshape design work",
-  "summary": "This week is led by two concrete shifts: designers moving closer to code and teams being pushed toward explicit AI disclosure and trust cues. A third thread is the counterpressure to slow AI-heavy production by making reduction and review more explicit.",
+  "headline": "**Disclosure** and **repo-first** workflows set the tone",
+  "summary": "This week is led by two operational shifts: AI disclosure is becoming a concrete interface requirement, and some teams are moving design review closer to code. The remaining signals are thinner but still useful, showing how documentation quality and machine-readable systems are now shaping delivery work.",
   "questions": [
+    {
+      "id": "29",
+      "threadId": "2026-12-07:are-product-teams-getting-pushed-toward-explicit-ai-disclosure-a",
+      "slug": "are-product-teams-getting-pushed-toward-explicit-ai-disclosure-a",
+      "category": "UI",
+      "tags": [
+        "UI",
+        "UX",
+        "Process"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Transparency rules** for AI interfaces",
+      "question": "Are product teams getting pushed toward explicit AI disclosure and control patterns?",
+      "answer": "Yes. The clearest current pressure is regulatory: the EU AI Act guidance says people must be explicitly informed when they interact with certain AI systems, and generative outputs need machine-readable marks. For designers, this means disclosure, labeling, and provenance cues are becoming part of the interface contract, not just policy text. The open question is how much of that lands as visible UI versus backend marking and trust infrastructure, but teams can already start treating AI status as a first-class state.",
+      "why": "If you design AI-powered products, disclosure states and provenance handling now affect core flows, not just legal copy.",
+      "uncertainty": "What remains unknown is the adopted interaction pattern: visible labels, persistent indicators, or mostly machine-readable provenance. I would change the answer if we saw widely adopted UI conventions or enforcement examples showing how teams actually surface AI status.",
+      "counts": {
+        "total": 4,
+        "web": 4,
+        "newsletters": 0
+      },
+      "publisherCount": 3,
+      "firstSeen": "2026-12-08",
+      "lastUpdatedAt": "2026-12-09T11:12:59.386Z",
+      "signals": [
+        {
+          "source": "digital-strategy.ec.europa.eu",
+          "title": "Guidelines on transparency obligations for providers and deployers of certain AI systems | Shaping Europe’s digital future",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-08T10:53:36.099Z",
+          "sourceId": "01de7a09e4fc5401",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations",
+          "happened": "The Commission says providers must explicitly inform individuals whenever they directly interact with an AI system and must add machine-readable marks to generative outputs.",
+          "changes": "This turns AI status and provenance into required product behavior, not optional transparency copy.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Providers must: Design AI systems in a way that ensures individuals are explicitly informed whenever they interact with an AI system directly Add machine-readable marks to enable the detection of AI-generated or manipula"
+        },
+        {
+          "source": "digital-strategy.ec.europa.eu",
+          "title": "Transparency obligations under Article 50 of the AI Act | Shaping Europe’s digital future",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-09T11:12:59.386Z",
+          "sourceId": "6b9c978375a917b2",
+          "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+          "happened": "The FAQ says chatbots, AI agents and avatars must inform people they are interacting with an AI system.",
+          "changes": "It clarifies that direct interaction cases are in scope and that professional users can be deployers.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "According to Article 50(2) of the AI Act, providers must design and develop AI systems that interact directly with natural persons — such as chatbots, AI agents, and avatars — to ensure that people are informed they are "
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Content provenance | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-09T11:12:59.386Z",
+          "sourceId": "fb9289ede9aabfab",
+          "url": "https://developers.openai.com/api/docs/guides/content-provenance?site_locale=en",
+          "happened": "OpenAI’s provenance tooling is positioned for review, labeling and trust workflows.",
+          "changes": "This shows how teams may operationalize provenance checks, though it is vendor capability rather than adoption evidence.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Use these signals in content review, fact-checking, labeling, and trust and safety workflows."
+        },
+        {
+          "source": "w3.org",
+          "title": "W3C Newsletter - November 2026 | 2026 | Blog | W3C",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-07",
+          "publishedAt": "2026-12-07T13:29:00.000Z",
+          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
+          "sourceId": "b23f2a24018333ff",
+          "url": "https://www.w3.org/blog/2026/w3c-newsletter-november-2026",
+          "happened": "W3C continues work on an Agentic Web Working Group charter.",
+          "changes": "This shows standards work is active, but still pre-adoption and not a concrete rule for teams.",
+          "verdict": "Track",
+          "role": "Context",
+          "evidence": "AI @ W3C Work on the draft charter for an Agentic Web Working Group continues with 12 pull requests merged in November and 12 more under consideration , aiming to start a W3C Member review in the upcoming weeks, with a t"
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-08T10:53:36.099Z",
+          "kind": "New",
+          "reason": "This adds a current, designer-facing obligation around disclosure and trust signaling that is separate from the repo and trust-brand questions.",
+          "before": null,
+          "after": "Yes. Current legal and standards material points in the same direction: the EU AI Act guidelines require people to be explicitly informed when they interact with AI, and W3C’s recent work shows related standards activity around agentic web governance and accessible authoring tools. The design consequence is concrete: disclosure, markings, and trust cues are becoming interface requirements, not just policy text, but the precise interaction patterns are still unsettled.",
+          "sourceIds": [
+            "01de7a09e4fc5401",
+            "b23f2a24018333ff"
+          ]
+        },
+        {
+          "at": "2026-12-09T11:12:59.386Z",
+          "kind": "Answer revised",
+          "reason": "The answer now reflects the newly supplied evidence and keeps the previous conclusion intact while grounding it in current source text.",
+          "before": "Yes. Current legal and standards material points in the same direction: the EU AI Act guidelines require people to be explicitly informed when they interact with AI, and W3C’s recent work shows related standards activity around agentic web governance and accessible authoring tools. The design consequence is concrete: disclosure, markings, and trust cues are becoming interface requirements, not just policy text, but the precise interaction patterns are still unsettled.",
+          "after": "Yes. The clearest current pressure is regulatory: the EU AI Act guidance says people must be explicitly informed when they interact with certain AI systems, and generative outputs need machine-readable marks. For designers, this means disclosure, labeling, and provenance cues are becoming part of the interface contract, not just policy text. The open question is how much of that lands as visible UI versus backend marking and trust infrastructure, but teams can already start treating AI status as a first-class state.",
+          "sourceIds": [
+            "01de7a09e4fc5401",
+            "6b9c978375a917b2",
+            "fb9289ede9aabfab",
+            "b23f2a24018333ff"
+          ]
+        }
+      ]
+    },
     {
       "id": "22",
       "threadId": "2026-12-07:are-product-designers-being-pulled-into-the-code-repository-as-a",
@@ -25,13 +152,13 @@
       "why": "If this pattern spreads in your org, you may need to redesign review rituals, branch ownership, and design system governance instead of just the Figma workflow.",
       "uncertainty": "The evidence is still mostly single-company and commentary based. I would want more examples of repo-first design teams with documented outcomes on cycle time, quality, and team roles.",
       "counts": {
-        "total": 3,
+        "total": 4,
         "web": 2,
-        "newsletters": 1
+        "newsletters": 2
       },
-      "publisherCount": 3,
+      "publisherCount": 4,
       "firstSeen": "2026-12-08",
-      "lastUpdatedAt": "2026-12-08T10:45:03.815Z",
+      "lastUpdatedAt": "2026-12-09T11:12:59.386Z",
       "signals": [
         {
           "source": "linkedin.com",
@@ -40,8 +167,8 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-07",
-          "publishedAt": "2026-12-07T07:59:47.046Z",
+          "timing": "2026-12-09",
+          "publishedAt": "2026-12-09T11:13:00.926Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -49,7 +176,25 @@
           "changes": "The post says the tooling was the easy part and the hard part was the operating model, including branch status and review burden.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "Ralf Chille 2w Report this post At Babbel , our product designers no longer prototype next to the product."
+          "evidence": "They design directly in our SwiftUI repo with Claude Code."
+        },
+        {
+          "source": "karlkoch.me",
+          "title": "Karl Koch | What I check before shipping AI-generated UI",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-08T12:45:18.000Z",
+          "sourceId": "78b2644368a03539",
+          "url": "https://karlkoch.me/writing/what-i-check-before-shipping-ai-generated-ui",
+          "happened": "A DuckDuckGo design engineer requires screenshots and a short report before acceptance.",
+          "changes": "The workflow is built to make AI-generated implementation inspectable before a designer signs off.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "The agent has to build the result, take before-and-after screenshots, and write a short report."
         },
         {
           "source": "elchdl.com",
@@ -67,7 +212,7 @@
           "changes": "The essay frames repository proximity as a survival issue and argues designers need to learn code to influence the final product.",
           "verdict": "Read",
           "role": "Supports",
-          "evidence": "A designer colleague told us that developers now start building the interface before designers have had a chance to start anything."
+          "evidence": "Then came their question: “How do I get closer to the source of truth?” By the source of truth, they meant the code, where the product actually exists, rather than a picture of it."
         },
         {
           "source": "w3.org",
@@ -101,311 +246,95 @@
             "60d8ee0ba64faedc",
             "5b6f2d2a5ed4744b"
           ]
-        }
-      ]
-    },
-    {
-      "id": "23",
-      "threadId": "2026-12-07:are-brands-and-cultural-institutions-leaning-harder-on-specific-",
-      "slug": "are-brands-and-cultural-institutions-leaning-harder-on-specific-",
-      "category": "Culture",
-      "tags": [
-        "Culture",
-        "UI"
-      ],
-      "aiLens": false,
-      "editorialTitle": "**Authenticity** as a trust system",
-      "question": "Are brands and cultural institutions leaning harder on specific identity systems to earn trust?",
-      "answer": "Yes, and the examples are practical rather than decorative. Young Barbican, Dr. Martens, and Masani all use tightly defined identities to make a specific promise about audience fit, continuity, or family story, while WePresent argues that creative brands only last when they actually invest in artists and communities over time. The consequence for design teams is that identity work is being asked to carry proof of intent, not just differentiation, so the system has to hold up across campaigns, product surfaces, and real-world service moments.",
-      "why": "This affects how you scope brand systems, because trust now depends on whether the identity can survive contact with the product and the organization.",
-      "uncertainty": "These are illustrative case studies, not evidence of a broad market consensus. I would want more independent examples outside one publication and more proof that the new identities changed audience trust or behavior.",
-      "counts": {
-        "total": 4,
-        "web": 1,
-        "newsletters": 3
-      },
-      "publisherCount": 1,
-      "firstSeen": "2026-12-08",
-      "lastUpdatedAt": "2026-12-08T10:45:03.815Z",
-      "signals": [
-        {
-          "source": "itsnicethat.com",
-          "title": "Fluoro©’s bold refresh of Young Barbican demystifies the brutalist staple and brings audiences closer to culture",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-07T08:01:23.000Z",
-          "sourceId": "2801bc825224e790",
-          "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
-          "happened": "Young Barbican’s redesign shifts the scheme from an institution speaking to young people to a cultural space where they can see themselves.",
-          "changes": "The piece says the identity was meant to demystify the Barbican and build trust through cultural fingerprints and playfulness.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "Sounds wanky!”) “The common thread was shifting Young Barbican from an institution speaking to young people, to a cultural space where young people can see themselves,” says Grace Mostyn, graphic designer and art directo"
         },
         {
-          "source": "itsnicethat.com",
-          "title": "How Dr. Martens’ Neil Cummings uses its storied past to create brand love and belief",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web crawl"
-          ],
-          "timing": "2026-12-07",
-          "publishedAt": "2026-12-07T11:00:00.000Z",
-          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
-          "sourceId": "237fcada2fd82532",
-          "url": "https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226",
-          "happened": "Dr. Martens launched a refreshed brand identity, bespoke typefaces, a redrawn wordmark, and new brand centers.",
-          "changes": "The interview says in-house time helped identify what must stay sacrosanct and how much can evolve while protecting the icon.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "This year that’s meant launching the new platform and a refreshed brand identity, complete with bespoke typefaces and a redrawn wordmark."
-        },
-        {
-          "source": "itsnicethat.com",
-          "title": "Saint-Urbain remixes nostalgia for food influencer Mike Chau’s family pizza joint",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-07T08:01:23.000Z",
-          "sourceId": "78ced697c1bf9e89",
-          "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
-          "happened": "Saint-Urbain helped Masani balance family intimacy with a modern food-culture identity.",
-          "changes": "The studio says the goal was to make the restaurant feel distinctly Masani and avoid generic vintage treatment.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "We wanted something that felt distinctly Masani, distinctly Mike and his family, and distinctly this restaurant in Forest Hills."
-        },
-        {
-          "source": "itsnicethat.com",
-          "title": "How can brands authentically invest in creativity? WePresent shares its wisdom through six projects",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-07T08:01:23.000Z",
-          "sourceId": "608d6bfadec9320a",
-          "url": "https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226",
-          "happened": "WePresent argues lasting creative work depends on actually caring for and investing in artists and communities.",
-          "changes": "The essay frames brand credibility as something built by long-term support, not one-off campaigns.",
-          "verdict": "Read",
-          "role": "Context",
-          "evidence": "You must invest in the artists and communities who are best placed to bring that work to life, not just for a one-off campaign, but as part of a long term vision."
-        }
-      ],
-      "further": [],
-      "history": [
-        {
-          "at": "2026-12-08T10:45:03.815Z",
-          "kind": "New",
-          "reason": "New reporting links multiple recent identity and sponsorship examples to a shared trust problem.",
-          "before": null,
-          "after": "Yes, and the examples are practical rather than decorative. Young Barbican, Dr. Martens, and Masani all use tightly defined identities to make a specific promise about audience fit, continuity, or family story, while WePresent argues that creative brands only last when they actually invest in artists and communities over time. The consequence for design teams is that identity work is being asked to carry proof of intent, not just differentiation, so the system has to hold up across campaigns, product surfaces, and real-world service moments.",
+          "at": "2026-12-09T11:12:59.386Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://karlkoch.me/writing/what-i-check-before-shipping-ai-generated-ui.",
+          "before": "Yes, at least in some teams. A designer account from Babbel says designers now work directly in a SwiftUI repo with Claude Code, while an independent essay argues designers need closer proximity to code as developers start building interfaces before design catches up. The tradeoff is speed versus review burden: moving design into the repo reduces handoff friction, but it also shifts the bottleneck to branch management, drift checks, and deciding who can shape the final experience.",
+          "after": "Yes, at least in some teams. A designer account from Babbel says designers now work directly in a SwiftUI repo with Claude Code, while an independent essay argues designers need closer proximity to code as developers start building interfaces before design catches up. The tradeoff is speed versus review burden: moving design into the repo reduces handoff friction, but it also shifts the bottleneck to branch management, drift checks, and deciding who can shape the final experience.",
           "sourceIds": [
-            "2801bc825224e790",
-            "237fcada2fd82532",
-            "78ced697c1bf9e89",
-            "608d6bfadec9320a"
+            "1778518010abc466",
+            "78b2644368a03539",
+            "60d8ee0ba64faedc",
+            "5b6f2d2a5ed4744b"
           ]
         }
       ]
     },
     {
-      "id": "24",
-      "threadId": "2026-12-07:are-designers-and-editors-reacting-against-ai-that-makes-too-muc",
-      "slug": "are-designers-and-editors-reacting-against-ai-that-makes-too-muc",
+      "id": "32",
+      "threadId": "2026-12-07:are-design-system-docs-becoming-operational-input-for-ai-tools",
+      "slug": "are-design-system-docs-becoming-operational-input-for-ai-tools",
       "category": "Process",
       "tags": [
         "Process",
-        "UX",
-        "Culture"
-      ],
-      "aiLens": true,
-      "editorialTitle": "**Editorial control** over AI output",
-      "question": "Are designers and editors reacting against AI that makes too much, too fast?",
-      "answer": "Yes. Recent critiques and essays keep returning to the same discipline: the valuable work is not generating more screens or images, but cutting, slowing, and reviewing until the result makes sense. That shows up in product design criticism, publishing workflows, and photo and book projects that prize restraint over volume. For design work, the consequence is that taste and deletion are becoming core production skills, especially when AI can produce polished but under-justified options instantly.",
-      "why": "You may need to value reduction, sequencing, and judgment as first-class design output, not cleanup.",
-      "uncertainty": "This is still an argument built from a cluster of opinions and case studies, not a measured productivity study. I would change the answer if we saw evidence that teams using AI at scale were actually reducing review load rather than increasing it.",
-      "counts": {
-        "total": 4,
-        "web": 2,
-        "newsletters": 2
-      },
-      "publisherCount": 2,
-      "firstSeen": "2026-12-08",
-      "lastUpdatedAt": "2026-12-08T10:45:03.815Z",
-      "signals": [
-        {
-          "source": "gabrielvaldivia.com",
-          "title": "The discipline of deletion — Gabriel Valdivia",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "2026-12-01",
-          "publishedAt": "2026-12-01T14:24:04.035Z",
-          "firstCollectedAt": "2026-12-07T13:31:50.000Z",
-          "sourceId": "8e63904ebf39d222",
-          "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
-          "happened": "A design essay argues the central skill is shifting from creation to reduction as AI generates many interfaces instantly.",
-          "changes": "It describes designers spending time removing, combining, and rearranging AI output rather than starting from scratch.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "The central design skill is becoming less about creation and more about reduction: recognizing which pieces do not belong, and having the judgment to take them away."
-        },
-        {
-          "source": "itsnicethat.com",
-          "title": "“Great work and great balance is possible, but not in every studio.”",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-07T08:01:23.000Z",
-          "sourceId": "0349379af4d7e363",
-          "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-301126",
-          "happened": "Advice for a studio recommends sticking with one AI tool for a few projects and starting some work away from the screen.",
-          "changes": "The guidance responds to sloppy AI use by recommending slower, more deliberate processes and washups.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "If the team’s hopping between new AI tools every week without learning them, propose sticking with something for a few projects."
-        },
-        {
-          "source": "itsnicethat.com",
-          "title": "Design harder, print slower: No Ideas’ publishing imprint is book design with artistic freedom",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web crawl"
-          ],
-          "timing": "2026-12-07",
-          "publishedAt": "2026-12-07T08:00:00.000Z",
-          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
-          "sourceId": "6079a8e1c4ad4552",
-          "url": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
-          "happened": "No Ideas says faster tools prioritize speed over time, care, and attention to detail.",
-          "changes": "The studio frames book work as a deliberate counterweight to speed and encourages slower making.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "“Everything is changing because of new technology, but these tools prioritise speed over time, care and attention to detail."
-        },
-        {
-          "source": "itsnicethat.com",
-          "title": "Deniz Sabuncu’s “off” photographs feel less like urban photography and more like street magic",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web crawl"
-          ],
-          "timing": "2026-12-07",
-          "publishedAt": "2026-12-07T08:00:00.000Z",
-          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
-          "sourceId": "00ec8baa6582935b",
-          "url": "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
-          "happened": "A photography profile values images that are only slightly off, without overdoing the effect.",
-          "changes": "This is background for the broader restraint theme, not direct evidence about AI workflows.",
-          "verdict": "Track",
-          "role": "Context",
-          "evidence": "“I just pay attention to ordinary street moments and try to push their humour or strangeness slightly without overdoing it,” says Deniz, who wants his photographs to be just “a bit off.” And they most certainly are."
-        }
-      ],
-      "further": [],
-      "history": [
-        {
-          "at": "2026-12-08T10:45:03.815Z",
-          "kind": "New",
-          "reason": "Multiple current sources point to a shared response to AI overproduction, with direct consequences for review and judgment work.",
-          "before": null,
-          "after": "Yes. Recent critiques and essays keep returning to the same discipline: the valuable work is not generating more screens or images, but cutting, slowing, and reviewing until the result makes sense. That shows up in product design criticism, publishing workflows, and photo and book projects that prize restraint over volume. For design work, the consequence is that taste and deletion are becoming core production skills, especially when AI can produce polished but under-justified options instantly.",
-          "sourceIds": [
-            "8e63904ebf39d222",
-            "0349379af4d7e363",
-            "6079a8e1c4ad4552",
-            "00ec8baa6582935b"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "29",
-      "threadId": "2026-12-07:are-product-teams-getting-pushed-toward-explicit-ai-disclosure-a",
-      "slug": "are-product-teams-getting-pushed-toward-explicit-ai-disclosure-a",
-      "category": "UI",
-      "tags": [
         "UI",
-        "UX",
-        "Process"
+        "UX"
       ],
       "aiLens": true,
-      "editorialTitle": "**Transparency rules** for AI interfaces",
-      "question": "Are product teams getting pushed toward explicit AI disclosure and control patterns?",
-      "answer": "Yes. Current legal and standards material points in the same direction: the EU AI Act guidelines require people to be explicitly informed when they interact with AI, and W3C’s recent work shows related standards activity around agentic web governance and accessible authoring tools. The design consequence is concrete: disclosure, markings, and trust cues are becoming interface requirements, not just policy text, but the precise interaction patterns are still unsettled.",
-      "why": "You may need to design disclosure states, trust cues, and fallbacks as core UI rather than legal footnotes.",
-      "uncertainty": "The guidelines are legal expectations, not yet a settled cross-product pattern. I would revise this if we saw widely adopted interface conventions or enforced implementations that show how teams are actually surfacing AI status and provenance.",
+      "editorialTitle": "**AI-ready docs** are now delivery infrastructure",
+      "question": "Are design system docs becoming operational input for AI tools?",
+      "answer": "Yes. A new Smashing Magazine case study argues that once teams rely on AI to generate real product code, design system documentation stops being passive reference material and becomes machine input. The report is blunt: most teams in the cited survey already use AI, many see UI built outside the system, and only a minority rate their docs as AI-ready. For design teams, the implication is practical: documentation quality is now part of delivery infrastructure, because agents will follow what the docs make legible, not what the team intended.",
+      "why": "If agents are consuming your docs, documentation structure and clarity directly affect output quality.",
+      "uncertainty": "This is strong evidence from one practitioner article and one vendor-backed survey, so it is directional rather than conclusive. I would want independent validation from teams that measured whether AI-ready docs reduced defects or rework.",
       "counts": {
         "total": 2,
         "web": 2,
         "newsletters": 0
       },
       "publisherCount": 2,
-      "firstSeen": "2026-12-08",
-      "lastUpdatedAt": "2026-12-08T10:53:36.099Z",
+      "firstSeen": "2026-12-09",
+      "lastUpdatedAt": "2026-12-09T11:12:59.386Z",
       "signals": [
         {
-          "source": "digital-strategy.ec.europa.eu",
-          "title": "Guidelines on transparency obligations for providers and deployers of certain AI systems | Shaping Europe’s digital future",
+          "source": "smashingmagazine.com",
+          "title": "How To Make Your Design System Documentation AI-Ready — Smashing Magazine",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-08",
+          "publishedAt": "2026-12-08T10:00:00.000Z",
+          "firstCollectedAt": "2026-12-09T11:12:59.386Z",
+          "sourceId": "1cdc694c9fe5e798",
+          "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
+          "happened": "The article reports around 1,000 agent runs against design system documentation.",
+          "changes": "It gives concrete evidence that teams are testing how agents read and use docs.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page."
+        },
+        {
+          "source": "github.com",
+          "title": "evaluate-product-designers/references/interview-guide.md at main · arvindang/evaluate-product-designers · GitHub",
           "kind": "Web",
           "discoveryKinds": [
             "web research"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
-          "firstCollectedAt": "2026-12-08T10:53:36.099Z",
-          "sourceId": "01de7a09e4fc5401",
-          "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations",
-          "happened": "EU AI Act transparency rules apply from 2 August 2026 to certain AI systems.",
-          "changes": "The guidelines require direct disclosure, machine-readable marking, and practical examples of in-scope and out-of-scope cases.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "It sets out transparency obligations for providers and deployers of certain AI systems, including generative and interactive AI systems and deepfakes."
-        },
-        {
-          "source": "w3.org",
-          "title": "W3C Newsletter - November 2026 | 2026 | Blog | W3C",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web crawl"
-          ],
-          "timing": "2026-12-07",
-          "publishedAt": "2026-12-07T13:29:00.000Z",
-          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
-          "sourceId": "b23f2a24018333ff",
-          "url": "https://www.w3.org/blog/2026/w3c-newsletter-november-2026",
-          "happened": "W3C continues work on an Agentic Web Working Group charter.",
-          "changes": "This shows standards work is active, but still pre-adoption and not a concrete rule for teams.",
+          "firstCollectedAt": "2026-12-09T11:12:59.386Z",
+          "sourceId": "4c23ccea6cccad02",
+          "url": "https://github.com/arvindang/evaluate-product-designers/blob/main/references/interview-guide.md",
+          "happened": "The repository guide treats artifact inspection and implementation validation as part of evaluation.",
+          "changes": "This is adjacent methodological context for how teams may inspect agent output against source material.",
           "verdict": "Track",
           "role": "Context",
-          "evidence": "AI @ W3C Work on the draft charter for an Agentic Web Working Group continues with 12 pull requests merged in November and 12 more under consideration , aiming to start a W3C Member review in the upcoming weeks, with a t"
+          "evidence": "Show an example of implementing or validating an interaction in the real product."
         }
       ],
       "further": [],
       "history": [
         {
-          "at": "2026-12-08T10:53:36.099Z",
+          "at": "2026-12-09T11:12:59.386Z",
           "kind": "New",
-          "reason": "This adds a current, designer-facing obligation around disclosure and trust signaling that is separate from the repo and trust-brand questions.",
+          "reason": "A fresh survey and workflow article make documentation readiness a current operational issue, not just a theory.",
           "before": null,
-          "after": "Yes. Current legal and standards material points in the same direction: the EU AI Act guidelines require people to be explicitly informed when they interact with AI, and W3C’s recent work shows related standards activity around agentic web governance and accessible authoring tools. The design consequence is concrete: disclosure, markings, and trust cues are becoming interface requirements, not just policy text, but the precise interaction patterns are still unsettled.",
+          "after": "Yes. A new Smashing Magazine case study argues that once teams rely on AI to generate real product code, design system documentation stops being passive reference material and becomes machine input. The report is blunt: most teams in the cited survey already use AI, many see UI built outside the system, and only a minority rate their docs as AI-ready. For design teams, the implication is practical: documentation quality is now part of delivery infrastructure, because agents will follow what the docs make legible, not what the team intended.",
           "sourceIds": [
-            "01de7a09e4fc5401",
-            "b23f2a24018333ff"
+            "1cdc694c9fe5e798",
+            "4c23ccea6cccad02"
           ]
         }
       ]
@@ -714,17 +643,246 @@
           ]
         }
       ]
+    },
+    {
+      "id": "23",
+      "threadId": "2026-12-07:are-brands-and-cultural-institutions-leaning-harder-on-specific-",
+      "slug": "are-brands-and-cultural-institutions-leaning-harder-on-specific-",
+      "category": "Culture",
+      "tags": [
+        "Culture",
+        "UI"
+      ],
+      "aiLens": false,
+      "editorialTitle": "**Authenticity** as a trust system",
+      "question": "Are brands and cultural institutions leaning harder on specific identity systems to earn trust?",
+      "answer": "Yes, and the examples are practical rather than decorative. Young Barbican, Dr. Martens, and Masani all use tightly defined identities to make a specific promise about audience fit, continuity, or family story, while WePresent argues that creative brands only last when they actually invest in artists and communities over time. The consequence for design teams is that identity work is being asked to carry proof of intent, not just differentiation, so the system has to hold up across campaigns, product surfaces, and real-world service moments.",
+      "why": "This affects how you scope brand systems, because trust now depends on whether the identity can survive contact with the product and the organization.",
+      "uncertainty": "These are illustrative case studies, not evidence of a broad market consensus. I would want more independent examples outside one publication and more proof that the new identities changed audience trust or behavior.",
+      "counts": {
+        "total": 4,
+        "web": 1,
+        "newsletters": 3
+      },
+      "publisherCount": 1,
+      "firstSeen": "2026-12-08",
+      "lastUpdatedAt": "2026-12-08T10:45:03.815Z",
+      "signals": [
+        {
+          "source": "itsnicethat.com",
+          "title": "Fluoro©’s bold refresh of Young Barbican demystifies the brutalist staple and brings audiences closer to culture",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-07T08:01:23.000Z",
+          "sourceId": "2801bc825224e790",
+          "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
+          "happened": "Young Barbican’s redesign shifts the scheme from an institution speaking to young people to a cultural space where they can see themselves.",
+          "changes": "The piece says the identity was meant to demystify the Barbican and build trust through cultural fingerprints and playfulness.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Sounds wanky!”) “The common thread was shifting Young Barbican from an institution speaking to young people, to a cultural space where young people can see themselves,” says Grace Mostyn, graphic designer and art directo"
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "How Dr. Martens’ Neil Cummings uses its storied past to create brand love and belief",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-07",
+          "publishedAt": "2026-12-07T11:00:00.000Z",
+          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
+          "sourceId": "237fcada2fd82532",
+          "url": "https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226",
+          "happened": "Dr. Martens launched a refreshed brand identity, bespoke typefaces, a redrawn wordmark, and new brand centers.",
+          "changes": "The interview says in-house time helped identify what must stay sacrosanct and how much can evolve while protecting the icon.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "This year that’s meant launching the new platform and a refreshed brand identity, complete with bespoke typefaces and a redrawn wordmark."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "Saint-Urbain remixes nostalgia for food influencer Mike Chau’s family pizza joint",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-07T08:01:23.000Z",
+          "sourceId": "78ced697c1bf9e89",
+          "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+          "happened": "Saint-Urbain helped Masani balance family intimacy with a modern food-culture identity.",
+          "changes": "The studio says the goal was to make the restaurant feel distinctly Masani and avoid generic vintage treatment.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "We wanted something that felt distinctly Masani, distinctly Mike and his family, and distinctly this restaurant in Forest Hills."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "How can brands authentically invest in creativity? WePresent shares its wisdom through six projects",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-07T08:01:23.000Z",
+          "sourceId": "608d6bfadec9320a",
+          "url": "https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226",
+          "happened": "WePresent argues lasting creative work depends on actually caring for and investing in artists and communities.",
+          "changes": "The essay frames brand credibility as something built by long-term support, not one-off campaigns.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "You must invest in the artists and communities who are best placed to bring that work to life, not just for a one-off campaign, but as part of a long term vision."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-08T10:45:03.815Z",
+          "kind": "New",
+          "reason": "New reporting links multiple recent identity and sponsorship examples to a shared trust problem.",
+          "before": null,
+          "after": "Yes, and the examples are practical rather than decorative. Young Barbican, Dr. Martens, and Masani all use tightly defined identities to make a specific promise about audience fit, continuity, or family story, while WePresent argues that creative brands only last when they actually invest in artists and communities over time. The consequence for design teams is that identity work is being asked to carry proof of intent, not just differentiation, so the system has to hold up across campaigns, product surfaces, and real-world service moments.",
+          "sourceIds": [
+            "2801bc825224e790",
+            "237fcada2fd82532",
+            "78ced697c1bf9e89",
+            "608d6bfadec9320a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "threadId": "2026-12-07:are-designers-and-editors-reacting-against-ai-that-makes-too-muc",
+      "slug": "are-designers-and-editors-reacting-against-ai-that-makes-too-muc",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UX",
+        "Culture"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Editorial control** over AI output",
+      "question": "Are designers and editors reacting against AI that makes too much, too fast?",
+      "answer": "Yes. Recent critiques and essays keep returning to the same discipline: the valuable work is not generating more screens or images, but cutting, slowing, and reviewing until the result makes sense. That shows up in product design criticism, publishing workflows, and photo and book projects that prize restraint over volume. For design work, the consequence is that taste and deletion are becoming core production skills, especially when AI can produce polished but under-justified options instantly.",
+      "why": "You may need to value reduction, sequencing, and judgment as first-class design output, not cleanup.",
+      "uncertainty": "This is still an argument built from a cluster of opinions and case studies, not a measured productivity study. I would change the answer if we saw evidence that teams using AI at scale were actually reducing review load rather than increasing it.",
+      "counts": {
+        "total": 4,
+        "web": 2,
+        "newsletters": 2
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-08",
+      "lastUpdatedAt": "2026-12-08T10:45:03.815Z",
+      "signals": [
+        {
+          "source": "gabrielvaldivia.com",
+          "title": "The discipline of deletion — Gabriel Valdivia",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "2026-12-01",
+          "publishedAt": "2026-12-01T14:24:04.035Z",
+          "firstCollectedAt": "2026-12-07T13:31:50.000Z",
+          "sourceId": "8e63904ebf39d222",
+          "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
+          "happened": "A design essay argues the central skill is shifting from creation to reduction as AI generates many interfaces instantly.",
+          "changes": "It describes designers spending time removing, combining, and rearranging AI output rather than starting from scratch.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "The central design skill is becoming less about creation and more about reduction: recognizing which pieces do not belong, and having the judgment to take them away."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "“Great work and great balance is possible, but not in every studio.”",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-07T08:01:23.000Z",
+          "sourceId": "0349379af4d7e363",
+          "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-301126",
+          "happened": "Advice for a studio recommends sticking with one AI tool for a few projects and starting some work away from the screen.",
+          "changes": "The guidance responds to sloppy AI use by recommending slower, more deliberate processes and washups.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "If the team’s hopping between new AI tools every week without learning them, propose sticking with something for a few projects."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "Design harder, print slower: No Ideas’ publishing imprint is book design with artistic freedom",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-07",
+          "publishedAt": "2026-12-07T08:00:00.000Z",
+          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
+          "sourceId": "6079a8e1c4ad4552",
+          "url": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
+          "happened": "No Ideas says faster tools prioritize speed over time, care, and attention to detail.",
+          "changes": "The studio frames book work as a deliberate counterweight to speed and encourages slower making.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "“Everything is changing because of new technology, but these tools prioritise speed over time, care and attention to detail."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "Deniz Sabuncu’s “off” photographs feel less like urban photography and more like street magic",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-07",
+          "publishedAt": "2026-12-07T08:00:00.000Z",
+          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
+          "sourceId": "00ec8baa6582935b",
+          "url": "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
+          "happened": "A photography profile values images that are only slightly off, without overdoing the effect.",
+          "changes": "This is background for the broader restraint theme, not direct evidence about AI workflows.",
+          "verdict": "Track",
+          "role": "Context",
+          "evidence": "“I just pay attention to ordinary street moments and try to push their humour or strangeness slightly without overdoing it,” says Deniz, who wants his photographs to be just “a bit off.” And they most certainly are."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-08T10:45:03.815Z",
+          "kind": "New",
+          "reason": "Multiple current sources point to a shared response to AI overproduction, with direct consequences for review and judgment work.",
+          "before": null,
+          "after": "Yes. Recent critiques and essays keep returning to the same discipline: the valuable work is not generating more screens or images, but cutting, slowing, and reviewing until the result makes sense. That shows up in product design criticism, publishing workflows, and photo and book projects that prize restraint over volume. For design work, the consequence is that taste and deletion are becoming core production skills, especially when AI can produce polished but under-justified options instantly.",
+          "sourceIds": [
+            "8e63904ebf39d222",
+            "0349379af4d7e363",
+            "6079a8e1c4ad4552",
+            "00ec8baa6582935b"
+          ]
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-08T10:53:36.099Z",
-  "lastCollectedAt": "2026-12-08T10:53:36.099Z",
-  "crawlCompletedAt": "11:53",
+  "generatedAt": "2026-12-09T11:12:59.386Z",
+  "lastCollectedAt": "2026-12-09T11:12:59.386Z",
+  "crawlCompletedAt": "12:12",
   "finalizedAt": null,
-  "revision": "c1de7402ef16",
-  "sourceCount": 44,
+  "revision": "699bf02af4f9",
+  "sourceCount": 57,
   "webSourceCount": 7,
   "teamContributionCount": 7,
   "sourceWarnings": [
-    "66 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "45 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }

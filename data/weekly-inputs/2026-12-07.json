@@ -1,5 +1,213 @@
 [
   {
+    "id": "1778518010abc466",
+    "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
+    "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+    "source": "linkedin.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-09T11:13:00.926Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "fb9289ede9aabfab",
+    "url": "https://developers.openai.com/api/docs/guides/content-provenance?site_locale=en",
+    "title": "Content provenance | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
+  },
+  {
+    "id": "6b9c978375a917b2",
+    "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+    "title": "Transparency obligations under Article 50 of the AI Act | Shaping Europe’s digital future",
+    "source": "digital-strategy.ec.europa.eu",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
+  },
+  {
+    "id": "6c3efae2cfc10670",
+    "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems",
+    "title": "Guidelines on transparency obligations for providers and deployers of AI systems | Shaping Europe’s digital future",
+    "source": "digital-strategy.ec.europa.eu",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
+  },
+  {
+    "id": "4c23ccea6cccad02",
+    "url": "https://github.com/arvindang/evaluate-product-designers/blob/main/references/interview-guide.md",
+    "title": "evaluate-product-designers/references/interview-guide.md at main · arvindang/evaluate-product-designers · GitHub",
+    "source": "github.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
+  },
+  {
+    "id": "4598b87fe1472c02",
+    "url": "https://labs.adobe.com/research/ai-is-redistributing-creative-work",
+    "title": "How AI is redistributing creative work | Adobe Labs",
+    "source": "labs.adobe.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
+  },
+  {
+    "id": "515186e19e8ed798",
+    "url": "https://openai.com/index/advancing-content-provenance/?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Advancing content provenance for a safer, more transparent AI ecosystem | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
+  },
+  {
+    "id": "a4d20f0768463c01",
+    "url": "https://www.itsnicethat.com/articles/luke-stephenson-basic-needs-photography-project-091226",
+    "title": "Basic Needs: Photographer Luke Stephenson treats newsagent essentials like luxury goods",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-09T10:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
+  },
+  {
+    "id": "d2ba37ee5dc20516",
+    "url": "https://www.itsnicethat.com/articles/the-big-issue-beyond-the-streets-publication-project-091226",
+    "title": "From David Shrigley to the Dalai Lama: celebrating 35 years of The Big Issue through six iconic covers",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-09T09:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
+  },
+  {
+    "id": "04648ee2eb0e7e6f",
+    "url": "https://www.itsnicethat.com/features/tove-jansson-moomins-atelier-illustration-spotlight-091226",
+    "title": "Inside the Helsinki workshop and creative family that birthed Tove Jansson’s Moomins",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-09T09:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
+  },
+  {
+    "id": "5392b19dfe29848c",
+    "url": "https://alvaromontoro.com/blog/68118/system-colors-in-css",
+    "title": "System Colors in CSS",
+    "source": "alvaromontoro.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-08T12:45:18.000Z",
+    "firstCollectedAt": "2026-12-08T12:45:18.000Z"
+  },
+  {
+    "id": "78b2644368a03539",
+    "url": "https://karlkoch.me/writing/what-i-check-before-shipping-ai-generated-ui",
+    "title": "Karl Koch | What I check before shipping AI-generated UI",
+    "source": "karlkoch.me",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-08T12:45:18.000Z",
+    "firstCollectedAt": "2026-12-08T12:45:18.000Z"
+  },
+  {
+    "id": "b1715faad4a23a99",
+    "url": "https://readymag.com/websites-of-the-year",
+    "title": "Readymag Websites of the Year 2026",
+    "source": "readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-08T12:45:18.000Z",
+    "firstCollectedAt": "2026-12-08T12:45:18.000Z"
+  },
+  {
+    "id": "f89fa31d41584044",
+    "url": "https://www.linkedin.com/pulse/am-i-still-designer-tom-johnson-zrrrc",
+    "title": "Am I still a designer?",
+    "source": "linkedin.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-08T12:45:18.000Z",
+    "firstCollectedAt": "2026-12-08T12:45:18.000Z"
+  },
+  {
+    "id": "7915b39e228efc22",
+    "url": "https://www.robin-cannon.com/p/nobody-knows-anything",
+    "title": "Nobody knows anything - Robin Cannon",
+    "source": "robin-cannon.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-08T12:45:18.000Z",
+    "firstCollectedAt": "2026-12-08T12:45:18.000Z"
+  },
+  {
+    "id": "35376258b2566cfa",
+    "url": "https://www.itsnicethat.com/articles/adobe-max-2026-event-sponsored-content-081226",
+    "title": "Adobe Max 2026 sees Creative Cloud’s biggest leap yet in creative control",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-08T11:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
+  },
+  {
     "id": "8c16b320520a3c4e",
     "url": "https://design.google/library/code-is-a-design-material",
     "title": "Code is a Design Material",
@@ -56,9 +264,10 @@
     "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations",
     "title": "Guidelines on transparency obligations for providers and deployers of certain AI systems | Shaping Europe’s digital future",
     "source": "digital-strategy.ec.europa.eu",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -103,6 +312,19 @@
     "publishedAt": null,
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-08T10:45:03.815Z"
+  },
+  {
+    "id": "1cdc694c9fe5e798",
+    "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
+    "title": "How To Make Your Design System Documentation AI-Ready — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-08T10:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
   },
   {
     "id": "a21f58a0cec219a4",
@@ -166,32 +388,6 @@
       "newsletter inbox"
     ],
     "publishedAt": null,
-    "discoveredAt": "2026-12-08T04:02:34.000Z",
-    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
-  },
-  {
-    "id": "ab534a9f94d36bb9",
-    "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
-    "title": "Nvidia tightens chip controls with new hires and tracking requirements | TechCrunch",
-    "source": "techcrunch.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-11-30T16:15:45.000Z",
-    "discoveredAt": "2026-12-08T04:02:34.000Z",
-    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
-  },
-  {
-    "id": "d26656799fa51863",
-    "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-    "title": "Nvidia-backed Sakana AI CEO says foundation models depreciate fast",
-    "source": "cnbc.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-11-30T07:20:26.000Z",
     "discoveredAt": "2026-12-08T04:02:34.000Z",
     "firstCollectedAt": "2026-12-08T04:02:34.000Z"
   },
@@ -521,19 +717,6 @@
     "firstCollectedAt": "2026-12-08T10:45:03.815Z"
   },
   {
-    "id": "1778518010abc466",
-    "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
-    "title": "We moved design into the repo. | Ralf Chille | 30 comments",
-    "source": "linkedin.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-07T07:59:47.046Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
     "id": "7d35e0aae293e40b",
     "url": "https://www.w3.org/2026/10/w3c-and-state-of-web-in-ai-era.html",
     "title": "W3C and the State of the Web in the AI Era",
@@ -547,19 +730,6 @@
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
   },
   {
-    "id": "ba28ed5b6e9c7667",
-    "url": "https://posts.design/brands",
-    "title": "Social media design by brand — posts.design",
-    "source": "posts.design",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-04T02:04:35.000Z",
-    "firstCollectedAt": "2026-12-04T02:04:35.000Z"
-  },
-  {
     "id": "caebb5df6f36417b",
     "url": "https://x.com/hwchase17/status/2121635683999883577",
     "title": "Harrison Chase on X: \"Goal Engineering: How to Design Goals\" / X",
@@ -570,6 +740,6 @@
     ],
     "publishedAt": "2026-11-14T16:05:39.000Z",
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-08T10:53:36.099Z"
+    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
   }
 ]
