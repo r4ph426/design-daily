@@ -6,8 +6,8 @@
   "date": "2026-12-07",
   "editionNumber": "038",
   "displayDate": "Week of 2026-12-07",
-  "headline": "**Disclosure** and **repo-first** workflows set the tone",
-  "summary": "This week is led by two operational shifts: AI disclosure is becoming a concrete interface requirement, and some teams are moving design review closer to code. The remaining signals are thinner but still useful, showing how documentation quality and machine-readable systems are now shaping delivery work.",
+  "headline": "**Transparency** and **repo workflows** now reshape design accountability",
+  "summary": "This week the strongest evidence clusters around AI disclosure becoming an interface obligation, not just policy, and around design work moving closer to code and repo-based review. A weaker but still useful third thread is that design systems and docs are increasingly judged by whether agents can read and use them well.",
   "questions": [
     {
       "id": "29",
@@ -26,14 +26,70 @@
       "why": "If you design AI-powered products, disclosure states and provenance handling now affect core flows, not just legal copy.",
       "uncertainty": "What remains unknown is the adopted interaction pattern: visible labels, persistent indicators, or mostly machine-readable provenance. I would change the answer if we saw widely adopted UI conventions or enforcement examples showing how teams actually surface AI status.",
       "counts": {
-        "total": 4,
-        "web": 4,
+        "total": 5,
+        "web": 5,
         "newsletters": 0
       },
-      "publisherCount": 3,
+      "publisherCount": 4,
       "firstSeen": "2026-12-08",
-      "lastUpdatedAt": "2026-12-09T11:12:59.386Z",
+      "lastUpdatedAt": "2026-12-10T14:24:38.333Z",
       "signals": [
+        {
+          "source": "ai-act-service-desk.ec.europa.eu",
+          "title": "Article 50: Transparency obligations for providers and deployers of certain AI systems | AI Act Service Desk",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-10T14:24:38.333Z",
+          "sourceId": "396107c5f81ed475",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50?full=1",
+          "happened": "The AI Act service desk summary says providers must inform users when they interact directly with an AI system and that AI-generated or manipulated content must be clearly marked.",
+          "changes": "This is direct current guidance tying disclosure and marking to product behavior.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Chapter IV: Transparency Obligations for Providers and Deployers of Certain AI Systems Article 50: Transparency obligations for providers and deployers of certain AI systems Summary Providers must inform users when they "
+        },
+        {
+          "source": "digital-strategy.ec.europa.eu",
+          "title": "Transparency obligations under Article 50 of the AI Act | Shaping Europe’s digital future",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-09T11:12:59.386Z",
+          "sourceId": "6b9c978375a917b2",
+          "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+          "happened": "The FAQ says chatbots, AI agents and avatars must inform people they are interacting with an AI system.",
+          "changes": "It clarifies that direct interaction cases are in scope and that professional users can be deployers.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Providers must also ensure that the outputs of their generative AI systems are marked with effective, reliable, robust and interoperable machine-readable marks that enable the outputs to be detected as generated or manip"
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Content provenance | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-09T11:12:59.386Z",
+          "sourceId": "fb9289ede9aabfab",
+          "url": "https://developers.openai.com/api/docs/guides/content-provenance?site_locale=en",
+          "happened": "OpenAI’s provenance tooling is positioned for review, labeling and trust workflows.",
+          "changes": "This shows how teams may operationalize provenance checks, though it is vendor capability rather than adoption evidence.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Use these signals in content review, fact-checking, labeling, and trust and safety workflows."
+        },
         {
           "source": "digital-strategy.ec.europa.eu",
           "title": "Guidelines on transparency obligations for providers and deployers of certain AI systems | Shaping Europe’s digital future",
@@ -52,42 +108,6 @@
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "Providers must: Design AI systems in a way that ensures individuals are explicitly informed whenever they interact with an AI system directly Add machine-readable marks to enable the detection of AI-generated or manipula"
-        },
-        {
-          "source": "digital-strategy.ec.europa.eu",
-          "title": "Transparency obligations under Article 50 of the AI Act | Shaping Europe’s digital future",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-09T11:12:59.386Z",
-          "sourceId": "6b9c978375a917b2",
-          "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
-          "happened": "The FAQ says chatbots, AI agents and avatars must inform people they are interacting with an AI system.",
-          "changes": "It clarifies that direct interaction cases are in scope and that professional users can be deployers.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "According to Article 50(2) of the AI Act, providers must design and develop AI systems that interact directly with natural persons — such as chatbots, AI agents, and avatars — to ensure that people are informed they are "
-        },
-        {
-          "source": "developers.openai.com",
-          "title": "Content provenance | OpenAI API",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-09T11:12:59.386Z",
-          "sourceId": "fb9289ede9aabfab",
-          "url": "https://developers.openai.com/api/docs/guides/content-provenance?site_locale=en",
-          "happened": "OpenAI’s provenance tooling is positioned for review, labeling and trust workflows.",
-          "changes": "This shows how teams may operationalize provenance checks, though it is vendor capability rather than adoption evidence.",
-          "verdict": "Read",
-          "role": "Context",
-          "evidence": "Use these signals in content review, fact-checking, labeling, and trust and safety workflows."
         },
         {
           "source": "w3.org",
@@ -133,6 +153,20 @@
             "fb9289ede9aabfab",
             "b23f2a24018333ff"
           ]
+        },
+        {
+          "at": "2026-12-10T14:24:38.333Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50?full=1.",
+          "before": "Yes. The clearest current pressure is regulatory: the EU AI Act guidance says people must be explicitly informed when they interact with certain AI systems, and generative outputs need machine-readable marks. For designers, this means disclosure, labeling, and provenance cues are becoming part of the interface contract, not just policy text. The open question is how much of that lands as visible UI versus backend marking and trust infrastructure, but teams can already start treating AI status as a first-class state.",
+          "after": "Yes. The clearest current pressure is regulatory: the EU AI Act guidance says people must be explicitly informed when they interact with certain AI systems, and generative outputs need machine-readable marks. For designers, this means disclosure, labeling, and provenance cues are becoming part of the interface contract, not just policy text. The open question is how much of that lands as visible UI versus backend marking and trust infrastructure, but teams can already start treating AI status as a first-class state.",
+          "sourceIds": [
+            "396107c5f81ed475",
+            "6b9c978375a917b2",
+            "fb9289ede9aabfab",
+            "01de7a09e4fc5401",
+            "b23f2a24018333ff"
+          ]
         }
       ]
     },
@@ -167,8 +201,8 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-09",
-          "publishedAt": "2026-12-09T11:13:00.926Z",
+          "timing": "2026-12-10",
+          "publishedAt": "2026-12-10T14:24:40.422Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -874,15 +908,15 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-09T11:12:59.386Z",
-  "lastCollectedAt": "2026-12-09T11:12:59.386Z",
-  "crawlCompletedAt": "12:12",
+  "generatedAt": "2026-12-10T14:24:38.333Z",
+  "lastCollectedAt": "2026-12-10T14:24:38.333Z",
+  "crawlCompletedAt": "15:24",
   "finalizedAt": null,
-  "revision": "699bf02af4f9",
-  "sourceCount": 57,
+  "revision": "ef48fe08c7c2",
+  "sourceCount": 61,
   "webSourceCount": 7,
   "teamContributionCount": 7,
   "sourceWarnings": [
-    "45 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "50 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }

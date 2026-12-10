@@ -8,18 +8,175 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-09T11:13:00.926Z",
+    "publishedAt": "2026-12-10T14:24:40.422Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "396107c5f81ed475",
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50?full=1",
+    "title": "Article 50: Transparency obligations for providers and deployers of certain AI systems | AI Act Service Desk",
+    "source": "ai-act-service-desk.ec.europa.eu",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+  },
+  {
+    "id": "39440bc2bddc7b63",
+    "url": "https://christofidis.com/kyma",
+    "title": "Kyma · Panos Christofidis",
+    "source": "christofidis.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+  },
+  {
+    "id": "e77912f7b6ecab11",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+    "title": "The enforcement framework of the AI Act | Shaping Europe’s digital future",
+    "source": "digital-strategy.ec.europa.eu",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+  },
+  {
+    "id": "f80637b404047562",
+    "url": "https://openai.com/index/advancing-content-provenance",
+    "title": "Advancing content provenance for a safer, more transparent AI ecosystem | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+  },
+  {
+    "id": "99c2642bd0e0a793",
+    "url": "https://vercel.com/blog/teaching-agents-product-design-at-vercel",
+    "title": "Teaching agents product design at Vercel",
+    "source": "vercel.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+  },
+  {
+    "id": "befbca58c62d6c84",
+    "url": "https://www.kaoriemeryux.com/design-system-to-claude-ai",
+    "title": "Case Study - Design System to Claude AI — Kaori Emery, Product Designer (UI/UX)",
+    "source": "kaoriemeryux.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+  },
+  {
+    "id": "ef44aad65e04f827",
+    "url": "https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226",
+    "title": "Club kids assemble – Gary Grimes on the nightlife inspirations of Madonna and Jordan Firstman",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-10T11:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+  },
+  {
+    "id": "0aee389e1d3bf6c1",
+    "url": "https://designnotes.blog.gov.uk/2026/12/10/building-content-club-a-community-for-content-designers",
+    "title": "Building Content Club: a community for content designers – Design in government",
+    "source": "designnotes.blog.gov.uk",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-10T09:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+  },
+  {
+    "id": "efb938a11c22c376",
+    "url": "https://www.itsnicethat.com/articles/conor-cunningham-outlander-willem-dafoe-photography-project-101226",
+    "title": "Boxing bubbles with Willem Dafoe: inside Conor Cunningham’s witty shoot with the legendary actor",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-10T09:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+  },
+  {
+    "id": "ce8259eccdba31b8",
+    "url": "https://www.itsnicethat.com/articles/loredana-bontempi-set-margins-doing-design-with-kids-publication-project-101226",
+    "title": "There weren’t any graphic design books that included kids – so Loredana Bontempi made her own",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-10T09:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+  },
+  {
+    "id": "01c7baf78c4f4c03",
+    "url": "https://www.itsnicethat.com/articles/ramp-rebrand-graphic-design-sponsored-content-101226",
+    "title": "Ramp’s brand evolution is more Blue Note than bank note",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-10T09:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+  },
+  {
+    "id": "f5c173c7ef6105a0",
+    "url": "https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226",
+    "title": "The illustration and type on Wedge’s Ojala packaging was hand drawn by a third generation Mexican signpainter",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-10T09:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
   },
   {
     "id": "fb9289ede9aabfab",
     "url": "https://developers.openai.com/api/docs/guides/content-provenance?site_locale=en",
     "title": "Content provenance | OpenAI API",
     "source": "developers.openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -30,9 +187,10 @@
     "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
     "title": "Transparency obligations under Article 50 of the AI Act | Shaping Europe’s digital future",
     "source": "digital-strategy.ec.europa.eu",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -56,9 +214,10 @@
     "url": "https://github.com/arvindang/evaluate-product-designers/blob/main/references/interview-guide.md",
     "title": "evaluate-product-designers/references/interview-guide.md at main · arvindang/evaluate-product-designers · GitHub",
     "source": "github.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -89,6 +248,32 @@
     "publishedAt": null,
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-09T11:12:59.386Z"
+  },
+  {
+    "id": "b3cafff428a08173",
+    "url": "https://www.itsnicethat.com/articles/trade-secrets-mpb-photography-webinars-guide-brand-partnership-091226",
+    "title": "What goes into making a photograph? Three image-makers share their Trade Secrets",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-09T11:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+  },
+  {
+    "id": "814c7acc19815376",
+    "url": "https://www.smashingmagazine.com/2026/12/maturing-design-systems-pre-release",
+    "title": "Meet Maturing Design Systems, A Brand-New Smashing Book — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-09T11:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
   },
   {
     "id": "a4d20f0768463c01",
@@ -180,32 +365,6 @@
     "publishedAt": null,
     "discoveredAt": "2026-12-08T12:45:18.000Z",
     "firstCollectedAt": "2026-12-08T12:45:18.000Z"
-  },
-  {
-    "id": "7915b39e228efc22",
-    "url": "https://www.robin-cannon.com/p/nobody-knows-anything",
-    "title": "Nobody knows anything - Robin Cannon",
-    "source": "robin-cannon.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-08T12:45:18.000Z",
-    "firstCollectedAt": "2026-12-08T12:45:18.000Z"
-  },
-  {
-    "id": "35376258b2566cfa",
-    "url": "https://www.itsnicethat.com/articles/adobe-max-2026-event-sponsored-content-081226",
-    "title": "Adobe Max 2026 sees Creative Cloud’s biggest leap yet in creative control",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-08T11:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
   },
   {
     "id": "8c16b320520a3c4e",
@@ -327,19 +486,6 @@
     "firstCollectedAt": "2026-12-09T11:12:59.386Z"
   },
   {
-    "id": "a21f58a0cec219a4",
-    "url": "https://www.itsnicethat.com/articles/void-photography-publication-discover-081226",
-    "title": "Ten years of Void: The Athens-based publisher making beautiful, unusual books",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-08T09:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
-  },
-  {
     "id": "4d30376490898303",
     "url": "https://www.itsnicethat.com/articles/yuri-suzuki-onomatopia-art-project-081226",
     "title": "Yuri Suzuki has made a miniature sonic fairground inspired by Epcot and utopian cities",
@@ -392,15 +538,15 @@
     "firstCollectedAt": "2026-12-08T04:02:34.000Z"
   },
   {
-    "id": "831bfd1e24bffca0",
-    "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
-    "title": "AWS releases open-weight Ergo AI model after China crackdown reports",
+    "id": "d26656799fa51863",
+    "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+    "title": "Nvidia-backed Sakana AI CEO says foundation models depreciate fast",
     "source": "cnbc.com",
     "sourceKind": "newsletter inbox",
     "discoveryKinds": [
       "newsletter inbox"
     ],
-    "publishedAt": "2026-12-01T17:45:01.000Z",
+    "publishedAt": "2026-11-30T07:20:26.000Z",
     "discoveredAt": "2026-12-08T04:02:34.000Z",
     "firstCollectedAt": "2026-12-08T04:02:34.000Z"
   },
@@ -414,19 +560,6 @@
       "newsletter inbox"
     ],
     "publishedAt": "2026-12-04T09:15:00.000Z",
-    "discoveredAt": "2026-12-08T04:02:34.000Z",
-    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
-  },
-  {
-    "id": "5ac9a620ffee4ba6",
-    "url": "https://www.handelsblatt.com/technik/ki/ki-nsa-empfiehlt-schnellen-wechsel-zu-neuer-verschluesselung/100274576.html",
-    "title": "KI: NSA empfiehlt schnellen Wechsel zu neuer Verschlüsselung",
-    "source": "handelsblatt.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-02T19:34:17.000Z",
     "discoveredAt": "2026-12-08T04:02:34.000Z",
     "firstCollectedAt": "2026-12-08T04:02:34.000Z"
   },
@@ -639,19 +772,6 @@
     "firstCollectedAt": "2026-12-07T08:01:23.000Z"
   },
   {
-    "id": "5fba4a3f62d7e6d9",
-    "url": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
-    "title": "Life is reborn: inside the iconic magazine’s relaunch",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T08:01:23.000Z",
-    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
-  },
-  {
     "id": "319a969e89a6c205",
     "url": "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
     "title": "150 years of Iranian graphic design history documented and questioned in one book",
@@ -665,71 +785,6 @@
     "firstCollectedAt": "2026-12-07T08:01:23.000Z"
   },
   {
-    "id": "2a589fb8336d92b4",
-    "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-071226",
-    "title": "“You’re still learning – we all are”",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-07T08:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
-  },
-  {
-    "id": "00ec8baa6582935b",
-    "url": "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
-    "title": "Deniz Sabuncu’s “off” photographs feel less like urban photography and more like street magic",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-07T08:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
-  },
-  {
-    "id": "6079a8e1c4ad4552",
-    "url": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
-    "title": "Design harder, print slower: No Ideas’ publishing imprint is book design with artistic freedom",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-07T08:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
-  },
-  {
-    "id": "9876def134291b8d",
-    "url": "https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226",
-    "title": "One pen to rule them all: meet the calligrapher and map-maker behind The Lord of the Rings’ typographic worldbuilding",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-07T08:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
-  },
-  {
-    "id": "7d35e0aae293e40b",
-    "url": "https://www.w3.org/2026/10/w3c-and-state-of-web-in-ai-era.html",
-    "title": "W3C and the State of the Web in the AI Era",
-    "source": "w3.org",
-    "sourceKind": "web research",
-    "discoveryKinds": [
-      "web research"
-    ],
-    "publishedAt": null,
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
-  },
-  {
     "id": "caebb5df6f36417b",
     "url": "https://x.com/hwchase17/status/2121635683999883577",
     "title": "Harrison Chase on X: \"Goal Engineering: How to Design Goals\" / X",
@@ -740,6 +795,6 @@
     ],
     "publishedAt": "2026-11-14T16:05:39.000Z",
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-09T11:12:59.386Z"
+    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
   }
 ]
