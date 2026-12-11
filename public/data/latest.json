@@ -6,8 +6,8 @@
   "date": "2026-12-07",
   "editionNumber": "038",
   "displayDate": "Week of 2026-12-07",
-  "headline": "**Transparency** and **repo workflows** now reshape design accountability",
-  "summary": "This week the strongest evidence clusters around AI disclosure becoming an interface obligation, not just policy, and around design work moving closer to code and repo-based review. A weaker but still useful third thread is that design systems and docs are increasingly judged by whether agents can read and use them well.",
+  "headline": "**AI disclosure** and repo workflows reshape interface work",
+  "summary": "This week’s strongest signals are regulatory and operational: disclosure and provenance are turning into product requirements, while designers in at least a few teams are moving closer to code and shipping checks. The other notable thread is system maturity, where documentation, tokens, and governance are being asked to carry more of the work that AI now touches.",
   "questions": [
     {
       "id": "29",
@@ -39,7 +39,8 @@
           "title": "Article 50: Transparency obligations for providers and deployers of certain AI systems | AI Act Service Desk",
           "kind": "Web",
           "discoveryKinds": [
-            "web research"
+            "web research",
+            "web crawl"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
@@ -50,7 +51,7 @@
           "changes": "This is direct current guidance tying disclosure and marking to product behavior.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "Chapter IV: Transparency Obligations for Providers and Deployers of Certain AI Systems Article 50: Transparency obligations for providers and deployers of certain AI systems Summary Providers must inform users when they "
+          "evidence": "Providers shall ensure that AI systems intended to interact directly with natural persons are designed and developed in such a way that the natural persons concerned are informed that they are interacting with an AI syst"
         },
         {
           "source": "digital-strategy.ec.europa.eu",
@@ -69,7 +70,7 @@
           "changes": "It clarifies that direct interaction cases are in scope and that professional users can be deployers.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "Providers must also ensure that the outputs of their generative AI systems are marked with effective, reliable, robust and interoperable machine-readable marks that enable the outputs to be detected as generated or manip"
+          "evidence": "According to Article 50(2) of the AI Act, providers must design and develop AI systems that interact directly with natural persons — such as chatbots, AI agents, and avatars — to ensure that people are informed they are "
         },
         {
           "source": "developers.openai.com",
@@ -201,8 +202,8 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-10",
-          "publishedAt": "2026-12-10T14:24:40.422Z",
+          "timing": "2026-12-11",
+          "publishedAt": "2026-12-11T14:58:31.899Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -369,6 +370,82 @@
           "sourceIds": [
             "1cdc694c9fe5e798",
             "4c23ccea6cccad02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "threadId": "2026-12-07:are-brand-systems-becoming-more-flexible-without-losing-coherenc",
+      "slug": "are-brand-systems-becoming-more-flexible-without-losing-coherenc",
+      "category": "Culture",
+      "tags": [
+        "Culture",
+        "UI"
+      ],
+      "aiLens": false,
+      "editorialTitle": "**Systemized flexibility** in brand identity",
+      "question": "Are brand systems becoming more flexible without losing coherence?",
+      "answer": "Yes, but the evidence is still mostly illustrative rather than broad. Readymag and Ramp both describe identities that are designed to flex by context, with rules for when the brand should stay tight and when it can stretch, and Ramp explicitly ties some visual decisions to how the system behaves in public and with non-designers. For designers, the consequence is that identity work looks less like a fixed style guide and more like a governed range of expression, especially where products, campaigns, and AI-assisted outputs need to feel like one system.",
+      "why": "If your brand needs to ship across many contexts, you may need rules for degrees of freedom, not just logo policing.",
+      "uncertainty": "The current evidence comes from a small set of brand case studies, so it is not proof of an industry-wide shift. I would want more independent examples showing how teams define levels of freedom and whether that improves speed, consistency, or creator autonomy.",
+      "counts": {
+        "total": 2,
+        "web": 2,
+        "newsletters": 0
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-11",
+      "lastUpdatedAt": "2026-12-11T14:58:30.362Z",
+      "signals": [
+        {
+          "source": "blog.readymag.com",
+          "title": "What keeps a brand identity alive?",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-09",
+          "publishedAt": "2026-12-09T14:27:40.000Z",
+          "firstCollectedAt": "2026-12-11T14:58:30.362Z",
+          "sourceId": "75812d91201ff526",
+          "url": "https://blog.readymag.com/what-keeps-a-brand-identity-alive",
+          "happened": "Readymag describes a three-level system that assigns each design output a degree of freedom.",
+          "changes": "The framework explicitly balances recognizability with invention instead of prescribing a single style.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "Each design output is assigned a level based on its purpose and intention and is guided by a different set of principles."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "Ramp’s brand evolution is more Blue Note than bank note",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-10",
+          "publishedAt": "2026-12-10T09:00:00.000Z",
+          "firstCollectedAt": "2026-12-10T14:24:38.333Z",
+          "sourceId": "01c7baf78c4f4c03",
+          "url": "https://www.itsnicethat.com/articles/ramp-rebrand-graphic-design-sponsored-content-101226",
+          "happened": "Ramp says a typeface appears when the system is showing its work, such as numbers, results, or agent actions.",
+          "changes": "That makes brand expression responsive to product state rather than purely decorative.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "As principal brand designer Mark Weaver explains, “Plex Mono shows up whenever the system is showing its work, like numbers, results or what an agent just did.” Narratively, the typeface provides a voice for Ramp’s work,"
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-11T14:58:30.362Z",
+          "kind": "New",
+          "reason": "This adds a distinct current question about brand governance and creative range, with concrete design consequences.",
+          "before": null,
+          "after": "Yes, but the evidence is still mostly illustrative rather than broad. Readymag and Ramp both describe identities that are designed to flex by context, with rules for when the brand should stay tight and when it can stretch, and Ramp explicitly ties some visual decisions to how the system behaves in public and with non-designers. For designers, the consequence is that identity work looks less like a fixed style guide and more like a governed range of expression, especially where products, campaigns, and AI-assisted outputs need to feel like one system.",
+          "sourceIds": [
+            "75812d91201ff526",
+            "01c7baf78c4f4c03"
           ]
         }
       ]
@@ -908,15 +985,15 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-10T14:24:38.333Z",
-  "lastCollectedAt": "2026-12-10T14:24:38.333Z",
-  "crawlCompletedAt": "15:24",
+  "generatedAt": "2026-12-11T14:58:30.362Z",
+  "lastCollectedAt": "2026-12-11T14:58:30.362Z",
+  "crawlCompletedAt": "15:58",
   "finalizedAt": null,
-  "revision": "ef48fe08c7c2",
-  "sourceCount": 61,
+  "revision": "4e91dc0e70fa",
+  "sourceCount": 63,
   "webSourceCount": 7,
-  "teamContributionCount": 7,
+  "teamContributionCount": 8,
   "sourceWarnings": [
-    "50 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "49 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }

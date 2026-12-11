@@ -8,18 +8,201 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-10T14:24:40.422Z",
+    "publishedAt": "2026-12-11T14:58:31.899Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "f0d4ded0645b9f58",
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-13",
+    "title": "Article 13: Transparency and provision of information to deployers | AI Act Service Desk",
+    "source": "ai-act-service-desk.ec.europa.eu",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-11T14:58:30.362Z"
+  },
+  {
+    "id": "5391d8bf13643a97",
+    "url": "https://developers.openai.com/api/docs/guides/content-provenance",
+    "title": "Content provenance | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-11T14:58:30.362Z"
+  },
+  {
+    "id": "72198ee5907a2fae",
+    "url": "https://digital-strategy.ec.europa.eu/en/faqs/navigating-ai-act",
+    "title": "Navigating the AI Act | Shaping Europe’s digital future",
+    "source": "digital-strategy.ec.europa.eu",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-11T14:58:30.362Z"
+  },
+  {
+    "id": "650a3c7c03fd2ef4",
+    "url": "https://digital-strategy.ec.europa.eu/en/library/commission-opinion-assessment-code-practice-transparency-ai-generated-content",
+    "title": "Commission opinion on the assessment of the Code of Practice on Transparency of AI-generated Content | Shaping Europe’s digital future",
+    "source": "digital-strategy.ec.europa.eu",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-11T14:58:30.362Z"
+  },
+  {
+    "id": "0fdcd0f41306dae1",
+    "url": "https://vercel.com/blog/how-our-agents-build-on-brand-pages-with-design-md?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "How our agents build on-brand pages with design.md - Vercel",
+    "source": "vercel.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-11T14:58:30.362Z"
+  },
+  {
+    "id": "cff4e5892b493a0d",
+    "url": "https://blog.readymag.com/does-a-portfolio-need-to-follow-ux-conventions",
+    "title": "Does a portfolio need to follow UX conventions?",
+    "source": "blog.readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-12T11:55:08.000Z",
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "ad908099d4daff3d",
+    "url": "https://blog.readymag.com/does-a-portfolio-need-to-follow-ux-conventions/?_sc=%7BSOURCEEMAIL%7D",
+    "title": "Does a portfolio need to follow UX conventions?",
+    "source": "blog.readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-12T11:55:08.000Z",
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "ce0e711538ee9f26",
+    "url": "https://blog.readymag.com/how-to-develop-design-judgment",
+    "title": "How to develop design judgment",
+    "source": "blog.readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-25T13:40:35.000Z",
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "a435f50261809dae",
+    "url": "https://blog.readymag.com/how-to-develop-design-judgment/?_sc=%7BSOURCEEMAIL%7D",
+    "title": "How to develop design judgment",
+    "source": "blog.readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-25T13:40:35.000Z",
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "eebb0c5dea65440a",
+    "url": "https://blog.readymag.com/is-there-still-room-to-get-lost-online/?_sc=%7BSOURCEEMAIL%7D",
+    "title": "Is there still room to get lost online?",
+    "source": "blog.readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-18T14:10:51.000Z",
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "26a6f89c2d033a0c",
+    "url": "https://blog.readymag.com/one-size-doesnt-fit-all-rethinking-good-design-across-cultures",
+    "title": "One size doesn’t fit all: rethinking “good design” across cultures",
+    "source": "blog.readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-10-28T10:45:11.000Z",
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "f1cb0ae0b8bf5581",
+    "url": "https://blog.readymag.com/one-size-doesnt-fit-all-rethinking-good-design-across-cultures/?_sc=%7BSOURCEEMAIL%7D",
+    "title": "One size doesn’t fit all: rethinking “good design” across cultures",
+    "source": "blog.readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-10-28T10:45:11.000Z",
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "52217f60938e0d73",
+    "url": "https://readymag.com/websites-of-the-year?_sc=%7BSOURCEEMAIL%7D",
+    "title": "Readymag Websites of the Year 2026",
+    "source": "readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "32bd663eb4f14c0e",
+    "url": "https://www.aprender.design/en?_sc=%7BSOURCEEMAIL%7D",
+    "title": "Aprender Design",
+    "source": "aprender.design",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
   },
   {
     "id": "396107c5f81ed475",
     "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50?full=1",
     "title": "Article 50: Transparency obligations for providers and deployers of certain AI systems | AI Act Service Desk",
     "source": "ai-act-service-desk.ec.europa.eu",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -167,6 +350,19 @@
     "publishedAt": "2026-12-10T09:00:00.000Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+  },
+  {
+    "id": "75812d91201ff526",
+    "url": "https://blog.readymag.com/what-keeps-a-brand-identity-alive",
+    "title": "What keeps a brand identity alive?",
+    "source": "blog.readymag.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-09T14:27:40.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-11T14:58:30.362Z"
   },
   {
     "id": "fb9289ede9aabfab",
@@ -328,6 +524,19 @@
     "firstCollectedAt": "2026-12-08T12:45:18.000Z"
   },
   {
+    "id": "60d8ee0ba64faedc",
+    "url": "https://elchdl.com/notes/essays/designers-in-the-repo",
+    "title": "Will designers be granted access to the code repository? · elchdl",
+    "source": "elchdl.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-08T12:45:18.000Z",
+    "firstCollectedAt": "2026-12-08T12:45:18.000Z"
+  },
+  {
     "id": "78b2644368a03539",
     "url": "https://karlkoch.me/writing/what-i-check-before-shipping-ai-generated-ui",
     "title": "Karl Koch | What I check before shipping AI-generated UI",
@@ -365,6 +574,32 @@
     "publishedAt": null,
     "discoveredAt": "2026-12-08T12:45:18.000Z",
     "firstCollectedAt": "2026-12-08T12:45:18.000Z"
+  },
+  {
+    "id": "7915b39e228efc22",
+    "url": "https://www.robin-cannon.com/p/nobody-knows-anything",
+    "title": "Nobody knows anything - Robin Cannon",
+    "source": "robin-cannon.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-08T12:45:18.000Z",
+    "firstCollectedAt": "2026-12-08T12:45:18.000Z"
+  },
+  {
+    "id": "35376258b2566cfa",
+    "url": "https://www.itsnicethat.com/articles/adobe-max-2026-event-sponsored-content-081226",
+    "title": "Adobe Max 2026 sees Creative Cloud’s biggest leap yet in creative control",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-08T11:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-11T14:58:30.362Z"
   },
   {
     "id": "8c16b320520a3c4e",
@@ -486,6 +721,19 @@
     "firstCollectedAt": "2026-12-09T11:12:59.386Z"
   },
   {
+    "id": "a21f58a0cec219a4",
+    "url": "https://www.itsnicethat.com/articles/void-photography-publication-discover-081226",
+    "title": "Ten years of Void: The Athens-based publisher making beautiful, unusual books",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-11T14:58:30.362Z"
+  },
+  {
     "id": "4d30376490898303",
     "url": "https://www.itsnicethat.com/articles/yuri-suzuki-onomatopia-art-project-081226",
     "title": "Yuri Suzuki has made a miniature sonic fairground inspired by Epcot and utopian cities",
@@ -538,28 +786,15 @@
     "firstCollectedAt": "2026-12-08T04:02:34.000Z"
   },
   {
-    "id": "d26656799fa51863",
-    "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
-    "title": "Nvidia-backed Sakana AI CEO says foundation models depreciate fast",
-    "source": "cnbc.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-11-30T07:20:26.000Z",
-    "discoveredAt": "2026-12-08T04:02:34.000Z",
-    "firstCollectedAt": "2026-12-08T04:02:34.000Z"
-  },
-  {
-    "id": "336bebe3b33331f1",
-    "url": "https://www.handelsblatt.com/technik/ki/cyberangriffe-wie-ki-hackern-die-macht-ueber-daten-konten-und-maschinen-verleiht/100273222.html",
-    "title": "Cyberangriffe: Wie KI Hackern die Macht über Daten, Konten und Maschinen verleiht",
+    "id": "5ac9a620ffee4ba6",
+    "url": "https://www.handelsblatt.com/technik/ki/ki-nsa-empfiehlt-schnellen-wechsel-zu-neuer-verschluesselung/100274576.html",
+    "title": "KI: NSA empfiehlt schnellen Wechsel zu neuer Verschlüsselung",
     "source": "handelsblatt.com",
     "sourceKind": "newsletter inbox",
     "discoveryKinds": [
       "newsletter inbox"
     ],
-    "publishedAt": "2026-12-04T09:15:00.000Z",
+    "publishedAt": "2026-12-02T19:34:17.000Z",
     "discoveredAt": "2026-12-08T04:02:34.000Z",
     "firstCollectedAt": "2026-12-08T04:02:34.000Z"
   },
@@ -577,214 +812,6 @@
     "firstCollectedAt": "2026-12-07T18:22:44.000Z"
   },
   {
-    "id": "0e59441eb3bcd9cf",
-    "url": "https://adobe.design/ideas/creative-work-is-a-process-not-an-outcome",
-    "title": "Creative work is a process, not an outcome",
-    "source": "adobe.design",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T13:31:50.000Z",
-    "firstCollectedAt": "2026-12-07T13:31:50.000Z"
-  },
-  {
-    "id": "1c473bcd6af85de4",
-    "url": "https://design.google/library/google-ai-era-visual-identity",
-    "title": "Designing Google for the AI Era",
-    "source": "design.google",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T13:31:50.000Z",
-    "firstCollectedAt": "2026-12-07T13:31:50.000Z"
-  },
-  {
-    "id": "60d8ee0ba64faedc",
-    "url": "https://elchdl.com/notes/essays/designers-in-the-repo",
-    "title": "Will designers be granted access to the code repository? · elchdl",
-    "source": "elchdl.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T13:31:50.000Z",
-    "firstCollectedAt": "2026-12-07T13:31:50.000Z"
-  },
-  {
-    "id": "8e63904ebf39d222",
-    "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
-    "title": "The discipline of deletion — Gabriel Valdivia",
-    "source": "gabrielvaldivia.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-01T14:24:04.035Z",
-    "discoveredAt": "2026-12-07T13:31:50.000Z",
-    "firstCollectedAt": "2026-12-07T13:31:50.000Z"
-  },
-  {
-    "id": "b23f2a24018333ff",
-    "url": "https://www.w3.org/blog/2026/w3c-newsletter-november-2026",
-    "title": "W3C Newsletter - November 2026 | 2026 | Blog | W3C",
-    "source": "w3.org",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-07T13:29:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
-  },
-  {
-    "id": "237fcada2fd82532",
-    "url": "https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226",
-    "title": "How Dr. Martens’ Neil Cummings uses its storied past to create brand love and belief",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-07T11:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-08T10:45:03.815Z"
-  },
-  {
-    "id": "71987170f03efaae",
-    "url": "https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226",
-    "title": "Alex Webb’s photographs are a vivid chronicle of our beautifully messy urban life",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T08:01:23.000Z",
-    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
-  },
-  {
-    "id": "0349379af4d7e363",
-    "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-301126",
-    "title": "“Great work and great balance is possible, but not in every studio.”",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T08:01:23.000Z",
-    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
-  },
-  {
-    "id": "3fdf6df5e40d106e",
-    "url": "https://www.itsnicethat.com/articles/estefan-richter-graphic-design-discover-031226",
-    "title": "Estefan Richter’s geometric experimentations are graphic odes to MetroCards, clocks and missing your cat",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T08:01:23.000Z",
-    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
-  },
-  {
-    "id": "2801bc825224e790",
-    "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
-    "title": "Fluoro©’s bold refresh of Young Barbican demystifies the brutalist staple and brings audiences closer to culture",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T08:01:23.000Z",
-    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
-  },
-  {
-    "id": "3fedeb8c35435d05",
-    "url": "https://www.itsnicethat.com/articles/jack-orton-the-lift-tower-film-project-021226",
-    "title": "This meditative film goes to the heart of one of Britain’s last shoe factories – but don’t mistake it for a ‘heritage doc’",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T08:01:23.000Z",
-    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
-  },
-  {
-    "id": "7b1b1bb2858ebd86",
-    "url": "https://www.itsnicethat.com/articles/pov-finance-brands-need-creativity-to-earn-our-trust-creative-industry-301126",
-    "title": "Finance brands are using creative ingenuity to earn our trust, and a bigger share of our wallets",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T08:01:23.000Z",
-    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
-  },
-  {
-    "id": "78ced697c1bf9e89",
-    "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
-    "title": "Saint-Urbain remixes nostalgia for food influencer Mike Chau’s family pizza joint",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T08:01:23.000Z",
-    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
-  },
-  {
-    "id": "671a4699dc7edc6b",
-    "url": "https://www.itsnicethat.com/articles/studio-vacarme-graphic-design-discover-021226",
-    "title": "A poster and a kiss? Studio Vacarme has a “flirtatious” approach to building visual stories",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T08:01:23.000Z",
-    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
-  },
-  {
-    "id": "608d6bfadec9320a",
-    "url": "https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226",
-    "title": "How can brands authentically invest in creativity? WePresent shares its wisdom through six projects",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T08:01:23.000Z",
-    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
-  },
-  {
-    "id": "319a969e89a6c205",
-    "url": "https://www.itsnicethat.com/features/majid-abbasi-the-history-of-iranian-graphic-design-publication-spotlight-301126",
-    "title": "150 years of Iranian graphic design history documented and questioned in one book",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-07T08:01:23.000Z",
-    "firstCollectedAt": "2026-12-07T08:01:23.000Z"
-  },
-  {
     "id": "caebb5df6f36417b",
     "url": "https://x.com/hwchase17/status/2121635683999883577",
     "title": "Harrison Chase on X: \"Goal Engineering: How to Design Goals\" / X",
@@ -795,6 +822,6 @@
     ],
     "publishedAt": "2026-11-14T16:05:39.000Z",
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-10T14:24:38.333Z"
+    "firstCollectedAt": "2026-12-11T14:58:30.362Z"
   }
 ]
