@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-14",
   "changes": [
     {
       "kind": "changed",
@@ -9,58 +9,25 @@
       "fields": [
         {
           "field": "description",
-          "before": "Canva’s remote MCP now exposes design creation and editing, asset and brand management, library search, export, and commenting through AI assistants.",
-          "after": "Canva provides a remote MCP server for AI assistants, and the docs now state it exposes design creation, editing, asset and brand management, library search, export, and commenting through MCP-compatible tools."
+          "before": "Canva provides a remote MCP server for AI assistants, and the docs now state it exposes design creation, editing, asset and brand management, library search, export, and commenting through MCP-compatible tools.",
+          "after": "Canva provides a remote MCP server for AI assistants, and the docs state it exposes design creation, editing, asset and brand management, library search, export, and commenting through MCP-compatible tools."
         }
       ],
-      "evidence": "to Canva&#x27;s design capabilities through natural language, directly from the AI tools they already use. What&#x27;s MCP? The Model Context Protocol (MCP) ⁠ (opens in a new tab or window) is a standardized interface that allows AI agents to interact with data sources and tools. Canva provides a remote MCP server that gives your AI assistant"
+      "evidence": "it&#x27;s built on the Canva MCP server. The Canva MCP server enables AI assistants to seamlessly interact with Canva&#x27;s design capabilities. By exposing Canva&#x27;s capabilities (including design creation and editing, asset and brand management, library search, export, and commenting) as MCP-compatible tools, you can give your users access"
     },
     {
       "kind": "changed",
-      "id": "21",
-      "title": "Framer Skills",
-      "url": "https://www.framer.com/updates/skills",
+      "id": "16",
+      "title": "UI Design Agent Kit",
+      "url": "https://github.com/muzimu217/ui-design-agent-kit",
       "fields": [
         {
-          "field": "description",
-          "before": "Project-level instructions for the Framer agent covering design systems, writing style, and CMS workflows. Skills can reference project pages, components, and styles and travel with a remix.",
-          "after": "Framer now lets you save reusable project skills for design systems, writing style, or CMS workflow, and reference project pages, components, and styles while keeping control on the canvas."
+          "field": "recommendation",
+          "before": "Its explicit design contract and browser evidence are promising. The kit is broad and opinionated, so test one bounded workflow before adopting its full tool routing.",
+          "after": "Try it on one design-spec-to-UI loop, then compare the rendered result with the original spec and accessibility requirements."
         }
       ],
-      "evidence": "CMS workflow and reuse them across tasks. Reference @pages , @components , and @styles in your project to help the agent follow your design direction, while you keep control of the result on the canvas. To get started, use /skills to ask the agent to create or update a skill. After a conversation where you’ve refined a page or a piece of copy, ask"
-    },
-    {
-      "kind": "changed",
-      "id": "05",
-      "title": "Scroll Craft",
-      "url": "https://github.com/nateherkai/scroll-craft",
-      "fields": [
-        {
-          "field": "description",
-          "before": "A skill for planning and refining scroll-driven experiences, including pacing, transitions, and implementation choices.",
-          "after": "A skill for planning and refining scroll-driven experiences, including pacing, transitions, and implementation choices, with worked examples and a production workflow."
-        }
-      ],
-      "evidence": "websites: AI Automation Society, PERKFORM, Glaido, Herkules Advisory, Serein, FORME, Pelagic, NOEMA, OFFGRID, and Afterhours. See the worked examples in motion A 50-second walkthrough of several approved sites, showing their layered heroes, pointer response, and scroll transitions. website-examples.mp4 Plan independent depth planes, contact"
-    },
-    {
-      "kind": "changed",
-      "id": "18",
-      "title": "Dembrandt",
-      "url": "https://github.com/dembrandt/dembrandt",
-      "fields": [
-        {
-          "field": "description",
-          "before": "This MCP and CLI extracts colors, typography, spacing, borders, shadows, motion, components, breakpoints, and WCAG contrast findings from live websites.",
-          "after": "This MCP and CLI extracts design tokens from live websites, including colors, typography, spacing, borders, shadows, motion, components, breakpoints, and WCAG contrast findings."
-        },
-        {
-          "field": "setup",
-          "before": "Node.js 18+ and browser installation",
-          "after": "Node.js 20+ and browser installation"
-        }
-      ],
-      "evidence": "navigation README Code of conduct Contributing MIT license Security More items Dembrandt. Extract any website's design system in one command. Enforce it in CI. Logo, colors, typography, spacing, borders, shadows, motion, components. W3C design tokens in seconds. Install npm install -g dembrandt dembrandt dembrandt.com The first run downloads the"
+      "evidence": "，仅保留方法论、证据与论文入口。 简体中文 | English 专门为 UI 设计而设：从口语需求到可验证界面的项目级 AI 设计工作流。 整理需求 · 查找素材 · 确认设计 · 实现交互 · 浏览器验收。 不是通用编码助手，也不是应用脚手架——技能路由、六道门与验收纪律全部围绕\"界面质量\"这一件事闭环。 快速开始 · 线上展厅 · 产品案例 · 使用说明 · 交付标准 工作流成果展厅：展示已收录案例、入口与验证记录，不充当可执行 AI 客户端。 工作流把控：一条有确认节点的 UI 设计与实现流程——真实交付记录逐步回放（睿耳案例 18 步骤），每个节点有状态、有产物、有证据路径，未过门不前进。 产品介绍视频（2 分 45 秒）：由仓库 video-production/ 的"
     }
   ],
   "warnings": [

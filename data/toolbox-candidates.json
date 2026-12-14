@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:06:01.633Z",
+  "generatedAt": "2026-12-14T19:56:49.259Z",
   "editorialStatus": "Candidate queue only. Review in Codex before adding to the published toolbox.",
   "practices": [
     "Taste",
@@ -88,7 +88,7 @@
       "status": "Available",
       "finalUrl": "https://screensdesign.com/",
       "title": "ScreensDesign: App Design Library &amp; AI Screen Generator",
-      "description": "Research real iOS app screens, onboarding flows, paywalls, and revenue-backed patterns, then generate app screens from proven mobile design examples."
+      "description": "Watch full recordings of top iOS apps. Ask how they convert trials and keep users coming back, or study the same flows with your AI agent via ScreensDesign MCP."
     },
     {
       "url": "https://www.cosmos.so/",
@@ -156,6 +156,48 @@
   ],
   "candidates": [
     {
+      "id": "github:sickn33/agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "fullName": "sickn33/agentic-awesome-skills",
+      "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "source": "GitHub search",
+      "discoveredThrough": "Inspiration MCPs",
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli",
+        "gemini-skills",
+        "kiro",
+        "mcp",
+        "skill-library"
+      ],
+      "stars": 51501,
+      "updatedAt": "2026-12-14T19:40:48Z",
+      "suggestedType": "MCP",
+      "suggestedPractices": [
+        "Flows",
+        "Review",
+        "Pattern research",
+        "Drafting"
+      ],
+      "relevanceScore": 63,
+      "editorialStatus": "Needs review"
+    },
+    {
       "id": "github:selfishprimate/mossaique",
       "name": "mossaique",
       "fullName": "selfishprimate/mossaique",
@@ -194,6 +236,48 @@
         "UI sketches"
       ],
       "relevanceScore": 48,
+      "editorialStatus": "Needs review"
+    },
+    {
+      "id": "github:ourostack/ouro-ui",
+      "name": "ouro-ui",
+      "fullName": "ourostack/ouro-ui",
+      "description": "Delightful interfaces, by agents, for everyone. A kit for agents to build interfaces for people and other agents: native kits for web (React), Apple (SwiftUI), Windows (WinUI) and Android (Compose); one action for buttons and agent tools (MCP, App Intents); composed UI via A2UI and MCP Apps; and checks that screens work for people.",
+      "url": "https://github.com/ourostack/ouro-ui",
+      "source": "GitHub search",
+      "discoveredThrough": "Taste and art direction",
+      "topics": [
+        "a2ui",
+        "accessibility",
+        "agents",
+        "ai-agents",
+        "app-intents",
+        "base-ui",
+        "component-library",
+        "design-system",
+        "generative-ui",
+        "jetpack-compose",
+        "mcp",
+        "mcp-apps",
+        "model-context-protocol",
+        "ourostack",
+        "react",
+        "shadcn-registry",
+        "swiftui",
+        "tailwindcss",
+        "ui-toolkit",
+        "winui"
+      ],
+      "stars": 1,
+      "updatedAt": "2026-12-03T23:15:06Z",
+      "suggestedType": "MCP",
+      "suggestedPractices": [
+        "Accessibility",
+        "Pattern research",
+        "UI sketches",
+        "Drafting"
+      ],
+      "relevanceScore": 42,
       "editorialStatus": "Needs review"
     },
     {
@@ -1115,6 +1199,45 @@
       "editorialStatus": "Needs review"
     },
     {
+      "id": "github:svetlovtech/capsa",
+      "name": "capsa",
+      "fullName": "svetlovtech/capsa",
+      "description": "Personal memory and knowledge base for AI agents — one person or a small team: OKF Markdown in one PostgreSQL database you run yourself, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. An Obsidian vault imports as a bundle. Self-hosted: one binary, one database. Apache-2.0.",
+      "url": "https://github.com/svetlovtech/capsa",
+      "source": "GitHub search",
+      "discoveredThrough": "Interface review",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "bm25",
+        "claude-code",
+        "embeddings",
+        "go",
+        "golang",
+        "knowledge-base",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "obsidian",
+        "okf",
+        "open-knowledge-format",
+        "opencode",
+        "pgvector",
+        "postgresql",
+        "rag",
+        "self-hosted",
+        "vector-search"
+      ],
+      "stars": 48,
+      "updatedAt": "2026-12-14T17:16:02Z",
+      "suggestedType": "MCP",
+      "suggestedPractices": [
+        "Drafting"
+      ],
+      "relevanceScore": 21,
+      "editorialStatus": "Needs review"
+    },
+    {
       "id": "github:frankShan001/CutVoke",
       "name": "CutVoke",
       "fullName": "frankShan001/CutVoke",
@@ -1366,11 +1489,47 @@
         "video-editor",
         "video-generation"
       ],
-      "stars": 96937,
-      "updatedAt": "2026-12-07T14:03:31Z",
+      "stars": 103788,
+      "updatedAt": "2026-12-14T19:55:56Z",
       "suggestedType": "MCP",
       "suggestedPractices": [
         "Drafting",
+        "Creative exploration"
+      ],
+      "relevanceScore": 18,
+      "editorialStatus": "Needs review"
+    },
+    {
+      "id": "github:yungSNAT/reformed-agent",
+      "name": "reformed-agent",
+      "fullName": "yungSNAT/reformed-agent",
+      "description": "The best Rust port of Hermes Agent that runs without Python or Node.js",
+      "url": "https://github.com/yungSNAT/reformed-agent",
+      "source": "GitHub search",
+      "discoveredThrough": "Design MCPs",
+      "topics": [
+        "agent-harness",
+        "ai-agent",
+        "anthropic",
+        "autonomous-agents",
+        "cli",
+        "desktop-app",
+        "gemini",
+        "llm",
+        "local-first",
+        "mcp",
+        "mit-license",
+        "model-context-protocol",
+        "openai",
+        "rust",
+        "security",
+        "tui",
+        "zero-data-retention"
+      ],
+      "stars": 567,
+      "updatedAt": "2026-12-14T19:23:44Z",
+      "suggestedType": "MCP",
+      "suggestedPractices": [
         "Creative exploration"
       ],
       "relevanceScore": 18,
@@ -1429,140 +1588,6 @@
       "suggestedType": "MCP",
       "suggestedPractices": [
         "Drafting"
-      ],
-      "relevanceScore": 18,
-      "editorialStatus": "Needs review"
-    },
-    {
-      "id": "github:retospect/precis-mcp",
-      "name": "precis-mcp",
-      "fullName": "retospect/precis-mcp",
-      "description": "MCP server giving LLM agents a seven-verb API over papers, documents, code, state, patents, and cached web/Wolfram/YouTube tool calls",
-      "url": "https://github.com/retospect/precis-mcp",
-      "source": "GitHub search",
-      "discoveredThrough": "Design MCPs",
-      "topics": [
-        "ai-agent",
-        "claude",
-        "context-management",
-        "cursor",
-        "llm",
-        "markdown",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "patents",
-        "perplexity",
-        "pgvector",
-        "progressive-disclosure",
-        "python",
-        "scientific-papers",
-        "semantic-search",
-        "spaced-repetition",
-        "token-optimization",
-        "wolfram-alpha",
-        "youtube-transcripts"
-      ],
-      "stars": 7,
-      "updatedAt": "2026-10-19T08:01:21Z",
-      "suggestedType": "MCP",
-      "suggestedPractices": [
-        "Drafting"
-      ],
-      "relevanceScore": 18,
-      "editorialStatus": "Needs review"
-    },
-    {
-      "id": "github:seancrecord/scvd-general-store-repo",
-      "name": "scvd-general-store-repo",
-      "fullName": "seancrecord/scvd-general-store-repo",
-      "description": "An evidence observatory for agentic commerce. Free x402/MPP endpoint inspection, signed-offer and receipt checks, endpoint watches and settlement attestations. Bitcoin-anchored observation corpus. Scoped findings and explicit gaps; current checkout methods at scvd.store/menu.json.",
-      "url": "https://github.com/seancrecord/scvd-general-store-repo",
-      "source": "GitHub search",
-      "discoveredThrough": "Design MCPs",
-      "topics": [
-        "a2a",
-        "agentic-commerce",
-        "ai-agents",
-        "api-monitoring",
-        "attestation",
-        "cloudflare-workers",
-        "conformance",
-        "ed25519",
-        "gemini-cli-extension",
-        "mcp",
-        "mcp-server",
-        "micropayments",
-        "mpp",
-        "observability-data",
-        "observatory",
-        "ucp",
-        "usdc",
-        "verification",
-        "webmcp",
-        "x402"
-      ],
-      "stars": 3,
-      "updatedAt": "2026-10-07T21:28:14Z",
-      "suggestedType": "MCP",
-      "suggestedPractices": [
-        "Review"
-      ],
-      "relevanceScore": 18,
-      "editorialStatus": "Needs review"
-    },
-    {
-      "id": "github:geekma/dev-standards-bootstrap",
-      "name": "dev-standards-bootstrap",
-      "fullName": "geekma/dev-standards-bootstrap",
-      "description": "一键为任意代码仓库注入 AI Agent 开发治理与质量门禁体系（五道门禁 + 风险分级 + Agent 独立性 + RTVM 追踪矩阵）| One-command AI agent development governance: 5 quality gates, risk classification, agent independence, traceability matrix",
-      "url": "https://github.com/geekma/dev-standards-bootstrap",
-      "source": "GitHub search",
-      "discoveredThrough": "Design MCPs",
-      "topics": [
-        "agents-md",
-        "ai-agent",
-        "ai-coding",
-        "change-management",
-        "claude-code",
-        "code-review",
-        "codex",
-        "cursor",
-        "development-standards",
-        "governance",
-        "quality-gates",
-        "software-engineering",
-        "tdd",
-        "traceability",
-        "windsurf"
-      ],
-      "stars": 2,
-      "updatedAt": "2026-11-05T04:41:04Z",
-      "suggestedType": "Agent",
-      "suggestedPractices": [
-        "Review",
-        "Drafting"
-      ],
-      "relevanceScore": 18,
-      "editorialStatus": "Needs review"
-    },
-    {
-      "id": "github:MAHDTech/agent-skills",
-      "name": "agent-skills",
-      "fullName": "MAHDTech/agent-skills",
-      "description": "Working on my skill issues",
-      "url": "https://github.com/MAHDTech/agent-skills",
-      "source": "GitHub search",
-      "discoveredThrough": "Design MCPs",
-      "topics": [
-        "agent-skills",
-        "ai-agents"
-      ],
-      "stars": 1,
-      "updatedAt": "2026-11-25T09:33:18Z",
-      "suggestedType": "Skill",
-      "suggestedPractices": [
-        "Creative exploration"
       ],
       "relevanceScore": 18,
       "editorialStatus": "Needs review"
