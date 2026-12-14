@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 2,
+  "cadence": "weekly",
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-18",
+  "date": "2026-12-14",
+  "editionNumber": "039",
+  "displayDate": "Week of 2026-12-14",
+  "headline": "Design teams **rebuild process** as AI and craft collide",
+  "summary": "This week points to two durable shifts: designers are moving closer to code and AI-facing documentation, while some teams are still doubling down on hand-made, culturally specific process. The strongest evidence is current and practical, but most examples come from one publisher or single-project case studies, so the edition stays deliberately narrow.",
+  "questions": [
+    {
+      "id": "37",
+      "threadId": "2026-12-14:are-product-designers-being-pulled-into-the-code-repository-as-a",
+      "slug": "are-product-designers-being-pulled-into-the-code-repository-as-a",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UI"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Design in repo**",
+      "question": "Are product designers being pulled into the code repository as AI workflows accelerate?",
+      "answer": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
+      "why": "If your team is considering AI-assisted implementation, this affects staffing, review gates and who owns visual drift.",
+      "uncertainty": "These examples are concentrated in one company and one social post. Broader adoption, long-term quality impacts and whether the same model works outside mobile product teams remain unknown; stronger evidence would be independent case studies across different stacks.",
+      "counts": {
+        "total": 2,
+        "web": 2,
+        "newsletters": 0
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-14",
+      "lastUpdatedAt": "2026-12-14T13:57:20.438Z",
+      "signals": [
+        {
+          "source": "linkedin.com",
+          "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-14",
+          "publishedAt": "2026-12-14T13:57:21.902Z",
+          "firstCollectedAt": "2026-12-07T07:59:45.873Z",
+          "sourceId": "1778518010abc466",
+          "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
+          "happened": "Babbel says product designers no longer prototype beside the product and instead design directly in the SwiftUI repo with Claude Code.",
+          "changes": "Design work shifts into the codebase, with machine-readable components, branch status visibility, drift checks and screenshot comparisons used to keep output aligned.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Ralf Chille 3w Report this post At Babbel , our product designers no longer prototype next to the product."
+        },
+        {
+          "source": "smashingmagazine.com",
+          "title": "How To Make Your Design System Documentation AI-Ready — Smashing Magazine",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "2026-12-08",
+          "publishedAt": "2026-12-08T10:00:00.000Z",
+          "firstCollectedAt": "2026-12-14T13:57:20.438Z",
+          "sourceId": "1cdc694c9fe5e798",
+          "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
+          "happened": "A Smashing Magazine piece argues that agent-ready design system docs can be audited with tools like DS ARC.",
+          "changes": "This frames documentation as an input to code generation and review, reinforcing why repo-adjacent workflows need better source-of-truth discipline.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "It gives you an audit of machine-readability using a rubric based on the Design System Documentation Spec, and provides you with the transcripts of how the agents ran against your documentation."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-14T13:57:20.438Z",
+          "kind": "New",
+          "reason": "New current evidence shows designers shipping through PRs and in-repo workflows, which changes how teams organize review and ownership.",
+          "before": null,
+          "after": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
+          "sourceIds": [
+            "1778518010abc466",
+            "1cdc694c9fe5e798"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "threadId": "2026-12-14:are-design-system-docs-becoming-operational-input-for-ai-tools",
+      "slug": "are-design-system-docs-becoming-operational-input-for-ai-tools",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UI"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**AI-ready docs**",
+      "question": "Are design system docs becoming operational input for AI tools?",
+      "answer": "Yes, and the evidence is stronger than just vendor hype. Smashing Magazine reports on an audit of around 1,000 agent runs and says teams are already using AI widely, with many seeing UI built outside the design system and only 17% rating their documentation as very AI-ready. The concrete consequence is that documentation is no longer just reference material, it is becoming executable operational input that affects consistency, governance and what agents generate. That raises the bar for token naming, component clarity and examples that machines can reliably parse.",
+      "why": "If docs become machine input, documentation quality directly affects product consistency and AI output quality.",
+      "uncertainty": "The main evidence comes from one article and one survey cited inside it, so the scale is uncertain. It is not yet clear which documentation patterns actually improve outcomes most, or how quickly this changes non-design-system teams; a wider set of independent audits would change the answer.",
+      "counts": {
+        "total": 2,
+        "web": 2,
+        "newsletters": 0
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-14",
+      "lastUpdatedAt": "2026-12-14T13:57:20.438Z",
+      "signals": [
+        {
+          "source": "smashingmagazine.com",
+          "title": "How To Make Your Design System Documentation AI-Ready — Smashing Magazine",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "2026-12-08",
+          "publishedAt": "2026-12-08T10:00:00.000Z",
+          "firstCollectedAt": "2026-12-14T13:57:20.438Z",
+          "sourceId": "1cdc694c9fe5e798",
+          "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
+          "happened": "Luke Murphy describes around 1,000 agent runs against design system documentation.",
+          "changes": "The test turns documentation into a machine-facing surface and gives a practical method for evaluating how agents read it.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page."
+        },
+        {
+          "source": "github.com",
+          "title": "oak-open-curriculum-ecosystem/docs/architecture/architectural-decisions/148-design-token-architecture.md at main · oaknational/oak-open-curriculum-ecosystem · GitHub",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-14T13:57:20.438Z",
+          "sourceId": "095d8c9e0720f65b",
+          "url": "https://github.com/oaknational/oak-open-curriculum-ecosystem/blob/main/docs/architecture/architectural-decisions/148-design-token-architecture.md",
+          "happened": "Oak’s architecture decision adopts DTCG JSON as the source format for all design tokens.",
+          "changes": "This shows another team treating structured design data as a source of truth for downstream systems, though not specifically AI agents.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Decision Source Format: DTCG JSON Adopt the W3C Design Tokens Community Group (DTCG) JSON format as the source format for all design tokens."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-14T13:57:20.438Z",
+          "kind": "New",
+          "reason": "New current evidence connects documentation quality to agent behavior and design-system drift, making this a live process issue.",
+          "before": null,
+          "after": "Yes, and the evidence is stronger than just vendor hype. Smashing Magazine reports on an audit of around 1,000 agent runs and says teams are already using AI widely, with many seeing UI built outside the design system and only 17% rating their documentation as very AI-ready. The concrete consequence is that documentation is no longer just reference material, it is becoming executable operational input that affects consistency, governance and what agents generate. That raises the bar for token naming, component clarity and examples that machines can reliably parse.",
+          "sourceIds": [
+            "1cdc694c9fe5e798",
+            "095d8c9e0720f65b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "threadId": "2026-12-14:are-brand-and-publication-teams-still-choosing-slower-more-tacti",
+      "slug": "are-brand-and-publication-teams-still-choosing-slower-more-tacti",
+      "category": "Culture",
+      "tags": [
+        "Culture",
+        "Process"
+      ],
+      "aiLens": false,
+      "editorialTitle": "**Handmade systems**",
+      "question": "Are brand and publication teams still choosing slower, more tactile making over automation?",
+      "answer": "Yes, but mostly in carefully scoped cultural and brand projects rather than as a broad industry reversal. Wedge’s Ojala packaging, No Ideas’ Book Ideas imprint and Void’s anniversary profile all describe deliberately slow, hand-made, or self-funded processes that trade speed for texture, authorship and stronger cultural fit. The design consequence is that craft is being used as a strategic differentiator, especially where the product’s story depends on specificity and trust. This is not evidence that automation is fading, only that some teams are choosing hand-built process because it creates a clearer point of view.",
+      "why": "This affects when to use automation versus craft as a differentiator in your own brand systems and editorial work.",
+      "uncertainty": "These are illustrative case studies from one media outlet, not a market-wide sample. What remains unknown is whether this craft-first approach is commercially durable at scale, and whether it spreads beyond niche cultural work; broader comparative evidence would change the answer.",
+      "counts": {
+        "total": 3,
+        "web": 0,
+        "newsletters": 3
+      },
+      "publisherCount": 1,
+      "firstSeen": "2026-12-14",
+      "lastUpdatedAt": "2026-12-14T13:57:20.438Z",
+      "signals": [
+        {
+          "source": "itsnicethat.com",
+          "title": "The illustration and type on Wedge’s Ojala packaging was hand drawn by a third generation Mexican signpainter",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-14T08:02:01.000Z",
+          "sourceId": "f5c173c7ef6105a0",
+          "url": "https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226",
+          "happened": "Wedge says hand-painted typography took time and required back-and-forth to standardize a chaotic approach.",
+          "changes": "The final brand relies on deliberate manual work and coordination, showing craft as part of the brand system rather than decoration.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "The process of bringing in any hand-made element to a project takes time, but especially with something like hand-painted typography."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "Design harder, print slower: No Ideas’ publishing imprint is book design with artistic freedom",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-14T08:02:01.000Z",
+          "sourceId": "6079a8e1c4ad4552",
+          "url": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
+          "happened": "No Ideas says new technology prioritizes speed over time, care and detail.",
+          "changes": "The studio frames slower making as a conscious counter-position, with books and physical outcomes demanding time.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "“Everything is changing because of new technology, but these tools prioritise speed over time, care and attention to detail."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "Ten years of Void: The Athens-based publisher making beautiful, unusual books",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-14T08:02:01.000Z",
+          "sourceId": "a21f58a0cec219a4",
+          "url": "https://www.itsnicethat.com/articles/void-photography-publication-discover-081226",
+          "happened": "Void published a Price Transparency Guide explaining how books are made and how readers can sustain them.",
+          "changes": "This links process transparency to support and positioning, showing that production choices can become part of the product story.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "They recently published a Price Transparency Guide on their website, to explain how the books are made and how readers’ support can sustain them as independent publishers."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-14T13:57:20.438Z",
+          "kind": "New",
+          "reason": "New evidence from independent projects shows deliberate resistance to speed and automation in selected brand and publication workflows.",
+          "before": null,
+          "after": "Yes, but mostly in carefully scoped cultural and brand projects rather than as a broad industry reversal. Wedge’s Ojala packaging, No Ideas’ Book Ideas imprint and Void’s anniversary profile all describe deliberately slow, hand-made, or self-funded processes that trade speed for texture, authorship and stronger cultural fit. The design consequence is that craft is being used as a strategic differentiator, especially where the product’s story depends on specificity and trust. This is not evidence that automation is fading, only that some teams are choosing hand-built process because it creates a clearer point of view.",
+          "sourceIds": [
+            "f5c173c7ef6105a0",
+            "6079a8e1c4ad4552",
+            "a21f58a0cec219a4"
+          ]
+        }
+      ]
+    }
+  ],
+  "retiredQuestions": [],
+  "generatedAt": "2026-12-14T13:57:20.438Z",
+  "lastCollectedAt": "2026-12-14T13:57:20.438Z",
+  "crawlCompletedAt": "14:57",
+  "finalizedAt": null,
+  "revision": "a05eea1338bc",
+  "sourceCount": 34,
+  "webSourceCount": 7,
+  "teamContributionCount": 8,
+  "sourceWarnings": [
+    "60 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+  ]
+}

@@ -1,0 +1,444 @@
+[
+  {
+    "id": "1778518010abc466",
+    "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
+    "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+    "source": "linkedin.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-14T13:57:21.902Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "4f7556dc046cf44e",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Design_for_developers",
+    "title": "Design for developers - Learn web development | MDN",
+    "source": "developer.mozilla.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  },
+  {
+    "id": "f99e9464d8d8e0a1",
+    "url": "https://github.com/link-foundation/ui/blob/main/docs/case-studies/issue-1/research/existing-solutions.md",
+    "title": "ui/docs/case-studies/issue-1/research/existing-solutions.md at main · link-foundation/ui · GitHub",
+    "source": "github.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  },
+  {
+    "id": "095d8c9e0720f65b",
+    "url": "https://github.com/oaknational/oak-open-curriculum-ecosystem/blob/main/docs/architecture/architectural-decisions/148-design-token-architecture.md",
+    "title": "oak-open-curriculum-ecosystem/docs/architecture/architectural-decisions/148-design-token-architecture.md at main · oaknational/oak-open-curriculum-ecosystem · GitHub",
+    "source": "github.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  },
+  {
+    "id": "319fa58e260868b3",
+    "url": "https://nicertuesdays.itsnicethat.com/talks/no-ideas-15-september-2026",
+    "title": "No Ideas, 15 September 2026 — Nicer Tuesdays",
+    "source": "nicertuesdays.itsnicethat.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  },
+  {
+    "id": "679f0c9c34f570dd",
+    "url": "https://www.itsnicethat.com/articles/matter-of-new-new-typography-graphic-design-publication-project-150726",
+    "title": "Are we stuck in the typographic principles of the 20th century? Matter Of’s new anti-design manual investigates",
+    "source": "itsnicethat.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  },
+  {
+    "id": "8dd0f62af462414c",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226",
+    "title": "Review of the Year 2026: Top 25 Branding",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-14T10:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  },
+  {
+    "id": "fb148b00d319467a",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
+    "title": "Review of the Year 2026: Top 25 Graphic Design",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-14T10:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  },
+  {
+    "id": "3c53b7ad06f09055",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-illustration-141226",
+    "title": "Review of the Year 2026: Top 25 Illustration",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-14T10:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  },
+  {
+    "id": "48bb733fd0335379",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-moving-image-141226",
+    "title": "Review of the Year 2026: Top 25 Moving Image",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-14T10:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  },
+  {
+    "id": "a44a3c2e99e90e4b",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-photography-141226",
+    "title": "Review of the Year 2026: Top 25 Photography",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-14T10:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  },
+  {
+    "id": "cb09723a020ddcaf",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-50-most-read-141226",
+    "title": "Review of the Year 2026: Top 50 Most Read",
+    "source": "itsnicethat.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-14T10:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  },
+  {
+    "id": "ef44aad65e04f827",
+    "url": "https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226",
+    "title": "Club kids assemble – Gary Grimes on the nightlife inspirations of Madonna and Jordan Firstman",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-14T08:02:01.000Z",
+    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+  },
+  {
+    "id": "efb938a11c22c376",
+    "url": "https://www.itsnicethat.com/articles/conor-cunningham-outlander-willem-dafoe-photography-project-101226",
+    "title": "Boxing bubbles with Willem Dafoe: inside Conor Cunningham’s witty shoot with the legendary actor",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-14T08:02:01.000Z",
+    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+  },
+  {
+    "id": "ce8259eccdba31b8",
+    "url": "https://www.itsnicethat.com/articles/loredana-bontempi-set-margins-doing-design-with-kids-publication-project-101226",
+    "title": "There weren’t any graphic design books that included kids – so Loredana Bontempi made her own",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-14T08:02:01.000Z",
+    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+  },
+  {
+    "id": "a4d20f0768463c01",
+    "url": "https://www.itsnicethat.com/articles/luke-stephenson-basic-needs-photography-project-091226",
+    "title": "Basic Needs: Photographer Luke Stephenson treats newsagent essentials like luxury goods",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-14T08:02:01.000Z",
+    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+  },
+  {
+    "id": "6079a8e1c4ad4552",
+    "url": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
+    "title": "Design harder, print slower: No Ideas’ publishing imprint is book design with artistic freedom",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-14T08:02:01.000Z",
+    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+  },
+  {
+    "id": "d2ba37ee5dc20516",
+    "url": "https://www.itsnicethat.com/articles/the-big-issue-beyond-the-streets-publication-project-091226",
+    "title": "From David Shrigley to the Dalai Lama: celebrating 35 years of The Big Issue through six iconic covers",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-14T08:02:01.000Z",
+    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+  },
+  {
+    "id": "a21f58a0cec219a4",
+    "url": "https://www.itsnicethat.com/articles/void-photography-publication-discover-081226",
+    "title": "Ten years of Void: The Athens-based publisher making beautiful, unusual books",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-14T08:02:01.000Z",
+    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+  },
+  {
+    "id": "f5c173c7ef6105a0",
+    "url": "https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226",
+    "title": "The illustration and type on Wedge’s Ojala packaging was hand drawn by a third generation Mexican signpainter",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-14T08:02:01.000Z",
+    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+  },
+  {
+    "id": "4d30376490898303",
+    "url": "https://www.itsnicethat.com/articles/yuri-suzuki-onomatopia-art-project-081226",
+    "title": "Yuri Suzuki has made a miniature sonic fairground inspired by Epcot and utopian cities",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-14T08:02:01.000Z",
+    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+  },
+  {
+    "id": "9876def134291b8d",
+    "url": "https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226",
+    "title": "One pen to rule them all: meet the calligrapher and map-maker behind The Lord of the Rings’ typographic worldbuilding",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-14T08:02:01.000Z",
+    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+  },
+  {
+    "id": "237fcada2fd82532",
+    "url": "https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226",
+    "title": "How Dr. Martens’ Neil Cummings uses its storied past to create brand love and belief",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-14T08:02:01.000Z",
+    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+  },
+  {
+    "id": "04648ee2eb0e7e6f",
+    "url": "https://www.itsnicethat.com/features/tove-jansson-moomins-atelier-illustration-spotlight-091226",
+    "title": "Inside the Helsinki workshop and creative family that birthed Tove Jansson’s Moomins",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-14T08:02:01.000Z",
+    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+  },
+  {
+    "id": "7eb9bf277e4e8240",
+    "url": "https://x.com/tomkrcha/status/2131472348197114134?a=EVm_pqRAHpBEgS0Q89M&s=20",
+    "title": "Tom Krcha on X: \"Design AGI is here with GPT-6.3 Astra! Nothing else comes even close! I had an early access and had to rethink our design harness to get the most out of this model, since it opened so many new possibilities. Introducing the",
+    "source": "x.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-11T19:33:03.000Z",
+    "discoveredAt": "2026-12-11T20:26:25.000Z",
+    "firstCollectedAt": "2026-12-11T20:26:25.000Z"
+  },
+  {
+    "id": "82802985002ce27c",
+    "url": "https://www.smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences",
+    "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-11T08:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  },
+  {
+    "id": "ad908099d4daff3d",
+    "url": "https://blog.readymag.com/does-a-portfolio-need-to-follow-ux-conventions/?_sc=%7BSOURCEEMAIL%7D",
+    "title": "Does a portfolio need to follow UX conventions?",
+    "source": "blog.readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-12T11:55:08.000Z",
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "a435f50261809dae",
+    "url": "https://blog.readymag.com/how-to-develop-design-judgment/?_sc=%7BSOURCEEMAIL%7D",
+    "title": "How to develop design judgment",
+    "source": "blog.readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-25T13:40:35.000Z",
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "eebb0c5dea65440a",
+    "url": "https://blog.readymag.com/is-there-still-room-to-get-lost-online/?_sc=%7BSOURCEEMAIL%7D",
+    "title": "Is there still room to get lost online?",
+    "source": "blog.readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-18T14:10:51.000Z",
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "f1cb0ae0b8bf5581",
+    "url": "https://blog.readymag.com/one-size-doesnt-fit-all-rethinking-good-design-across-cultures/?_sc=%7BSOURCEEMAIL%7D",
+    "title": "One size doesn’t fit all: rethinking “good design” across cultures",
+    "source": "blog.readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-10-28T10:45:11.000Z",
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "52217f60938e0d73",
+    "url": "https://readymag.com/websites-of-the-year?_sc=%7BSOURCEEMAIL%7D",
+    "title": "Readymag Websites of the Year 2026",
+    "source": "readymag.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "32bd663eb4f14c0e",
+    "url": "https://www.aprender.design/en?_sc=%7BSOURCEEMAIL%7D",
+    "title": "Aprender Design",
+    "source": "aprender.design",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-10T18:01:21.000Z",
+    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+  },
+  {
+    "id": "1cdc694c9fe5e798",
+    "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
+    "title": "How To Make Your Design System Documentation AI-Ready — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": "2026-12-08T10:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  },
+  {
+    "id": "caebb5df6f36417b",
+    "url": "https://x.com/hwchase17/status/2121635683999883577",
+    "title": "Harrison Chase on X: \"Goal Engineering: How to Design Goals\" / X",
+    "source": "x.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-11-14T16:05:39.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+  }
+]

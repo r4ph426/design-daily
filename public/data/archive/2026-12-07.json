@@ -1,0 +1,999 @@
+{
+  "schemaVersion": 2,
+  "cadence": "weekly",
+  "weekStart": "2026-12-07",
+  "weekEnd": "2026-12-11",
+  "date": "2026-12-07",
+  "editionNumber": "038",
+  "displayDate": "Week of 2026-12-07",
+  "headline": "**AI disclosure** and repo workflows reshape interface work",
+  "summary": "This week’s strongest signals are regulatory and operational: disclosure and provenance are turning into product requirements, while designers in at least a few teams are moving closer to code and shipping checks. The other notable thread is system maturity, where documentation, tokens, and governance are being asked to carry more of the work that AI now touches.",
+  "questions": [
+    {
+      "id": "29",
+      "threadId": "2026-12-07:are-product-teams-getting-pushed-toward-explicit-ai-disclosure-a",
+      "slug": "are-product-teams-getting-pushed-toward-explicit-ai-disclosure-a",
+      "category": "UI",
+      "tags": [
+        "UI",
+        "UX",
+        "Process"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Transparency rules** for AI interfaces",
+      "question": "Are product teams getting pushed toward explicit AI disclosure and control patterns?",
+      "answer": "Yes. The clearest current pressure is regulatory: the EU AI Act guidance says people must be explicitly informed when they interact with certain AI systems, and generative outputs need machine-readable marks. For designers, this means disclosure, labeling, and provenance cues are becoming part of the interface contract, not just policy text. The open question is how much of that lands as visible UI versus backend marking and trust infrastructure, but teams can already start treating AI status as a first-class state.",
+      "why": "If you design AI-powered products, disclosure states and provenance handling now affect core flows, not just legal copy.",
+      "uncertainty": "What remains unknown is the adopted interaction pattern: visible labels, persistent indicators, or mostly machine-readable provenance. I would change the answer if we saw widely adopted UI conventions or enforcement examples showing how teams actually surface AI status.",
+      "counts": {
+        "total": 5,
+        "web": 5,
+        "newsletters": 0
+      },
+      "publisherCount": 4,
+      "firstSeen": "2026-12-08",
+      "lastUpdatedAt": "2026-12-10T14:24:38.333Z",
+      "signals": [
+        {
+          "source": "ai-act-service-desk.ec.europa.eu",
+          "title": "Article 50: Transparency obligations for providers and deployers of certain AI systems | AI Act Service Desk",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-10T14:24:38.333Z",
+          "sourceId": "396107c5f81ed475",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50?full=1",
+          "happened": "The AI Act service desk summary says providers must inform users when they interact directly with an AI system and that AI-generated or manipulated content must be clearly marked.",
+          "changes": "This is direct current guidance tying disclosure and marking to product behavior.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Providers shall ensure that AI systems intended to interact directly with natural persons are designed and developed in such a way that the natural persons concerned are informed that they are interacting with an AI syst"
+        },
+        {
+          "source": "digital-strategy.ec.europa.eu",
+          "title": "Transparency obligations under Article 50 of the AI Act | Shaping Europe’s digital future",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-09T11:12:59.386Z",
+          "sourceId": "6b9c978375a917b2",
+          "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+          "happened": "The FAQ says chatbots, AI agents and avatars must inform people they are interacting with an AI system.",
+          "changes": "It clarifies that direct interaction cases are in scope and that professional users can be deployers.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "According to Article 50(2) of the AI Act, providers must design and develop AI systems that interact directly with natural persons — such as chatbots, AI agents, and avatars — to ensure that people are informed they are "
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Content provenance | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-09T11:12:59.386Z",
+          "sourceId": "fb9289ede9aabfab",
+          "url": "https://developers.openai.com/api/docs/guides/content-provenance?site_locale=en",
+          "happened": "OpenAI’s provenance tooling is positioned for review, labeling and trust workflows.",
+          "changes": "This shows how teams may operationalize provenance checks, though it is vendor capability rather than adoption evidence.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Use these signals in content review, fact-checking, labeling, and trust and safety workflows."
+        },
+        {
+          "source": "digital-strategy.ec.europa.eu",
+          "title": "Guidelines on transparency obligations for providers and deployers of certain AI systems | Shaping Europe’s digital future",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-08T10:53:36.099Z",
+          "sourceId": "01de7a09e4fc5401",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations",
+          "happened": "The Commission says providers must explicitly inform individuals whenever they directly interact with an AI system and must add machine-readable marks to generative outputs.",
+          "changes": "This turns AI status and provenance into required product behavior, not optional transparency copy.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Providers must: Design AI systems in a way that ensures individuals are explicitly informed whenever they interact with an AI system directly Add machine-readable marks to enable the detection of AI-generated or manipula"
+        },
+        {
+          "source": "w3.org",
+          "title": "W3C Newsletter - November 2026 | 2026 | Blog | W3C",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-07",
+          "publishedAt": "2026-12-07T13:29:00.000Z",
+          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
+          "sourceId": "b23f2a24018333ff",
+          "url": "https://www.w3.org/blog/2026/w3c-newsletter-november-2026",
+          "happened": "W3C continues work on an Agentic Web Working Group charter.",
+          "changes": "This shows standards work is active, but still pre-adoption and not a concrete rule for teams.",
+          "verdict": "Track",
+          "role": "Context",
+          "evidence": "AI @ W3C Work on the draft charter for an Agentic Web Working Group continues with 12 pull requests merged in November and 12 more under consideration , aiming to start a W3C Member review in the upcoming weeks, with a t"
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-08T10:53:36.099Z",
+          "kind": "New",
+          "reason": "This adds a current, designer-facing obligation around disclosure and trust signaling that is separate from the repo and trust-brand questions.",
+          "before": null,
+          "after": "Yes. Current legal and standards material points in the same direction: the EU AI Act guidelines require people to be explicitly informed when they interact with AI, and W3C’s recent work shows related standards activity around agentic web governance and accessible authoring tools. The design consequence is concrete: disclosure, markings, and trust cues are becoming interface requirements, not just policy text, but the precise interaction patterns are still unsettled.",
+          "sourceIds": [
+            "01de7a09e4fc5401",
+            "b23f2a24018333ff"
+          ]
+        },
+        {
+          "at": "2026-12-09T11:12:59.386Z",
+          "kind": "Answer revised",
+          "reason": "The answer now reflects the newly supplied evidence and keeps the previous conclusion intact while grounding it in current source text.",
+          "before": "Yes. Current legal and standards material points in the same direction: the EU AI Act guidelines require people to be explicitly informed when they interact with AI, and W3C’s recent work shows related standards activity around agentic web governance and accessible authoring tools. The design consequence is concrete: disclosure, markings, and trust cues are becoming interface requirements, not just policy text, but the precise interaction patterns are still unsettled.",
+          "after": "Yes. The clearest current pressure is regulatory: the EU AI Act guidance says people must be explicitly informed when they interact with certain AI systems, and generative outputs need machine-readable marks. For designers, this means disclosure, labeling, and provenance cues are becoming part of the interface contract, not just policy text. The open question is how much of that lands as visible UI versus backend marking and trust infrastructure, but teams can already start treating AI status as a first-class state.",
+          "sourceIds": [
+            "01de7a09e4fc5401",
+            "6b9c978375a917b2",
+            "fb9289ede9aabfab",
+            "b23f2a24018333ff"
+          ]
+        },
+        {
+          "at": "2026-12-10T14:24:38.333Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50?full=1.",
+          "before": "Yes. The clearest current pressure is regulatory: the EU AI Act guidance says people must be explicitly informed when they interact with certain AI systems, and generative outputs need machine-readable marks. For designers, this means disclosure, labeling, and provenance cues are becoming part of the interface contract, not just policy text. The open question is how much of that lands as visible UI versus backend marking and trust infrastructure, but teams can already start treating AI status as a first-class state.",
+          "after": "Yes. The clearest current pressure is regulatory: the EU AI Act guidance says people must be explicitly informed when they interact with certain AI systems, and generative outputs need machine-readable marks. For designers, this means disclosure, labeling, and provenance cues are becoming part of the interface contract, not just policy text. The open question is how much of that lands as visible UI versus backend marking and trust infrastructure, but teams can already start treating AI status as a first-class state.",
+          "sourceIds": [
+            "396107c5f81ed475",
+            "6b9c978375a917b2",
+            "fb9289ede9aabfab",
+            "01de7a09e4fc5401",
+            "b23f2a24018333ff"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "threadId": "2026-12-07:are-product-designers-being-pulled-into-the-code-repository-as-a",
+      "slug": "are-product-designers-being-pulled-into-the-code-repository-as-a",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UX"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Repo-first** design workflows",
+      "question": "Are product designers being pulled into the code repository as AI workflows accelerate?",
+      "answer": "Yes, at least in some teams. A designer account from Babbel says designers now work directly in a SwiftUI repo with Claude Code, while an independent essay argues designers need closer proximity to code as developers start building interfaces before design catches up. The tradeoff is speed versus review burden: moving design into the repo reduces handoff friction, but it also shifts the bottleneck to branch management, drift checks, and deciding who can shape the final experience.",
+      "why": "If this pattern spreads in your org, you may need to redesign review rituals, branch ownership, and design system governance instead of just the Figma workflow.",
+      "uncertainty": "The evidence is still mostly single-company and commentary based. I would want more examples of repo-first design teams with documented outcomes on cycle time, quality, and team roles.",
+      "counts": {
+        "total": 4,
+        "web": 2,
+        "newsletters": 2
+      },
+      "publisherCount": 4,
+      "firstSeen": "2026-12-08",
+      "lastUpdatedAt": "2026-12-09T11:12:59.386Z",
+      "signals": [
+        {
+          "source": "linkedin.com",
+          "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-11",
+          "publishedAt": "2026-12-11T14:58:31.899Z",
+          "firstCollectedAt": "2026-12-07T07:59:45.873Z",
+          "sourceId": "1778518010abc466",
+          "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
+          "happened": "Babbel says product designers no longer prototype next to the product and instead design directly in a SwiftUI repo with Claude Code.",
+          "changes": "The post says the tooling was the easy part and the hard part was the operating model, including branch status and review burden.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "They design directly in our SwiftUI repo with Claude Code."
+        },
+        {
+          "source": "karlkoch.me",
+          "title": "Karl Koch | What I check before shipping AI-generated UI",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-08T12:45:18.000Z",
+          "sourceId": "78b2644368a03539",
+          "url": "https://karlkoch.me/writing/what-i-check-before-shipping-ai-generated-ui",
+          "happened": "A DuckDuckGo design engineer requires screenshots and a short report before acceptance.",
+          "changes": "The workflow is built to make AI-generated implementation inspectable before a designer signs off.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "The agent has to build the result, take before-and-after screenshots, and write a short report."
+        },
+        {
+          "source": "elchdl.com",
+          "title": "Will designers be granted access to the code repository? · elchdl",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-07T13:31:50.000Z",
+          "sourceId": "60d8ee0ba64faedc",
+          "url": "https://elchdl.com/notes/essays/designers-in-the-repo",
+          "happened": "A designer colleague says developers are now building interfaces before designers can start, prompting a push to get closer to the source of truth.",
+          "changes": "The essay frames repository proximity as a survival issue and argues designers need to learn code to influence the final product.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "Then came their question: “How do I get closer to the source of truth?” By the source of truth, they meant the code, where the product actually exists, rather than a picture of it."
+        },
+        {
+          "source": "w3.org",
+          "title": "What’s new in the W3C Website Design System | 2026 | Blog | W3C",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
+          "sourceId": "5b6f2d2a5ed4744b",
+          "url": "https://www.w3.org/blog/2026/whats-new-in-the-w3c-design-system-september-2026",
+          "happened": "W3C’s website design system update includes changes intended to make the system more flexible and easier to use.",
+          "changes": "The update shows how design systems are being adjusted to support consistency and simpler implementation, but it is background rather than direct evidence of repo-first workflow adoption.",
+          "verdict": "Track",
+          "role": "Context",
+          "evidence": "Changes include replacing an old CSS reset, rebuilding typography around a new type scale, reviewing how space is managed, and removing several wrapper elements to simplify page markup."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-08T10:45:03.815Z",
+          "kind": "New",
+          "reason": "Fresh evidence shows a concrete operating-model shift, not just a tooling preference.",
+          "before": null,
+          "after": "Yes, at least in some teams. A designer account from Babbel says designers now work directly in a SwiftUI repo with Claude Code, while an independent essay argues designers need closer proximity to code as developers start building interfaces before design catches up. The tradeoff is speed versus review burden: moving design into the repo reduces handoff friction, but it also shifts the bottleneck to branch management, drift checks, and deciding who can shape the final experience.",
+          "sourceIds": [
+            "1778518010abc466",
+            "60d8ee0ba64faedc",
+            "5b6f2d2a5ed4744b"
+          ]
+        },
+        {
+          "at": "2026-12-09T11:12:59.386Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://karlkoch.me/writing/what-i-check-before-shipping-ai-generated-ui.",
+          "before": "Yes, at least in some teams. A designer account from Babbel says designers now work directly in a SwiftUI repo with Claude Code, while an independent essay argues designers need closer proximity to code as developers start building interfaces before design catches up. The tradeoff is speed versus review burden: moving design into the repo reduces handoff friction, but it also shifts the bottleneck to branch management, drift checks, and deciding who can shape the final experience.",
+          "after": "Yes, at least in some teams. A designer account from Babbel says designers now work directly in a SwiftUI repo with Claude Code, while an independent essay argues designers need closer proximity to code as developers start building interfaces before design catches up. The tradeoff is speed versus review burden: moving design into the repo reduces handoff friction, but it also shifts the bottleneck to branch management, drift checks, and deciding who can shape the final experience.",
+          "sourceIds": [
+            "1778518010abc466",
+            "78b2644368a03539",
+            "60d8ee0ba64faedc",
+            "5b6f2d2a5ed4744b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "threadId": "2026-12-07:are-design-system-docs-becoming-operational-input-for-ai-tools",
+      "slug": "are-design-system-docs-becoming-operational-input-for-ai-tools",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UI",
+        "UX"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**AI-ready docs** are now delivery infrastructure",
+      "question": "Are design system docs becoming operational input for AI tools?",
+      "answer": "Yes. A new Smashing Magazine case study argues that once teams rely on AI to generate real product code, design system documentation stops being passive reference material and becomes machine input. The report is blunt: most teams in the cited survey already use AI, many see UI built outside the system, and only a minority rate their docs as AI-ready. For design teams, the implication is practical: documentation quality is now part of delivery infrastructure, because agents will follow what the docs make legible, not what the team intended.",
+      "why": "If agents are consuming your docs, documentation structure and clarity directly affect output quality.",
+      "uncertainty": "This is strong evidence from one practitioner article and one vendor-backed survey, so it is directional rather than conclusive. I would want independent validation from teams that measured whether AI-ready docs reduced defects or rework.",
+      "counts": {
+        "total": 2,
+        "web": 2,
+        "newsletters": 0
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-09",
+      "lastUpdatedAt": "2026-12-09T11:12:59.386Z",
+      "signals": [
+        {
+          "source": "smashingmagazine.com",
+          "title": "How To Make Your Design System Documentation AI-Ready — Smashing Magazine",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-08",
+          "publishedAt": "2026-12-08T10:00:00.000Z",
+          "firstCollectedAt": "2026-12-09T11:12:59.386Z",
+          "sourceId": "1cdc694c9fe5e798",
+          "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
+          "happened": "The article reports around 1,000 agent runs against design system documentation.",
+          "changes": "It gives concrete evidence that teams are testing how agents read and use docs.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page."
+        },
+        {
+          "source": "github.com",
+          "title": "evaluate-product-designers/references/interview-guide.md at main · arvindang/evaluate-product-designers · GitHub",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-09T11:12:59.386Z",
+          "sourceId": "4c23ccea6cccad02",
+          "url": "https://github.com/arvindang/evaluate-product-designers/blob/main/references/interview-guide.md",
+          "happened": "The repository guide treats artifact inspection and implementation validation as part of evaluation.",
+          "changes": "This is adjacent methodological context for how teams may inspect agent output against source material.",
+          "verdict": "Track",
+          "role": "Context",
+          "evidence": "Show an example of implementing or validating an interaction in the real product."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-09T11:12:59.386Z",
+          "kind": "New",
+          "reason": "A fresh survey and workflow article make documentation readiness a current operational issue, not just a theory.",
+          "before": null,
+          "after": "Yes. A new Smashing Magazine case study argues that once teams rely on AI to generate real product code, design system documentation stops being passive reference material and becomes machine input. The report is blunt: most teams in the cited survey already use AI, many see UI built outside the system, and only a minority rate their docs as AI-ready. For design teams, the implication is practical: documentation quality is now part of delivery infrastructure, because agents will follow what the docs make legible, not what the team intended.",
+          "sourceIds": [
+            "1cdc694c9fe5e798",
+            "4c23ccea6cccad02"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "threadId": "2026-12-07:are-brand-systems-becoming-more-flexible-without-losing-coherenc",
+      "slug": "are-brand-systems-becoming-more-flexible-without-losing-coherenc",
+      "category": "Culture",
+      "tags": [
+        "Culture",
+        "UI"
+      ],
+      "aiLens": false,
+      "editorialTitle": "**Systemized flexibility** in brand identity",
+      "question": "Are brand systems becoming more flexible without losing coherence?",
+      "answer": "Yes, but the evidence is still mostly illustrative rather than broad. Readymag and Ramp both describe identities that are designed to flex by context, with rules for when the brand should stay tight and when it can stretch, and Ramp explicitly ties some visual decisions to how the system behaves in public and with non-designers. For designers, the consequence is that identity work looks less like a fixed style guide and more like a governed range of expression, especially where products, campaigns, and AI-assisted outputs need to feel like one system.",
+      "why": "If your brand needs to ship across many contexts, you may need rules for degrees of freedom, not just logo policing.",
+      "uncertainty": "The current evidence comes from a small set of brand case studies, so it is not proof of an industry-wide shift. I would want more independent examples showing how teams define levels of freedom and whether that improves speed, consistency, or creator autonomy.",
+      "counts": {
+        "total": 2,
+        "web": 2,
+        "newsletters": 0
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-11",
+      "lastUpdatedAt": "2026-12-11T14:58:30.362Z",
+      "signals": [
+        {
+          "source": "blog.readymag.com",
+          "title": "What keeps a brand identity alive?",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-09",
+          "publishedAt": "2026-12-09T14:27:40.000Z",
+          "firstCollectedAt": "2026-12-11T14:58:30.362Z",
+          "sourceId": "75812d91201ff526",
+          "url": "https://blog.readymag.com/what-keeps-a-brand-identity-alive",
+          "happened": "Readymag describes a three-level system that assigns each design output a degree of freedom.",
+          "changes": "The framework explicitly balances recognizability with invention instead of prescribing a single style.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "Each design output is assigned a level based on its purpose and intention and is guided by a different set of principles."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "Ramp’s brand evolution is more Blue Note than bank note",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-10",
+          "publishedAt": "2026-12-10T09:00:00.000Z",
+          "firstCollectedAt": "2026-12-10T14:24:38.333Z",
+          "sourceId": "01c7baf78c4f4c03",
+          "url": "https://www.itsnicethat.com/articles/ramp-rebrand-graphic-design-sponsored-content-101226",
+          "happened": "Ramp says a typeface appears when the system is showing its work, such as numbers, results, or agent actions.",
+          "changes": "That makes brand expression responsive to product state rather than purely decorative.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "As principal brand designer Mark Weaver explains, “Plex Mono shows up whenever the system is showing its work, like numbers, results or what an agent just did.” Narratively, the typeface provides a voice for Ramp’s work,"
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-11T14:58:30.362Z",
+          "kind": "New",
+          "reason": "This adds a distinct current question about brand governance and creative range, with concrete design consequences.",
+          "before": null,
+          "after": "Yes, but the evidence is still mostly illustrative rather than broad. Readymag and Ramp both describe identities that are designed to flex by context, with rules for when the brand should stay tight and when it can stretch, and Ramp explicitly ties some visual decisions to how the system behaves in public and with non-designers. For designers, the consequence is that identity work looks less like a fixed style guide and more like a governed range of expression, especially where products, campaigns, and AI-assisted outputs need to feel like one system.",
+          "sourceIds": [
+            "75812d91201ff526",
+            "01c7baf78c4f4c03"
+          ]
+        }
+      ]
+    }
+  ],
+  "retiredQuestions": [
+    {
+      "id": "21",
+      "threadId": "2026-11-23:are-accessibility-checks-keeping-up-with-faster-ai-assisted-desi",
+      "slug": "are-accessibility-checks-keeping-up-with-faster-ai-assisted-desi",
+      "category": "UX",
+      "tags": [
+        "UX",
+        "Process"
+      ],
+      "aiLens": true,
+      "editorialTitle": "Is **accessibility** keeping pace?",
+      "question": "Are accessibility checks keeping up with faster AI-assisted design and build work?",
+      "answer": "Not yet. New evidence strengthens the gap: a large accessibility report shows WCAG failures rising again, while an empirical study found accessible output does not reliably emerge from vibe coding and can introduce new functional issues. W3C still says some checks cannot be automated, so the practical response is to push accessibility judgment into handoffs, pull requests, CI, and review rather than treating it as a late QA gate. The tradeoff is more coordination and manual oversight, but the alternative is shipping faster with less reliable accessibility.",
+      "why": "I should assume AI speed increases accessibility risk unless I move checks earlier and protect time for review.",
+      "uncertainty": "What remains unknown is how widely these practices are being adopted and whether they measurably reduce regressions at scale. I would change this if future evidence showed AI-assisted workflows producing accessible output reliably without extra human review.",
+      "counts": {
+        "total": 7,
+        "web": 7,
+        "newsletters": 0
+      },
+      "publisherCount": 6,
+      "firstSeen": "2026-11-23",
+      "lastUpdatedAt": "2026-12-04T14:51:24.431Z",
+      "signals": [
+        {
+          "source": "webaim.org",
+          "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-27T08:21:46.513Z",
+          "sourceId": "3e8747e21783900c",
+          "url": "https://webaim.org/projects/million/?lang=en",
+          "happened": "WebAIM reported that 9% of home pages had detected WCAG 2 failures, up from 2025 and reversing six years of small improvements.",
+          "changes": "That suggests accessibility outcomes are still worsening even as digital production accelerates.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "9% of home pages had detected WCAG 2 failures."
+        },
+        {
+          "source": "arxiv.org",
+          "title": "[2611.29822] Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-27T08:21:46.513Z",
+          "sourceId": "35a5566173bb57eb",
+          "url": "https://arxiv.org/abs/2611.29822",
+          "happened": "A study of 90 AI-generated websites found accessibility does not reliably emerge from vibe coding.",
+          "changes": "That directly challenges any assumption that agentic generation will produce accessible output by default.",
+          "verdict": "Must read",
+          "role": "Challenges",
+          "evidence": "Our findings show that accessibility does not reliably emerge from vibe coding, and agentic interventions can both improve some accessibility issues and introduce new functional ones."
+        },
+        {
+          "source": "w3.org",
+          "title": "Selecting Web Accessibility Evaluation Tools | Web Accessibility Initiative (WAI) | W3C",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-27T08:21:46.513Z",
+          "sourceId": "cf003fd37598ef04",
+          "url": "https://www.w3.org/WAI/test-evaluate/tools/selecting",
+          "happened": "W3C says some accessibility checks cannot be automated and require manual intervention.",
+          "changes": "That keeps human judgment in the loop for the parts automation cannot settle.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Some accessibility checks just cannot be automated and require manual intervention."
+        },
+        {
+          "source": "smashingmagazine.com",
+          "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up? — Smashing Magazine",
+          "kind": "Web",
+          "timing": "2026-11-17",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
+          "sourceId": "8f0d80b2c196b8b0",
+          "url": "https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up",
+          "happened": "Smashing described a workflow where accessibility checks and judgment are embedded into handoffs, pull requests, and review.",
+          "changes": "That gives a concrete operating model for moving validation earlier without adding new ceremony.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "Each one plugs into a step your team already takes, like a handoff, a pull request, or a review, so nothing new gets added to the timeline, and accessibility keeps pace with the work that’s in motion."
+        },
+        {
+          "source": "github.com",
+          "title": "ACCESSIBILITY.md/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md at main · mgifford/ACCESSIBILITY.md · GitHub",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-04T01:02:37.936Z",
+          "sourceId": "50cd91f82733177e",
+          "url": "https://github.com/mgifford/ACCESSIBILITY.md/blob/main/examples/CI_CD_ACCESSIBILITY_BEST_PRACTICES.md",
+          "happened": "A CI accessibility guide says continuous integration can prevent known regressions, but cannot establish WCAG conformance by itself.",
+          "changes": "That sharpens the limit of automation and supports using CI as one layer, not the whole answer.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "It cannot establish WCAG conformance by itself."
+        },
+        {
+          "source": "mhclgdigital.blog.gov.uk",
+          "title": "Building Local Transcribe for local government – MHCLG Digital",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-23T07:30:17.230Z",
+          "sourceId": "3c430a3a345c914e",
+          "url": "https://mhclgdigital.blog.gov.uk/2026/07/23/building-local-transcribe-for-local-government",
+          "happened": "MHCLG said its Local Transcribe service will run continuous automated evaluations for accuracy, summarization quality, and bias.",
+          "changes": "That is a concrete example of validation being built into an AI product from the start.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "We will run continuous automated evaluations on transcription accuracy, summarisation quality, and bias across protected characteristics, to ensure the draft is reliable."
+        },
+        {
+          "source": "webaim.org",
+          "title": "WebAIM: The WebAIM Million - The 2026 report on the accessibility of the top 1,000,000 home pages",
+          "kind": "Web",
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-11-26T08:10:29.403Z",
+          "sourceId": "9d40c7a9e46c54d0",
+          "url": "https://webaim.org/projects/million/?directory=true",
+          "happened": "WebAIM reported that the share of home pages with detected WCAG failures rose again in 2026, reversing prior gains.",
+          "changes": "That suggests faster production can still correlate with worse accessibility outcomes.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "8% in 2025&mdash;reversing a trend of small improvements each of the previous 6 years."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-11-23T07:30:17.230Z",
+          "kind": "New",
+          "reason": "This adds a substantive question about the practical consequence of AI speed on accessibility quality, supported by a primary study and workflow guidance.",
+          "before": null,
+          "after": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
+          "sourceIds": [
+            "8f0d80b2c196b8b0",
+            "3c430a3a345c914e"
+          ]
+        },
+        {
+          "at": "2026-11-26T08:10:29.403Z",
+          "kind": "Evidence added",
+          "reason": "This week’s sources strengthened the same conclusion with fresh report data and more concrete workflow examples, which matters because it confirms the issue is operational, not just rhetorical.",
+          "before": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
+          "after": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
+          "sourceIds": [
+            "8f0d80b2c196b8b0",
+            "9d40c7a9e46c54d0",
+            "3c430a3a345c914e"
+          ]
+        },
+        {
+          "at": "2026-11-27T08:21:46.513Z",
+          "kind": "Evidence added",
+          "reason": "New primary and secondary sources reinforced the same workflow gap, which matters because it confirms the issue is operational rather than anecdotal.",
+          "before": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
+          "after": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
+          "sourceIds": [
+            "cf003fd37598ef04",
+            "3e8747e21783900c",
+            "35a5566173bb57eb",
+            "8f0d80b2c196b8b0",
+            "9d40c7a9e46c54d0",
+            "3c430a3a345c914e"
+          ]
+        },
+        {
+          "at": "2026-12-04T14:51:24.431Z",
+          "kind": "Answer revised",
+          "reason": "The new sources add stronger empirical evidence that speed gains are still outpacing validation, which makes the operational recommendation more urgent for my workflow.",
+          "before": "Not yet. The clearest evidence says AI is accelerating planning, design, and development much faster than validation, and mature teams are compensating by moving accessibility checks earlier and embedding them into handoffs, pull requests, and CI. Accessibility is becoming less of a late QA gate and more of a workflow responsibility, but only for teams that can sustain the extra coordination and human review.",
+          "after": "Not yet. New evidence strengthens the gap: a large accessibility report shows WCAG failures rising again, while an empirical study found accessible output does not reliably emerge from vibe coding and can introduce new functional issues. W3C still says some checks cannot be automated, so the practical response is to push accessibility judgment into handoffs, pull requests, CI, and review rather than treating it as a late QA gate. The tradeoff is more coordination and manual oversight, but the alternative is shipping faster with less reliable accessibility.",
+          "sourceIds": [
+            "3e8747e21783900c",
+            "35a5566173bb57eb",
+            "cf003fd37598ef04",
+            "8f0d80b2c196b8b0",
+            "50cd91f82733177e",
+            "3c430a3a345c914e",
+            "9d40c7a9e46c54d0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "threadId": "2026-12-07:are-vendors-and-regulators-converging-on-stronger-proof-and-cont",
+      "slug": "are-vendors-and-regulators-converging-on-stronger-proof-and-cont",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UI",
+        "UX"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Proof of oversight** in AI systems",
+      "question": "Are vendors and regulators converging on stronger proof and control for AI systems?",
+      "answer": "There is enough current evidence to say the pressure is real, but not that the rules are settled. AWS says exposed AI systems are now a fast-growing attack target, the NSA is pushing a quicker move to post-quantum cryptography, OpenAI is arguing for adaptable capability limits and safety thresholds, and W3C is still in discussion mode on agentic web governance and accessibility tooling. For designers, the immediate impact is not a new standard to follow, but a stronger expectation that interfaces, trust signals, and operational controls prove what the system is doing and who can rely on it.",
+      "why": "This affects product and system design because trust, safety, and governance are becoming visible interface requirements.",
+      "uncertainty": "These sources point in the same direction, but they are not a finalized cross-industry standard. I would revisit this if a concrete, adopted framework or audited implementation showed how teams are actually proving control in products.",
+      "counts": {
+        "total": 4,
+        "web": 1,
+        "newsletters": 3
+      },
+      "publisherCount": 4,
+      "firstSeen": "2026-12-08",
+      "lastUpdatedAt": "2026-12-08T10:45:03.815Z",
+      "signals": [
+        {
+          "source": "aboutamazon.com",
+          "title": "AWS MadPot findings: Exposed AI systems are a top target for attackers",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "2026-12-03",
+          "publishedAt": "2026-12-03T16:30:28.503Z",
+          "firstCollectedAt": "2026-12-08T04:02:34.000Z",
+          "sourceId": "1c13fa6ec8aaefe6",
+          "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+          "happened": "AWS says AI has become its fastest-growing target and that exposed AI systems are drawing adversaries faster than other technologies.",
+          "changes": "The report quantifies attack growth and recommends treating model servers, inference APIs, and MCP endpoints as core production assets.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "AI has become the fastest-growing target As more companies adopt AI, they create new openings for adversaries, and AI systems are now drawing adversaries’ attention faster than all other technologies we track combined."
+        },
+        {
+          "source": "handelsblatt.com",
+          "title": "KI: NSA empfiehlt schnellen Wechsel zu neuer Verschlüsselung",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "2026-12-02",
+          "publishedAt": "2026-12-02T19:34:17.000Z",
+          "firstCollectedAt": "2026-12-08T04:02:34.000Z",
+          "sourceId": "5ac9a620ffee4ba6",
+          "url": "https://www.handelsblatt.com/technik/ki/ki-nsa-empfiehlt-schnellen-wechsel-zu-neuer-verschluesselung/100274576.html",
+          "happened": "The NSA is urging operators to move quickly to post-quantum cryptography while noting no immediate broad threat to current systems.",
+          "changes": "The article shows official pressure to modernize infrastructure even without declaring an acute present-day break.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Die US-Regierung ruft unter Verweis auf Künstliche Intelligenz zu einem dringenden Umstieg auf modernere Verschlüsselungs-Verfahren auf."
+        },
+        {
+          "source": "openai.com",
+          "title": "Menschen müssen die Kontrolle über die Zukunft behalten | OpenAI",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-08T04:02:34.000Z",
+          "sourceId": "9dc849ef974bf4ca",
+          "url": "https://openai.com/de-DE/index/people-must-remain-in-control-of-the-future",
+          "happened": "OpenAI proposes adjustable capability limits and threshold-based proof of safeguards for more capable systems.",
+          "changes": "The essay argues for shared safety standards, but it remains a proposal rather than evidence of adoption.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Wir schlagen zwei Grundsätze für die Gestaltung solcher Standards vor: Erstens sollte es anpassbare Grenzen dafür geben, wie intelligent Superintelligenz im Verhältnis zum Menschen werden darf."
+        },
+        {
+          "source": "w3.org",
+          "title": "W3C Newsletter - November 2026 | 2026 | Blog | W3C",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-07",
+          "publishedAt": "2026-12-07T13:29:00.000Z",
+          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
+          "sourceId": "b23f2a24018333ff",
+          "url": "https://www.w3.org/blog/2026/w3c-newsletter-november-2026",
+          "happened": "W3C’s November newsletter says work on an Agentic Web Working Group charter and an accessibility charter is continuing.",
+          "changes": "This indicates standards work is active, but it is still pre-adoption and not yet a concrete rule for teams.",
+          "verdict": "Track",
+          "role": "Context",
+          "evidence": "AI @ W3C Work on the draft charter for an Agentic Web Working Group continues with 12 pull requests merged in November and 12 more under consideration , aiming to start a W3C Member review in the upcoming weeks, with a t"
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-08T10:45:03.815Z",
+          "kind": "New",
+          "reason": "Current primary-source and reporting evidence show mounting governance pressure, even though the standards are still unsettled.",
+          "before": null,
+          "after": "There is enough current evidence to say the pressure is real, but not that the rules are settled. AWS says exposed AI systems are now a fast-growing attack target, the NSA is pushing a quicker move to post-quantum cryptography, OpenAI is arguing for adaptable capability limits and safety thresholds, and W3C is still in discussion mode on agentic web governance and accessibility tooling. For designers, the immediate impact is not a new standard to follow, but a stronger expectation that interfaces, trust signals, and operational controls prove what the system is doing and who can rely on it.",
+          "sourceIds": [
+            "1c13fa6ec8aaefe6",
+            "5ac9a620ffee4ba6",
+            "9dc849ef974bf4ca",
+            "b23f2a24018333ff"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "threadId": "2026-12-07:are-brands-and-cultural-institutions-leaning-harder-on-specific-",
+      "slug": "are-brands-and-cultural-institutions-leaning-harder-on-specific-",
+      "category": "Culture",
+      "tags": [
+        "Culture",
+        "UI"
+      ],
+      "aiLens": false,
+      "editorialTitle": "**Authenticity** as a trust system",
+      "question": "Are brands and cultural institutions leaning harder on specific identity systems to earn trust?",
+      "answer": "Yes, and the examples are practical rather than decorative. Young Barbican, Dr. Martens, and Masani all use tightly defined identities to make a specific promise about audience fit, continuity, or family story, while WePresent argues that creative brands only last when they actually invest in artists and communities over time. The consequence for design teams is that identity work is being asked to carry proof of intent, not just differentiation, so the system has to hold up across campaigns, product surfaces, and real-world service moments.",
+      "why": "This affects how you scope brand systems, because trust now depends on whether the identity can survive contact with the product and the organization.",
+      "uncertainty": "These are illustrative case studies, not evidence of a broad market consensus. I would want more independent examples outside one publication and more proof that the new identities changed audience trust or behavior.",
+      "counts": {
+        "total": 4,
+        "web": 1,
+        "newsletters": 3
+      },
+      "publisherCount": 1,
+      "firstSeen": "2026-12-08",
+      "lastUpdatedAt": "2026-12-08T10:45:03.815Z",
+      "signals": [
+        {
+          "source": "itsnicethat.com",
+          "title": "Fluoro©’s bold refresh of Young Barbican demystifies the brutalist staple and brings audiences closer to culture",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-07T08:01:23.000Z",
+          "sourceId": "2801bc825224e790",
+          "url": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
+          "happened": "Young Barbican’s redesign shifts the scheme from an institution speaking to young people to a cultural space where they can see themselves.",
+          "changes": "The piece says the identity was meant to demystify the Barbican and build trust through cultural fingerprints and playfulness.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Sounds wanky!”) “The common thread was shifting Young Barbican from an institution speaking to young people, to a cultural space where young people can see themselves,” says Grace Mostyn, graphic designer and art directo"
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "How Dr. Martens’ Neil Cummings uses its storied past to create brand love and belief",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-07",
+          "publishedAt": "2026-12-07T11:00:00.000Z",
+          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
+          "sourceId": "237fcada2fd82532",
+          "url": "https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226",
+          "happened": "Dr. Martens launched a refreshed brand identity, bespoke typefaces, a redrawn wordmark, and new brand centers.",
+          "changes": "The interview says in-house time helped identify what must stay sacrosanct and how much can evolve while protecting the icon.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "This year that’s meant launching the new platform and a refreshed brand identity, complete with bespoke typefaces and a redrawn wordmark."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "Saint-Urbain remixes nostalgia for food influencer Mike Chau’s family pizza joint",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-07T08:01:23.000Z",
+          "sourceId": "78ced697c1bf9e89",
+          "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+          "happened": "Saint-Urbain helped Masani balance family intimacy with a modern food-culture identity.",
+          "changes": "The studio says the goal was to make the restaurant feel distinctly Masani and avoid generic vintage treatment.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "We wanted something that felt distinctly Masani, distinctly Mike and his family, and distinctly this restaurant in Forest Hills."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "How can brands authentically invest in creativity? WePresent shares its wisdom through six projects",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-07T08:01:23.000Z",
+          "sourceId": "608d6bfadec9320a",
+          "url": "https://www.itsnicethat.com/articles/wepresent-brilliant-unexpected-art-from-everywhere-art-publication-011226",
+          "happened": "WePresent argues lasting creative work depends on actually caring for and investing in artists and communities.",
+          "changes": "The essay frames brand credibility as something built by long-term support, not one-off campaigns.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "You must invest in the artists and communities who are best placed to bring that work to life, not just for a one-off campaign, but as part of a long term vision."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-08T10:45:03.815Z",
+          "kind": "New",
+          "reason": "New reporting links multiple recent identity and sponsorship examples to a shared trust problem.",
+          "before": null,
+          "after": "Yes, and the examples are practical rather than decorative. Young Barbican, Dr. Martens, and Masani all use tightly defined identities to make a specific promise about audience fit, continuity, or family story, while WePresent argues that creative brands only last when they actually invest in artists and communities over time. The consequence for design teams is that identity work is being asked to carry proof of intent, not just differentiation, so the system has to hold up across campaigns, product surfaces, and real-world service moments.",
+          "sourceIds": [
+            "2801bc825224e790",
+            "237fcada2fd82532",
+            "78ced697c1bf9e89",
+            "608d6bfadec9320a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "threadId": "2026-12-07:are-designers-and-editors-reacting-against-ai-that-makes-too-muc",
+      "slug": "are-designers-and-editors-reacting-against-ai-that-makes-too-muc",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UX",
+        "Culture"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Editorial control** over AI output",
+      "question": "Are designers and editors reacting against AI that makes too much, too fast?",
+      "answer": "Yes. Recent critiques and essays keep returning to the same discipline: the valuable work is not generating more screens or images, but cutting, slowing, and reviewing until the result makes sense. That shows up in product design criticism, publishing workflows, and photo and book projects that prize restraint over volume. For design work, the consequence is that taste and deletion are becoming core production skills, especially when AI can produce polished but under-justified options instantly.",
+      "why": "You may need to value reduction, sequencing, and judgment as first-class design output, not cleanup.",
+      "uncertainty": "This is still an argument built from a cluster of opinions and case studies, not a measured productivity study. I would change the answer if we saw evidence that teams using AI at scale were actually reducing review load rather than increasing it.",
+      "counts": {
+        "total": 4,
+        "web": 2,
+        "newsletters": 2
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-08",
+      "lastUpdatedAt": "2026-12-08T10:45:03.815Z",
+      "signals": [
+        {
+          "source": "gabrielvaldivia.com",
+          "title": "The discipline of deletion — Gabriel Valdivia",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "2026-12-01",
+          "publishedAt": "2026-12-01T14:24:04.035Z",
+          "firstCollectedAt": "2026-12-07T13:31:50.000Z",
+          "sourceId": "8e63904ebf39d222",
+          "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion",
+          "happened": "A design essay argues the central skill is shifting from creation to reduction as AI generates many interfaces instantly.",
+          "changes": "It describes designers spending time removing, combining, and rearranging AI output rather than starting from scratch.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "The central design skill is becoming less about creation and more about reduction: recognizing which pieces do not belong, and having the judgment to take them away."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "“Great work and great balance is possible, but not in every studio.”",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-07T08:01:23.000Z",
+          "sourceId": "0349379af4d7e363",
+          "url": "https://www.itsnicethat.com/articles/creative-career-condundrums-if-you-could-jobs-advice-301126",
+          "happened": "Advice for a studio recommends sticking with one AI tool for a few projects and starting some work away from the screen.",
+          "changes": "The guidance responds to sloppy AI use by recommending slower, more deliberate processes and washups.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "If the team’s hopping between new AI tools every week without learning them, propose sticking with something for a few projects."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "Design harder, print slower: No Ideas’ publishing imprint is book design with artistic freedom",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-07",
+          "publishedAt": "2026-12-07T08:00:00.000Z",
+          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
+          "sourceId": "6079a8e1c4ad4552",
+          "url": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
+          "happened": "No Ideas says faster tools prioritize speed over time, care, and attention to detail.",
+          "changes": "The studio frames book work as a deliberate counterweight to speed and encourages slower making.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "“Everything is changing because of new technology, but these tools prioritise speed over time, care and attention to detail."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "Deniz Sabuncu’s “off” photographs feel less like urban photography and more like street magic",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-07",
+          "publishedAt": "2026-12-07T08:00:00.000Z",
+          "firstCollectedAt": "2026-12-08T10:45:03.815Z",
+          "sourceId": "00ec8baa6582935b",
+          "url": "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
+          "happened": "A photography profile values images that are only slightly off, without overdoing the effect.",
+          "changes": "This is background for the broader restraint theme, not direct evidence about AI workflows.",
+          "verdict": "Track",
+          "role": "Context",
+          "evidence": "“I just pay attention to ordinary street moments and try to push their humour or strangeness slightly without overdoing it,” says Deniz, who wants his photographs to be just “a bit off.” And they most certainly are."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-08T10:45:03.815Z",
+          "kind": "New",
+          "reason": "Multiple current sources point to a shared response to AI overproduction, with direct consequences for review and judgment work.",
+          "before": null,
+          "after": "Yes. Recent critiques and essays keep returning to the same discipline: the valuable work is not generating more screens or images, but cutting, slowing, and reviewing until the result makes sense. That shows up in product design criticism, publishing workflows, and photo and book projects that prize restraint over volume. For design work, the consequence is that taste and deletion are becoming core production skills, especially when AI can produce polished but under-justified options instantly.",
+          "sourceIds": [
+            "8e63904ebf39d222",
+            "0349379af4d7e363",
+            "6079a8e1c4ad4552",
+            "00ec8baa6582935b"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-11T14:58:30.362Z",
+  "lastCollectedAt": "2026-12-11T14:58:30.362Z",
+  "crawlCompletedAt": "15:58",
+  "finalizedAt": null,
+  "revision": "4e91dc0e70fa",
+  "sourceCount": 63,
+  "webSourceCount": 7,
+  "teamContributionCount": 8,
+  "sourceWarnings": [
+    "49 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+  ]
+}
