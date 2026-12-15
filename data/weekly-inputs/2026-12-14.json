@@ -8,437 +8,424 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-14T13:57:21.902Z",
+    "publishedAt": "2026-12-15T19:30:19.418Z",
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+    "firstCollectedAt": "2026-12-15T19:30:17.989Z"
   },
   {
-    "id": "4f7556dc046cf44e",
-    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Design_for_developers",
-    "title": "Design for developers - Learn web development | MDN",
-    "source": "developer.mozilla.org",
+    "id": "4c9fca65b0ec4e42",
+    "url": "https://developers.figma.com/docs/figma-mcp-server",
+    "title": "Introduction | Developer Docs",
+    "source": "developers.figma.com",
     "sourceKind": "web research",
     "discoveryKinds": [
       "web research"
     ],
     "publishedAt": null,
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+    "firstCollectedAt": "2026-12-15T19:30:17.989Z"
   },
   {
-    "id": "f99e9464d8d8e0a1",
-    "url": "https://github.com/link-foundation/ui/blob/main/docs/case-studies/issue-1/research/existing-solutions.md",
-    "title": "ui/docs/case-studies/issue-1/research/existing-solutions.md at main · link-foundation/ui · GitHub",
-    "source": "github.com",
+    "id": "ec5894f89c2d8325",
+    "url": "https://developers.figma.com/docs/figma-mcp-server/mcp-vs-agent/?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "What does the MCP server do, and what does my agent do? | Developer Docs",
+    "source": "developers.figma.com",
     "sourceKind": "web research",
     "discoveryKinds": [
       "web research"
     ],
     "publishedAt": null,
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+    "firstCollectedAt": "2026-12-15T19:30:17.989Z"
   },
   {
-    "id": "095d8c9e0720f65b",
-    "url": "https://github.com/oaknational/oak-open-curriculum-ecosystem/blob/main/docs/architecture/architectural-decisions/148-design-token-architecture.md",
-    "title": "oak-open-curriculum-ecosystem/docs/architecture/architectural-decisions/148-design-token-architecture.md at main · oaknational/oak-open-curriculum-ecosystem · GitHub",
-    "source": "github.com",
+    "id": "5410625b4f9dcddc",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex | OpenAI",
+    "source": "openai.com",
     "sourceKind": "web research",
     "discoveryKinds": [
       "web research"
     ],
     "publishedAt": null,
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+    "firstCollectedAt": "2026-12-15T19:30:17.989Z"
   },
   {
-    "id": "319fa58e260868b3",
-    "url": "https://nicertuesdays.itsnicethat.com/talks/no-ideas-15-september-2026",
-    "title": "No Ideas, 15 September 2026 — Nicer Tuesdays",
-    "source": "nicertuesdays.itsnicethat.com",
+    "id": "5b733d597a92cb49",
+    "url": "https://openai.com/index/harness-engineering/?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+    "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
+    "source": "openai.com",
     "sourceKind": "web research",
     "discoveryKinds": [
       "web research"
     ],
     "publishedAt": null,
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+    "firstCollectedAt": "2026-12-15T19:30:17.989Z"
   },
   {
-    "id": "679f0c9c34f570dd",
-    "url": "https://www.itsnicethat.com/articles/matter-of-new-new-typography-graphic-design-publication-project-150726",
-    "title": "Are we stuck in the typographic principles of the 20th century? Matter Of’s new anti-design manual investigates",
-    "source": "itsnicethat.com",
-    "sourceKind": "web research",
+    "id": "3bda51816aad5c23",
+    "url": "https://maggieappleton.com/unreasonable-times",
+    "title": "Speculative Design in Unreasonable Times",
+    "source": "maggieappleton.com",
+    "sourceKind": "newsletter inbox",
     "discoveryKinds": [
-      "web research"
+      "newsletter inbox"
     ],
-    "publishedAt": null,
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "discoveredAt": "2026-12-15T12:45:38.000Z",
+    "firstCollectedAt": "2026-12-15T12:45:38.000Z"
   },
   {
-    "id": "8dd0f62af462414c",
-    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226",
-    "title": "Review of the Year 2026: Top 25 Branding",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-14T10:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
-  },
-  {
-    "id": "fb148b00d319467a",
-    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
-    "title": "Review of the Year 2026: Top 25 Graphic Design",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-14T10:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
-  },
-  {
-    "id": "3c53b7ad06f09055",
-    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-illustration-141226",
-    "title": "Review of the Year 2026: Top 25 Illustration",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-14T10:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
-  },
-  {
-    "id": "48bb733fd0335379",
-    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-moving-image-141226",
-    "title": "Review of the Year 2026: Top 25 Moving Image",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-14T10:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
-  },
-  {
-    "id": "a44a3c2e99e90e4b",
-    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-photography-141226",
-    "title": "Review of the Year 2026: Top 25 Photography",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-14T10:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
-  },
-  {
-    "id": "cb09723a020ddcaf",
-    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-50-most-read-141226",
-    "title": "Review of the Year 2026: Top 50 Most Read",
-    "source": "itsnicethat.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-14T10:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
-  },
-  {
-    "id": "ef44aad65e04f827",
-    "url": "https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226",
-    "title": "Club kids assemble – Gary Grimes on the nightlife inspirations of Madonna and Jordan Firstman",
-    "source": "itsnicethat.com",
+    "id": "9a989451b7309312",
+    "url": "https://mattstromawn.com/writing/chat-is-here-to-stay",
+    "title": "Chat is here to stay | Matt Ström-Awn, designer",
+    "source": "mattstromawn.com",
     "sourceKind": "newsletter inbox",
     "discoveryKinds": [
       "newsletter inbox"
     ],
     "publishedAt": null,
-    "discoveredAt": "2026-12-14T08:02:01.000Z",
-    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+    "discoveredAt": "2026-12-15T12:45:38.000Z",
+    "firstCollectedAt": "2026-12-15T12:45:38.000Z"
   },
   {
-    "id": "efb938a11c22c376",
-    "url": "https://www.itsnicethat.com/articles/conor-cunningham-outlander-willem-dafoe-photography-project-101226",
-    "title": "Boxing bubbles with Willem Dafoe: inside Conor Cunningham’s witty shoot with the legendary actor",
-    "source": "itsnicethat.com",
+    "id": "550d26165a945980",
+    "url": "https://vanjek.co/bits/design-process",
+    "title": "AI Design process ⁘ George Vanjek",
+    "source": "vanjek.co",
     "sourceKind": "newsletter inbox",
     "discoveryKinds": [
       "newsletter inbox"
     ],
     "publishedAt": null,
-    "discoveredAt": "2026-12-14T08:02:01.000Z",
-    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
+    "discoveredAt": "2026-12-15T12:45:38.000Z",
+    "firstCollectedAt": "2026-12-15T12:45:38.000Z"
   },
   {
-    "id": "ce8259eccdba31b8",
-    "url": "https://www.itsnicethat.com/articles/loredana-bontempi-set-margins-doing-design-with-kids-publication-project-101226",
-    "title": "There weren’t any graphic design books that included kids – so Loredana Bontempi made her own",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-14T08:02:01.000Z",
-    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
-  },
-  {
-    "id": "a4d20f0768463c01",
-    "url": "https://www.itsnicethat.com/articles/luke-stephenson-basic-needs-photography-project-091226",
-    "title": "Basic Needs: Photographer Luke Stephenson treats newsagent essentials like luxury goods",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-14T08:02:01.000Z",
-    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
-  },
-  {
-    "id": "6079a8e1c4ad4552",
-    "url": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
-    "title": "Design harder, print slower: No Ideas’ publishing imprint is book design with artistic freedom",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-14T08:02:01.000Z",
-    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
-  },
-  {
-    "id": "d2ba37ee5dc20516",
-    "url": "https://www.itsnicethat.com/articles/the-big-issue-beyond-the-streets-publication-project-091226",
-    "title": "From David Shrigley to the Dalai Lama: celebrating 35 years of The Big Issue through six iconic covers",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-14T08:02:01.000Z",
-    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
-  },
-  {
-    "id": "a21f58a0cec219a4",
-    "url": "https://www.itsnicethat.com/articles/void-photography-publication-discover-081226",
-    "title": "Ten years of Void: The Athens-based publisher making beautiful, unusual books",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-14T08:02:01.000Z",
-    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
-  },
-  {
-    "id": "f5c173c7ef6105a0",
-    "url": "https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226",
-    "title": "The illustration and type on Wedge’s Ojala packaging was hand drawn by a third generation Mexican signpainter",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-14T08:02:01.000Z",
-    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
-  },
-  {
-    "id": "4d30376490898303",
-    "url": "https://www.itsnicethat.com/articles/yuri-suzuki-onomatopia-art-project-081226",
-    "title": "Yuri Suzuki has made a miniature sonic fairground inspired by Epcot and utopian cities",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-14T08:02:01.000Z",
-    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
-  },
-  {
-    "id": "9876def134291b8d",
-    "url": "https://www.itsnicethat.com/features/daniel-reeve-lord-of-the-rings-calligrapher-cartographer-typography-graphic-design-illustration-spotlight-071226",
-    "title": "One pen to rule them all: meet the calligrapher and map-maker behind The Lord of the Rings’ typographic worldbuilding",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-14T08:02:01.000Z",
-    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
-  },
-  {
-    "id": "237fcada2fd82532",
-    "url": "https://www.itsnicethat.com/features/in-house-dr-martens-neil-cummings-creative-industry-071226",
-    "title": "How Dr. Martens’ Neil Cummings uses its storied past to create brand love and belief",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-14T08:02:01.000Z",
-    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
-  },
-  {
-    "id": "04648ee2eb0e7e6f",
-    "url": "https://www.itsnicethat.com/features/tove-jansson-moomins-atelier-illustration-spotlight-091226",
-    "title": "Inside the Helsinki workshop and creative family that birthed Tove Jansson’s Moomins",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-14T08:02:01.000Z",
-    "firstCollectedAt": "2026-12-14T08:02:01.000Z"
-  },
-  {
-    "id": "7eb9bf277e4e8240",
-    "url": "https://x.com/tomkrcha/status/2131472348197114134?a=EVm_pqRAHpBEgS0Q89M&s=20",
-    "title": "Tom Krcha on X: \"Design AGI is here with GPT-6.3 Astra! Nothing else comes even close! I had an early access and had to rethink our design harness to get the most out of this model, since it opened so many new possibilities. Introducing the",
-    "source": "x.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-11T19:33:03.000Z",
-    "discoveredAt": "2026-12-11T20:26:25.000Z",
-    "firstCollectedAt": "2026-12-11T20:26:25.000Z"
-  },
-  {
-    "id": "82802985002ce27c",
-    "url": "https://www.smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences",
-    "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences — Smashing Magazine",
+    "id": "8b25794eb178530c",
+    "url": "https://www.smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices",
+    "title": "Debugging Mobile Applications On Real Devices — Smashing Magazine",
     "source": "smashingmagazine.com",
     "sourceKind": "web crawl",
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-11T08:00:00.000Z",
+    "publishedAt": "2026-12-15T10:00:00.000Z",
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+    "firstCollectedAt": "2026-12-15T19:30:17.989Z"
   },
   {
-    "id": "ad908099d4daff3d",
-    "url": "https://blog.readymag.com/does-a-portfolio-need-to-follow-ux-conventions/?_sc=%7BSOURCEEMAIL%7D",
-    "title": "Does a portfolio need to follow UX conventions?",
-    "source": "blog.readymag.com",
+    "id": "7bf182a7c57873d1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+    "title": "Introducing Nano Banana 3",
+    "source": "blog.google",
     "sourceKind": "newsletter inbox",
     "discoveryKinds": [
       "newsletter inbox"
     ],
-    "publishedAt": "2026-11-12T11:55:08.000Z",
-    "discoveredAt": "2026-12-10T18:01:21.000Z",
-    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
   },
   {
-    "id": "a435f50261809dae",
-    "url": "https://blog.readymag.com/how-to-develop-design-judgment/?_sc=%7BSOURCEEMAIL%7D",
-    "title": "How to develop design judgment",
-    "source": "blog.readymag.com",
+    "id": "2a29513ae1c92b77",
+    "url": "https://businessupturn.com/usa/business/openai-loses-appeals-court-victory-copyright-lawsuit-by-news-publishers-is-revived",
+    "title": "OpenAI loses appeals court victory: Copyright lawsuit by news publishers is revived · Business Upturn",
+    "source": "businessupturn.com",
     "sourceKind": "newsletter inbox",
     "discoveryKinds": [
       "newsletter inbox"
     ],
-    "publishedAt": "2026-11-25T13:40:35.000Z",
-    "discoveredAt": "2026-12-10T18:01:21.000Z",
-    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+    "publishedAt": "2026-12-04T16:30:00.000Z",
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
   },
   {
-    "id": "eebb0c5dea65440a",
-    "url": "https://blog.readymag.com/is-there-still-room-to-get-lost-online/?_sc=%7BSOURCEEMAIL%7D",
-    "title": "Is there still room to get lost online?",
-    "source": "blog.readymag.com",
+    "id": "5acae26e9803fd99",
+    "url": "https://civac.de/en/news/patch-management-process-nis-2-compliant",
+    "title": "Patch Management NIS-2 Compliant: Process + SLA | CIVAC",
+    "source": "civac.de",
     "sourceKind": "newsletter inbox",
     "discoveryKinds": [
       "newsletter inbox"
     ],
-    "publishedAt": "2026-11-18T14:10:51.000Z",
-    "discoveredAt": "2026-12-10T18:01:21.000Z",
-    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+    "publishedAt": "2026-08-11T00:00:00.000Z",
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
   },
   {
-    "id": "f1cb0ae0b8bf5581",
-    "url": "https://blog.readymag.com/one-size-doesnt-fit-all-rethinking-good-design-across-cultures/?_sc=%7BSOURCEEMAIL%7D",
-    "title": "One size doesn’t fit all: rethinking “good design” across cultures",
-    "source": "blog.readymag.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-10-28T10:45:11.000Z",
-    "discoveredAt": "2026-12-10T18:01:21.000Z",
-    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
-  },
-  {
-    "id": "52217f60938e0d73",
-    "url": "https://readymag.com/websites-of-the-year?_sc=%7BSOURCEEMAIL%7D",
-    "title": "Readymag Websites of the Year 2026",
-    "source": "readymag.com",
+    "id": "5c9c76e32fecf61a",
+    "url": "https://cyber-ivy.com/artikel/papercut-hunderte-ki-agenten-angriff-2026",
+    "title": "PaperCut-Angriff: KI-Agenten treffen 395 Organisationen | Cyber Ivy",
+    "source": "cyber-ivy.com",
     "sourceKind": "newsletter inbox",
     "discoveryKinds": [
       "newsletter inbox"
     ],
     "publishedAt": null,
-    "discoveredAt": "2026-12-10T18:01:21.000Z",
-    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
   },
   {
-    "id": "32bd663eb4f14c0e",
-    "url": "https://www.aprender.design/en?_sc=%7BSOURCEEMAIL%7D",
-    "title": "Aprender Design",
-    "source": "aprender.design",
+    "id": "d8f39fdb41bc8bc3",
+    "url": "https://en.it-daily.net/it-security-en/cybercrime-en/hackers-target-taiwan-autonomous-ai-agent",
+    "title": "Suspected Chinese Hackers Target Taiwan in Autonomous AI Agent Attack",
+    "source": "en.it-daily.net",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-08-14T03:52:00.000Z",
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "ad001416e6894bae",
+    "url": "https://firmenanwalt24.de/ratgeber/cyber-angriff-mittelstand-rechtssicheren-sofortmassnahmen",
+    "title": "Cyber-Angriff im Mittelstand: Meldepflichten",
+    "source": "firmenanwalt24.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-08-26T07:27:14.319Z",
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "f30b552b4d579ed8",
+    "url": "https://interoperable-context.org/letter",
+    "title": "Interoperable Context",
+    "source": "interoperable-context.org",
     "sourceKind": "newsletter inbox",
     "discoveryKinds": [
       "newsletter inbox"
     ],
     "publishedAt": null,
-    "discoveredAt": "2026-12-10T18:01:21.000Z",
-    "firstCollectedAt": "2026-12-10T18:01:21.000Z"
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
   },
   {
-    "id": "1cdc694c9fe5e798",
-    "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
-    "title": "How To Make Your Design System Documentation AI-Ready — Smashing Magazine",
-    "source": "smashingmagazine.com",
+    "id": "dbf5d392efbdf04b",
+    "url": "https://ki-briefing.com/p/nsa-bremst-ki-forschung-zu-verschluesselung",
+    "title": "NSA bremst KI-Forschung zu Verschlüsselung",
+    "source": "ki-briefing.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-15T04:00:00.000Z",
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "04ea2c5f087f3bdc",
+    "url": "https://legal.pwc.de/de/news/fachbeitraege/bsig-e-pflichtenkreis-der-geschaeftsfuehrung-und-organhaftungsrisiken-durch-das-zweite-gesetz-zur-erhoehung-der-sicherheit-informationstechnischer-systeme",
+    "title": "BSIG-E: Pflichtenkreis der Geschäftsführung und Organhaftungsrisiken durch das Zweite Gesetz zur Erhöhung der Sicherheit informationstechnischer Systeme - PwC Legal",
+    "source": "legal.pwc.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "c4edf539eef4135c",
+    "url": "https://openrouter.ai/state-of-ai/2026",
+    "title": "State of AI 2026 | OpenRouter",
+    "source": "openrouter.ai",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "80d6e8d36d51af1d",
+    "url": "https://reg4tech.com/google-discovers-weaponized-zero-day-exploits-created-with-ai",
+    "title": "Google discovers weaponized zero-day exploits created with AI – Reg4Tech",
+    "source": "reg4tech.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "898f96a8783b87c2",
+    "url": "https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster",
+    "title": "China’s Moore Threads Delivers 20,000 MTT S5000 GPUs For A Single AI Cluster, Marking Its Largest Deployment Yet And Another Step Towards Replacing NVIDIA Hardware",
+    "source": "wccftech.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-06T12:30:28.000Z",
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "8f6d530ca6edaf8d",
+    "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261119_Lagebericht.html",
+    "title": "BSI - Presse - BSI-Jahreslagebericht: Cybersicherheitslage in Deutschland ist angespannt bis kritisch",
+    "source": "bsi.bund.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "12b52e3baec020aa",
+    "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Technologien_sicher_gestalten/Kuenstliche-Intelligenz/KI-Agenten/ki-agenten_node.html",
+    "title": "BSI - KI-Agenten",
+    "source": "bsi.bund.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "8cbfefa27da5b43f",
+    "url": "https://www.cio.com/article/4255146/the-flaw-arrives-on-friday-the-authority-arrives-on-monday.html",
+    "title": "The flaw arrives on Friday. The authority arrives on Monday | CIO",
+    "source": "cio.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "3c6f40e74b412abc",
+    "url": "https://www.it-daily.net/it-sicherheit/cybercrime/ki-gesteuerte-ransomware",
+    "title": "KI-gesteuerte Ransomware-Operation aufgedeckt",
+    "source": "it-daily.net",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-09-07T07:17:54.000Z",
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "b8e6e236693ce8ce",
+    "url": "https://www.knpp.de/nis-2-haftung-geschaeftsfuerer",
+    "title": "NIS2: Privathaftung der Geschäftsführer und was zu tun ist",
+    "source": "knpp.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "530825e201331ffd",
+    "url": "https://www.mindfort.ai/blog/time-to-patch-is-moving-to-seconds",
+    "title": "Why Time to Patch Is Moving to Seconds | MindFort Blog",
+    "source": "mindfort.ai",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-09T00:00:00.000Z",
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "d4adff2c60bec67e",
+    "url": "https://www.nis2-service.com/glossar/leitungsorganhaftung",
+    "title": "Leitungsorganhaftung — NIS2 Glossar | NIS2 Service",
+    "source": "nis2-service.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "cf4033f46c6c24c3",
+    "url": "https://www.oberberg.net/category/news",
+    "title": "News Archive - Oberberg-Online Informationssysteme GmbH",
+    "source": "oberberg.net",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "7c7bbf45c771cad4",
+    "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
+    "title": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers | US unions | The Guardian",
+    "source": "theguardian.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-08T14:00:41.000Z",
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "86fd483496b75e73",
+    "url": "https://www.whitecloak.com/insights/identity-is-the-new-perimeter-the-rise-of-identity-based-attacks",
+    "title": "Identity Is the New Perimeter: The Rise of Identity-Based Attacks | White Cloak Technologies",
+    "source": "whitecloak.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-20T08:21:56.000Z",
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "33402d3c8487106e",
+    "url": "https://www.yahoo.com/news/politics/articles/trump-ai-task-force-summons-222749746.html",
+    "title": "Trump’s AI task force summons CEOs for cybersecurity roundtable",
+    "source": "yahoo.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-15T04:02:48.000Z",
+    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
+  },
+  {
+    "id": "52162367535e2eca",
+    "url": "https://shop.smashingmagazine.com/2026/08/building-tactile-ux-honoring-intentional-design-lottie",
+    "title": "Building Tactile UX: Honoring Intentional Design With Lottie — Smashing Magazine",
+    "source": "shop.smashingmagazine.com",
     "sourceKind": "web research",
     "discoveryKinds": [
       "web research"
     ],
-    "publishedAt": "2026-12-08T10:00:00.000Z",
+    "publishedAt": "2026-08-11T10:00:00.000Z",
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
-  },
-  {
-    "id": "caebb5df6f36417b",
-    "url": "https://x.com/hwchase17/status/2121635683999883577",
-    "title": "Harrison Chase on X: \"Goal Engineering: How to Design Goals\" / X",
-    "source": "x.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-11-14T16:05:39.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-14T13:57:20.438Z"
+    "firstCollectedAt": "2026-12-15T19:30:17.989Z"
   }
 ]

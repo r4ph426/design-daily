@@ -1,26 +1,27 @@
 {
   "schemaVersion": 1,
   "weekStart": "2026-12-14",
-  "collectedAt": "2026-12-14T13:57:20.438Z",
+  "collectedAt": "2026-12-15T19:30:17.989Z",
   "status": "ok",
   "needsAttention": false,
   "reasons": [],
   "newsletter": {
     "status": "ok",
-    "messages": 11,
-    "articleLinks": 303,
-    "verifiedSources": 19
+    "messages": 12,
+    "articleLinks": 435,
+    "verifiedSources": 26
   },
-  "candidates": 128,
-  "verifiedSources": 34,
-  "knownFreshSources": 10,
-  "newUndatedSources": 19,
-  "currentPublishers": 9,
+  "candidates": 129,
+  "verifiedSources": 33,
+  "knownFreshSources": 4,
+  "newUndatedSources": 17,
+  "currentPublishers": 18,
   "currentTopics": 3,
   "questions": 3,
   "rejections": {
+    "fetch-unavailable": 50,
     "not-public-article": 8,
-    "fetch-unavailable": 27,
-    "article-text-unavailable": 25
+    "article-text-unavailable": 31,
+    "insufficient-passages": 1
   }
 }
