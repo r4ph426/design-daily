@@ -8,18 +8,149 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-15T19:30:19.418Z",
+    "publishedAt": "2026-12-16T11:43:13.352Z",
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-15T19:30:17.989Z"
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "2964b067a1dd45c9",
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/mcp?site_locale=en",
+    "title": "MCP connections | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
+  },
+  {
+    "id": "98cfcca62a21e721",
+    "url": "https://developers.openai.com/api/docs/guides/agents/integrations-observability",
+    "title": "Integrations and observability | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
+  },
+  {
+    "id": "e14884c7008ac819",
+    "url": "https://developers.openai.com/api/docs/guides/tools",
+    "title": "Using tools | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
+  },
+  {
+    "id": "48990fc2064b7dca",
+    "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp?site_locale=en",
+    "title": "MCP servers | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
+  },
+  {
+    "id": "4f1e9f071c6e63f5",
+    "url": "https://developers.openai.com/api/docs/mcp",
+    "title": "Building MCP servers for plugins and API integrations | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
+  },
+  {
+    "id": "e5c4d8f4c054967f",
+    "url": "https://developers.openai.com/learn/docs-mcp?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Docs MCP | OpenAI Developers",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
+  },
+  {
+    "id": "2d3cf12f3d628c4a",
+    "url": "https://developers.openai.com/plugins/concepts/mcp-server?site_locale=en",
+    "title": "MCP server – Plugins | OpenAI Developers",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
+  },
+  {
+    "id": "5434977b39764cde",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex/?from=bd_signal",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
+  },
+  {
+    "id": "abf0eb04b64113b5",
+    "url": "https://openai.com/index/harness-engineering/?trk=public_post_comment-text",
+    "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
+  },
+  {
+    "id": "58b581b20ce32e7b",
+    "url": "https://openai.com/index/notion",
+    "title": "What Codex unlocks for Notion | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
   },
   {
     "id": "4c9fca65b0ec4e42",
     "url": "https://developers.figma.com/docs/figma-mcp-server",
     "title": "Introduction | Developer Docs",
     "source": "developers.figma.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -30,9 +161,10 @@
     "url": "https://developers.figma.com/docs/figma-mcp-server/mcp-vs-agent/?trk=article-ssr-frontend-pulse_little-text-block",
     "title": "What does the MCP server do, and what does my agent do? | Developer Docs",
     "source": "developers.figma.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -43,9 +175,10 @@
     "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "title": "At CodeRabbit, a designer turns ideas into software with Codex | OpenAI",
     "source": "openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -130,32 +263,6 @@
     "firstCollectedAt": "2026-12-15T04:02:48.000Z"
   },
   {
-    "id": "2a29513ae1c92b77",
-    "url": "https://businessupturn.com/usa/business/openai-loses-appeals-court-victory-copyright-lawsuit-by-news-publishers-is-revived",
-    "title": "OpenAI loses appeals court victory: Copyright lawsuit by news publishers is revived · Business Upturn",
-    "source": "businessupturn.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-04T16:30:00.000Z",
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "5acae26e9803fd99",
-    "url": "https://civac.de/en/news/patch-management-process-nis-2-compliant",
-    "title": "Patch Management NIS-2 Compliant: Process + SLA | CIVAC",
-    "source": "civac.de",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-08-11T00:00:00.000Z",
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
     "id": "5c9c76e32fecf61a",
     "url": "https://cyber-ivy.com/artikel/papercut-hunderte-ki-agenten-angriff-2026",
     "title": "PaperCut-Angriff: KI-Agenten treffen 395 Organisationen | Cyber Ivy",
@@ -165,32 +272,6 @@
       "newsletter inbox"
     ],
     "publishedAt": null,
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "d8f39fdb41bc8bc3",
-    "url": "https://en.it-daily.net/it-security-en/cybercrime-en/hackers-target-taiwan-autonomous-ai-agent",
-    "title": "Suspected Chinese Hackers Target Taiwan in Autonomous AI Agent Attack",
-    "source": "en.it-daily.net",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-08-14T03:52:00.000Z",
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "ad001416e6894bae",
-    "url": "https://firmenanwalt24.de/ratgeber/cyber-angriff-mittelstand-rechtssicheren-sofortmassnahmen",
-    "title": "Cyber-Angriff im Mittelstand: Meldepflichten",
-    "source": "firmenanwalt24.de",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-08-26T07:27:14.319Z",
     "discoveredAt": "2026-12-15T04:02:48.000Z",
     "firstCollectedAt": "2026-12-15T04:02:48.000Z"
   },
@@ -299,19 +380,6 @@
     "firstCollectedAt": "2026-12-15T04:02:48.000Z"
   },
   {
-    "id": "8cbfefa27da5b43f",
-    "url": "https://www.cio.com/article/4255146/the-flaw-arrives-on-friday-the-authority-arrives-on-monday.html",
-    "title": "The flaw arrives on Friday. The authority arrives on Monday | CIO",
-    "source": "cio.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-02T00:00:00.000Z",
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
     "id": "3c6f40e74b412abc",
     "url": "https://www.it-daily.net/it-sicherheit/cybercrime/ki-gesteuerte-ransomware",
     "title": "KI-gesteuerte Ransomware-Operation aufgedeckt",
@@ -390,19 +458,6 @@
     "firstCollectedAt": "2026-12-15T04:02:48.000Z"
   },
   {
-    "id": "86fd483496b75e73",
-    "url": "https://www.whitecloak.com/insights/identity-is-the-new-perimeter-the-rise-of-identity-based-attacks",
-    "title": "Identity Is the New Perimeter: The Rise of Identity-Based Attacks | White Cloak Technologies",
-    "source": "whitecloak.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-11-20T08:21:56.000Z",
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
     "id": "33402d3c8487106e",
     "url": "https://www.yahoo.com/news/politics/articles/trump-ai-task-force-summons-222749746.html",
     "title": "Trump’s AI task force summons CEOs for cybersecurity roundtable",
@@ -416,16 +471,16 @@
     "firstCollectedAt": "2026-12-15T04:02:48.000Z"
   },
   {
-    "id": "52162367535e2eca",
-    "url": "https://shop.smashingmagazine.com/2026/08/building-tactile-ux-honoring-intentional-design-lottie",
-    "title": "Building Tactile UX: Honoring Intentional Design With Lottie — Smashing Magazine",
-    "source": "shop.smashingmagazine.com",
-    "sourceKind": "web research",
+    "id": "caebb5df6f36417b",
+    "url": "https://x.com/hwchase17/status/2121635683999883577",
+    "title": "Harrison Chase on X: \"Goal Engineering: How to Design Goals\" / X",
+    "source": "x.com",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web crawl"
     ],
-    "publishedAt": "2026-08-11T10:00:00.000Z",
+    "publishedAt": "2026-11-14T16:05:39.000Z",
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-15T19:30:17.989Z"
+    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
   }
 ]

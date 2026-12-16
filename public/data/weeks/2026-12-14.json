@@ -6,9 +6,137 @@
   "date": "2026-12-14",
   "editionNumber": "039",
   "displayDate": "Week of 2026-12-14",
-  "headline": "**Repo work** and **security pressure** define the week",
-  "summary": "This week centers on two live operating questions: designers moving into repositories and the security burden around agentic products. Both are grounded in concrete case studies and public guidance, but the evidence is still narrow and heavily shaped by early adopters.",
+  "headline": "**Repo workflows** and **context rails** reshape design shipping",
+  "summary": "This week’s evidence keeps the focus on two operating-model shifts: designers are moving closer to code, and agent workflows are getting explicit tool and context boundaries. Security pressure around agent features remains high, but the more actionable story is how teams are restructuring review, ownership, and reusable context.",
   "questions": [
+    {
+      "id": "41",
+      "threadId": "2026-12-14:are-interoperable-context-standards-becoming-the-new-control-poi",
+      "slug": "are-interoperable-context-standards-becoming-the-new-control-poi",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UI"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Agent context**",
+      "question": "Are interoperable context standards becoming the new control point for agent workflows?",
+      "answer": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
+      "why": "If context becomes portable, your design system, specs and workflow artifacts need to work across multiple agents, not one.",
+      "uncertainty": "This is still mostly platform capability and position-setting, not proof of broad adoption. What remains unknown is how many teams will standardize on these interfaces, which artifacts prove most reusable, and whether agent-to-agent portability meaningfully improves shipping outcomes.",
+      "counts": {
+        "total": 4,
+        "web": 3,
+        "newsletters": 1
+      },
+      "publisherCount": 3,
+      "firstSeen": "2026-12-15",
+      "lastUpdatedAt": "2026-12-16T11:43:11.777Z",
+      "signals": [
+        {
+          "source": "developers.figma.com",
+          "title": "Introduction | Developer Docs",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-15T19:30:17.989Z",
+          "sourceId": "4c9fca65b0ec4e42",
+          "url": "https://developers.figma.com/docs/figma-mcp-server",
+          "happened": "Figma says its MCP server brings design context into AI workflows.",
+          "changes": "Agents can write native Figma content, use the design system as source of truth, and generate designs from live UI.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "It gives AI agents the design context they need to generate code from your Figma files, and lets agents write native Figma content back to the canvas."
+        },
+        {
+          "source": "developers.figma.com",
+          "title": "What does the MCP server do, and what does my agent do? | Developer Docs",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-15T19:30:17.989Z",
+          "sourceId": "ec5894f89c2d8325",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/mcp-vs-agent/?trk=article-ssr-frontend-pulse_little-text-block",
+          "happened": "Figma says the MCP server is not a one-click way to turn designs into finished code.",
+          "changes": "It frames the server as structured context for an agent, not automation of the whole workflow.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "The MCP server isn&#x27;t a one-click way to turn designs into finished code."
+        },
+        {
+          "source": "interoperable-context.org",
+          "title": "Interoperable Context",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-15T04:02:48.000Z",
+          "sourceId": "f30b552b4d579ed8",
+          "url": "https://interoperable-context.org/letter",
+          "happened": "The interoperable-context letter says customers should be able to share information across AI tools they choose.",
+          "changes": "It argues for common formats and protocols so context can move across agents.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "We believe this next era requires “interoperable context.” Interoperable context gives customers the freedom to share their information across the AI tools they choose."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "MCP servers | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-16T11:43:11.777Z",
+          "sourceId": "48990fc2064b7dca",
+          "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp?site_locale=en",
+          "happened": "OpenAI says MCP tool calls can be allowed automatically or restricted with explicit approval.",
+          "changes": "This adds a concrete governance mechanism around external tool access.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "These tool calls can either be allowed automatically, or restricted with explicit approval required by you as the developer."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-15T19:30:17.989Z",
+          "kind": "New",
+          "reason": "Fresh evidence on Figma MCP and interoperable context introduces a distinct workflow control question not covered by prior active items.",
+          "before": null,
+          "after": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
+          "sourceIds": [
+            "4c9fca65b0ec4e42",
+            "ec5894f89c2d8325",
+            "f30b552b4d579ed8"
+          ]
+        },
+        {
+          "at": "2026-12-16T11:43:11.777Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://developers.openai.com/api/docs/guides/tools-connectors-mcp?site_locale=en.",
+          "before": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
+          "after": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
+          "sourceIds": [
+            "4c9fca65b0ec4e42",
+            "ec5894f89c2d8325",
+            "f30b552b4d579ed8",
+            "48990fc2064b7dca"
+          ]
+        }
+      ]
+    },
     {
       "id": "37",
       "threadId": "2026-12-14:are-product-designers-being-pulled-into-the-code-repository-as-a",
@@ -25,13 +153,13 @@
       "why": "If your team is considering AI-assisted implementation, this affects staffing, review gates and who owns visual drift.",
       "uncertainty": "These examples are concentrated in one company and one social post. Broader adoption, long-term quality impacts and whether the same model works outside mobile product teams remain unknown; stronger evidence would be independent case studies across different stacks.",
       "counts": {
-        "total": 4,
-        "web": 3,
+        "total": 5,
+        "web": 4,
         "newsletters": 1
       },
       "publisherCount": 4,
       "firstSeen": "2026-12-14",
-      "lastUpdatedAt": "2026-12-15T19:30:17.989Z",
+      "lastUpdatedAt": "2026-12-16T11:43:11.777Z",
       "signals": [
         {
           "source": "linkedin.com",
@@ -40,8 +168,8 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-15",
-          "publishedAt": "2026-12-15T19:30:19.418Z",
+          "timing": "2026-12-16",
+          "publishedAt": "2026-12-16T11:43:13.352Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -49,7 +177,25 @@
           "changes": "Design work shifts into the codebase, with machine-readable components, branch status visibility, drift checks and screenshot comparisons used to keep output aligned.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "Ralf Chille 3w Report this post At Babbel , our product designers no longer prototype next to the product."
+          "evidence": "They design directly in our SwiftUI repo with Claude Code."
+        },
+        {
+          "source": "openai.com",
+          "title": "At CodeRabbit, a designer turns ideas into software with Codex | OpenAI",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-16T11:43:11.777Z",
+          "sourceId": "5434977b39764cde",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex/?from=bd_signal",
+          "happened": "OpenAI says the designer can create a preview, open a PR and ship the change herself.",
+          "changes": "This adds an independent example of a designer shipping through a repository workflow.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "She can create a working preview, refine it, open a pull request, and ship the change herself."
         },
         {
           "source": "openai.com",
@@ -131,100 +277,19 @@
             "3bda51816aad5c23",
             "1cdc694c9fe5e798"
           ]
-        }
-      ]
-    },
-    {
-      "id": "41",
-      "threadId": "2026-12-14:are-interoperable-context-standards-becoming-the-new-control-poi",
-      "slug": "are-interoperable-context-standards-becoming-the-new-control-poi",
-      "category": "Process",
-      "tags": [
-        "Process",
-        "UI"
-      ],
-      "aiLens": true,
-      "editorialTitle": "**Agent context**",
-      "question": "Are interoperable context standards becoming the new control point for agent workflows?",
-      "answer": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
-      "why": "If context becomes portable, your design system, specs and workflow artifacts need to work across multiple agents, not one.",
-      "uncertainty": "This is still mostly platform capability and position-setting, not proof of broad adoption. What remains unknown is how many teams will standardize on these interfaces, which artifacts prove most reusable, and whether agent-to-agent portability meaningfully improves shipping outcomes.",
-      "counts": {
-        "total": 3,
-        "web": 2,
-        "newsletters": 1
-      },
-      "publisherCount": 2,
-      "firstSeen": "2026-12-15",
-      "lastUpdatedAt": "2026-12-15T19:30:17.989Z",
-      "signals": [
-        {
-          "source": "developers.figma.com",
-          "title": "Introduction | Developer Docs",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-15T19:30:17.989Z",
-          "sourceId": "4c9fca65b0ec4e42",
-          "url": "https://developers.figma.com/docs/figma-mcp-server",
-          "happened": "Figma says its MCP server brings design context into AI workflows.",
-          "changes": "Agents can write native Figma content, use the design system as source of truth, and generate designs from live UI.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "On this page The Figma MCP server brings Figma into your AI workflow."
         },
         {
-          "source": "developers.figma.com",
-          "title": "What does the MCP server do, and what does my agent do? | Developer Docs",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-15T19:30:17.989Z",
-          "sourceId": "ec5894f89c2d8325",
-          "url": "https://developers.figma.com/docs/figma-mcp-server/mcp-vs-agent/?trk=article-ssr-frontend-pulse_little-text-block",
-          "happened": "Figma says the MCP server is not a one-click way to turn designs into finished code.",
-          "changes": "It frames the server as structured context for an agent, not automation of the whole workflow.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "The MCP server isn&#x27;t a one-click way to turn designs into finished code."
-        },
-        {
-          "source": "interoperable-context.org",
-          "title": "Interoperable Context",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-15T04:02:48.000Z",
-          "sourceId": "f30b552b4d579ed8",
-          "url": "https://interoperable-context.org/letter",
-          "happened": "The interoperable-context letter says customers should be able to share information across AI tools they choose.",
-          "changes": "It argues for common formats and protocols so context can move across agents.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "We believe this next era requires “interoperable context.” Interoperable context gives customers the freedom to share their information across the AI tools they choose."
-        }
-      ],
-      "further": [],
-      "history": [
-        {
-          "at": "2026-12-15T19:30:17.989Z",
-          "kind": "New",
-          "reason": "Fresh evidence on Figma MCP and interoperable context introduces a distinct workflow control question not covered by prior active items.",
-          "before": null,
-          "after": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
+          "at": "2026-12-16T11:43:11.777Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://openai.com/business/customer-stories/coderabbit-design-production-codex/?from=bd_signal.",
+          "before": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
+          "after": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
           "sourceIds": [
-            "4c9fca65b0ec4e42",
-            "ec5894f89c2d8325",
-            "f30b552b4d579ed8"
+            "1778518010abc466",
+            "5434977b39764cde",
+            "5410625b4f9dcddc",
+            "3bda51816aad5c23",
+            "1cdc694c9fe5e798"
           ]
         }
       ]
@@ -269,7 +334,7 @@
           "changes": "It says agents can research online, send email and use other software to complete tasks.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "KI-Agenten: Wenn Künstliche Intelligenz selbstständig handelt Was KI-Agenten sind und die Risiken im Umgang mit ihnen KI -Agenten sind KI -Systeme, die nicht nur Antworten geben, sondern eigenständig Aktionen in der digi"
+          "evidence": "KI -Agenten gehen einen entscheidenden Schritt weiter: Sie führen von Nutzerinnen und Nutzern erstellte Aufgaben im Grunde selbstständig und in mehreren Schritten aus, ohne dass eine Person jeden Schritt einzeln bestätig"
         },
         {
           "source": "bsi.bund.de",
@@ -498,15 +563,15 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-15T19:30:17.989Z",
-  "lastCollectedAt": "2026-12-15T19:30:17.989Z",
-  "crawlCompletedAt": "20:30",
+  "generatedAt": "2026-12-16T11:43:11.777Z",
+  "lastCollectedAt": "2026-12-16T11:43:11.777Z",
+  "crawlCompletedAt": "12:43",
   "finalizedAt": null,
-  "revision": "7500388428fb",
-  "sourceCount": 33,
+  "revision": "adaeebe9fcc3",
+  "sourceCount": 37,
   "webSourceCount": 7,
   "teamContributionCount": 8,
   "sourceWarnings": [
-    "90 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "84 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }
