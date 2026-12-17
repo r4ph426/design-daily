@@ -8,9 +8,48 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-16T11:43:13.352Z",
+    "publishedAt": "2026-12-17T05:46:25.875Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "c6314847413b045d",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+    "title": "AI Agent Security - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-17T05:46:24.314Z"
+  },
+  {
+    "id": "32bc492fa7c95d3d",
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/mcp",
+    "title": "MCP connections | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-17T05:46:24.314Z"
+  },
+  {
+    "id": "35f3f551ad9d50d3",
+    "url": "https://blog.readymag.com/designers-responsibility",
+    "title": "The gray areas of a designer’s responsibility",
+    "source": "blog.readymag.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-16T13:47:40.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-17T05:46:24.314Z"
   },
   {
     "id": "2964b067a1dd45c9",
@@ -56,9 +95,10 @@
     "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp?site_locale=en",
     "title": "MCP servers | OpenAI API",
     "source": "developers.openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -108,9 +148,10 @@
     "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex/?from=bd_signal",
     "title": "At CodeRabbit, a designer turns ideas into software with Codex | OpenAI",
     "source": "openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -406,19 +447,6 @@
     "firstCollectedAt": "2026-12-15T04:02:48.000Z"
   },
   {
-    "id": "530825e201331ffd",
-    "url": "https://www.mindfort.ai/blog/time-to-patch-is-moving-to-seconds",
-    "title": "Why Time to Patch Is Moving to Seconds | MindFort Blog",
-    "source": "mindfort.ai",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-11-09T00:00:00.000Z",
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
     "id": "d4adff2c60bec67e",
     "url": "https://www.nis2-service.com/glossar/leitungsorganhaftung",
     "title": "Leitungsorganhaftung — NIS2 Glossar | NIS2 Service",
@@ -481,6 +509,6 @@
     ],
     "publishedAt": "2026-11-14T16:05:39.000Z",
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
+    "firstCollectedAt": "2026-12-17T05:46:24.314Z"
   }
 ]

@@ -6,8 +6,8 @@
   "date": "2026-12-14",
   "editionNumber": "039",
   "displayDate": "Week of 2026-12-14",
-  "headline": "**Repo workflows** and **context rails** reshape design shipping",
-  "summary": "This week’s evidence keeps the focus on two operating-model shifts: designers are moving closer to code, and agent workflows are getting explicit tool and context boundaries. Security pressure around agent features remains high, but the more actionable story is how teams are restructuring review, ownership, and reusable context.",
+  "headline": "**Agent control** shifts from models to context and approvals",
+  "summary": "This week keeps the agent workflow story focused on control surfaces, with portable context and MCP wiring becoming the new design boundary. It also sharpens the governance burden around autonomous actions, as security guidance and attack reporting treat permissions, approvals, and auditability as product decisions.",
   "questions": [
     {
       "id": "41",
@@ -25,13 +25,13 @@
       "why": "If context becomes portable, your design system, specs and workflow artifacts need to work across multiple agents, not one.",
       "uncertainty": "This is still mostly platform capability and position-setting, not proof of broad adoption. What remains unknown is how many teams will standardize on these interfaces, which artifacts prove most reusable, and whether agent-to-agent portability meaningfully improves shipping outcomes.",
       "counts": {
-        "total": 4,
-        "web": 3,
+        "total": 5,
+        "web": 4,
         "newsletters": 1
       },
       "publisherCount": 3,
       "firstSeen": "2026-12-15",
-      "lastUpdatedAt": "2026-12-16T11:43:11.777Z",
+      "lastUpdatedAt": "2026-12-17T05:46:24.314Z",
       "signals": [
         {
           "source": "developers.figma.com",
@@ -51,25 +51,6 @@
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "It gives AI agents the design context they need to generate code from your Figma files, and lets agents write native Figma content back to the canvas."
-        },
-        {
-          "source": "developers.figma.com",
-          "title": "What does the MCP server do, and what does my agent do? | Developer Docs",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research",
-            "web crawl"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-15T19:30:17.989Z",
-          "sourceId": "ec5894f89c2d8325",
-          "url": "https://developers.figma.com/docs/figma-mcp-server/mcp-vs-agent/?trk=article-ssr-frontend-pulse_little-text-block",
-          "happened": "Figma says the MCP server is not a one-click way to turn designs into finished code.",
-          "changes": "It frames the server as structured context for an agent, not automation of the whole workflow.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "The MCP server isn&#x27;t a one-click way to turn designs into finished code."
         },
         {
           "source": "interoperable-context.org",
@@ -94,7 +75,8 @@
           "title": "MCP servers | OpenAI API",
           "kind": "Web",
           "discoveryKinds": [
-            "web research"
+            "web research",
+            "web crawl"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
@@ -106,6 +88,43 @@
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "These tool calls can either be allowed automatically, or restricted with explicit approval required by you as the developer."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "MCP connections | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-17T05:46:24.314Z",
+          "sourceId": "32bc492fa7c95d3d",
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/mcp",
+          "happened": "OpenAI’s Agents API discovers MCP tools and calls the server.",
+          "changes": "This shows the agent-runtime layer can own tool invocation rather than the app handling each call.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "The Agents API discovers the tools, calls the server, and returns results to the agent."
+        },
+        {
+          "source": "developers.figma.com",
+          "title": "What does the MCP server do, and what does my agent do? | Developer Docs",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-15T19:30:17.989Z",
+          "sourceId": "ec5894f89c2d8325",
+          "url": "https://developers.figma.com/docs/figma-mcp-server/mcp-vs-agent/?trk=article-ssr-frontend-pulse_little-text-block",
+          "happened": "Figma says the MCP server is not a one-click way to turn designs into finished code.",
+          "changes": "It frames the server as structured context for an agent, not automation of the whole workflow.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "The MCP server isn&#x27;t a one-click way to turn designs into finished code."
         }
       ],
       "further": [],
@@ -134,6 +153,20 @@
             "f30b552b4d579ed8",
             "48990fc2064b7dca"
           ]
+        },
+        {
+          "at": "2026-12-17T05:46:24.314Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://developers.openai.com/api/docs/guides/agents-api/tools/mcp.",
+          "before": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
+          "after": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
+          "sourceIds": [
+            "4c9fca65b0ec4e42",
+            "f30b552b4d579ed8",
+            "48990fc2064b7dca",
+            "32bc492fa7c95d3d",
+            "ec5894f89c2d8325"
+          ]
         }
       ]
     },
@@ -153,13 +186,13 @@
       "why": "If your team is considering AI-assisted implementation, this affects staffing, review gates and who owns visual drift.",
       "uncertainty": "These examples are concentrated in one company and one social post. Broader adoption, long-term quality impacts and whether the same model works outside mobile product teams remain unknown; stronger evidence would be independent case studies across different stacks.",
       "counts": {
-        "total": 5,
+        "total": 6,
         "web": 4,
-        "newsletters": 1
+        "newsletters": 2
       },
-      "publisherCount": 4,
+      "publisherCount": 5,
       "firstSeen": "2026-12-14",
-      "lastUpdatedAt": "2026-12-16T11:43:11.777Z",
+      "lastUpdatedAt": "2026-12-17T05:46:24.314Z",
       "signals": [
         {
           "source": "linkedin.com",
@@ -168,8 +201,8 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-16",
-          "publishedAt": "2026-12-16T11:43:13.352Z",
+          "timing": "2026-12-17",
+          "publishedAt": "2026-12-17T05:46:25.875Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -184,7 +217,8 @@
           "title": "At CodeRabbit, a designer turns ideas into software with Codex | OpenAI",
           "kind": "Web",
           "discoveryKinds": [
-            "web research"
+            "web research",
+            "web crawl"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
@@ -196,6 +230,24 @@
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "She can create a working preview, refine it, open a pull request, and ship the change herself."
+        },
+        {
+          "source": "vanjek.co",
+          "title": "AI Design process ⁘ George Vanjek",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-15T12:45:38.000Z",
+          "sourceId": "550d26165a945980",
+          "url": "https://vanjek.co/bits/design-process",
+          "happened": "A designer describes moving from sketching to sandboxed prototypes.",
+          "changes": "This supports the broader pattern of design execution moving closer to code.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Sandbox When I think it’s ready, I build a fully coded prototype."
         },
         {
           "source": "openai.com",
@@ -291,6 +343,21 @@
             "3bda51816aad5c23",
             "1cdc694c9fe5e798"
           ]
+        },
+        {
+          "at": "2026-12-17T05:46:24.314Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://vanjek.co/bits/design-process.",
+          "before": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
+          "after": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
+          "sourceIds": [
+            "1778518010abc466",
+            "5434977b39764cde",
+            "550d26165a945980",
+            "5410625b4f9dcddc",
+            "3bda51816aad5c23",
+            "1cdc694c9fe5e798"
+          ]
         }
       ]
     },
@@ -310,13 +377,13 @@
       "why": "If you ship agentic features, security review now affects UX, permission design and release timing.",
       "uncertainty": "The current sources establish rising risk and stronger oversight pressure, but not a single best practice for product teams. Stronger evidence would be independent evaluations of which permission models, logging patterns and review gates actually reduce misuse without killing usability.",
       "counts": {
-        "total": 3,
-        "web": 0,
+        "total": 4,
+        "web": 1,
         "newsletters": 3
       },
-      "publisherCount": 2,
+      "publisherCount": 3,
       "firstSeen": "2026-12-15",
-      "lastUpdatedAt": "2026-12-15T19:30:17.989Z",
+      "lastUpdatedAt": "2026-12-17T05:46:24.314Z",
       "signals": [
         {
           "source": "bsi.bund.de",
@@ -355,6 +422,24 @@
           "evidence": "Besonders besorgniserregend ist dabei die immer kürzer werdende Zeitspanne zwischen Bekanntwerden einer Schwachstelle und deren Ausnutzung ( Time-to-Exploit ): Im letzten Berichtszeitraum vergingen bis zur ersten bekannt"
         },
         {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "AI Agent Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-17T05:46:24.314Z",
+          "sourceId": "c6314847413b045d",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+          "happened": "OWASP recommends least privilege for agents.",
+          "changes": "It frames permission scoping as a baseline safeguard rather than an optional control.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Tool Security & Least Privilege &para; Grant agents the minimum tools required for their specific task."
+        },
+        {
           "source": "reg4tech.com",
           "title": "Google discovers weaponized zero-day exploits created with AI – Reg4Tech",
           "kind": "Newsletter",
@@ -384,6 +469,19 @@
           "sourceIds": [
             "12b52e3baec020aa",
             "8f6d530ca6edaf8d",
+            "80d6e8d36d51af1d"
+          ]
+        },
+        {
+          "at": "2026-12-17T05:46:24.314Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html.",
+          "before": "Yes. The BSI now describes AI agents as systems that act independently, request access to sensitive data and create new risks for accounts and devices, while its annual security report says Germany’s threat landscape has worsened and the time between disclosure and exploitation keeps shrinking. In parallel, reporting on AI-assisted exploits shows attackers using models for vulnerability research, exploit development and target selection. The consequence for design and product teams is that agent features cannot be treated as a UX layer only, because permissioning, auditability and failure modes are now part of the product surface. The evidence is strong on risk, but still uneven on which controls work best.",
+          "after": "Yes. The BSI now describes AI agents as systems that act independently, request access to sensitive data and create new risks for accounts and devices, while its annual security report says Germany’s threat landscape has worsened and the time between disclosure and exploitation keeps shrinking. In parallel, reporting on AI-assisted exploits shows attackers using models for vulnerability research, exploit development and target selection. The consequence for design and product teams is that agent features cannot be treated as a UX layer only, because permissioning, auditability and failure modes are now part of the product surface. The evidence is strong on risk, but still uneven on which controls work best.",
+          "sourceIds": [
+            "12b52e3baec020aa",
+            "8f6d530ca6edaf8d",
+            "c6314847413b045d",
             "80d6e8d36d51af1d"
           ]
         }
@@ -563,15 +661,15 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-16T11:43:11.777Z",
-  "lastCollectedAt": "2026-12-16T11:43:11.777Z",
-  "crawlCompletedAt": "12:43",
+  "generatedAt": "2026-12-17T05:46:24.314Z",
+  "lastCollectedAt": "2026-12-17T05:46:24.314Z",
+  "crawlCompletedAt": "06:46",
   "finalizedAt": null,
-  "revision": "adaeebe9fcc3",
-  "sourceCount": 37,
+  "revision": "b3db14eba954",
+  "sourceCount": 39,
   "webSourceCount": 7,
   "teamContributionCount": 8,
   "sourceWarnings": [
-    "84 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "77 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }
