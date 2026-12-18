@@ -8,18 +8,45 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-18T05:14:26.447Z",
+    "publishedAt": "2026-12-18T12:46:38.364Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "8f086a24d994e466",
+    "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp",
+    "title": "MCP servers | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-18T12:46:36.920Z"
+  },
+  {
+    "id": "20b914332c091f80",
+    "url": "https://www.w3.org/2026/12/lws-wg-charter.html",
+    "title": "Linked Web Storage Working Group Charter",
+    "source": "w3.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-18T12:46:36.920Z"
   },
   {
     "id": "c4522ec264b8e45a",
     "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
     "title": "MCP Security - OWASP Cheat Sheet Series",
     "source": "cheatsheetseries.owasp.org",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -69,9 +96,10 @@
     "url": "https://openai.com/index/open-source-codex-orchestration-symphony",
     "title": "An open-source spec for Codex orchestration: Symphony. | OpenAI",
     "source": "openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -472,6 +500,6 @@
     ],
     "publishedAt": "2026-11-14T16:05:39.000Z",
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-18T05:14:24.965Z"
+    "firstCollectedAt": "2026-12-18T12:46:36.920Z"
   }
 ]
