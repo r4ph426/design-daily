@@ -8,18 +8,201 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-17T05:46:25.875Z",
+    "publishedAt": "2026-12-18T05:14:26.447Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "c4522ec264b8e45a",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
+    "title": "MCP Security - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-18T05:14:24.965Z"
+  },
+  {
+    "id": "f9898264cfaec290",
+    "url": "https://developers.openai.com/api/docs/guides/agents/integrations-observability?site_locale=en",
+    "title": "Integrations and observability | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-18T05:14:24.965Z"
+  },
+  {
+    "id": "de51249cc9240644",
+    "url": "https://developers.openai.com/plugins/concepts/mcp-server?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "MCP server – Plugins | OpenAI Developers",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-18T05:14:24.965Z"
+  },
+  {
+    "id": "85d3954d6a551cb0",
+    "url": "https://forum.openai.com/en/public/videos/event-replay-inside-openai-how-openai-teams-use-codex-to-do-more-2026-07-14",
+    "title": "Event Replay: Inside OpenAI: How OpenAI Teams use Codex to Do More - Video | OpenAI Forum",
+    "source": "forum.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-18T05:14:24.965Z"
+  },
+  {
+    "id": "f9ff221789e0942d",
+    "url": "https://openai.com/index/open-source-codex-orchestration-symphony",
+    "title": "An open-source spec for Codex orchestration: Symphony. | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-18T05:14:24.965Z"
+  },
+  {
+    "id": "dc9fe39be8390f87",
+    "url": "https://www.w3.org/blog/2026/linked-web-storage-towards-a-more-decentralized-web",
+    "title": "Linked Web Storage: towards a more decentralized web | 2026 | Blog | W3C",
+    "source": "w3.org",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-17T14:14:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-18T05:14:24.965Z"
+  },
+  {
+    "id": "8dd0f62af462414c",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226",
+    "title": "Review of the Year 2026: Top 25 Branding",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "fb148b00d319467a",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
+    "title": "Review of the Year 2026: Top 25 Graphic Design",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "3c53b7ad06f09055",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-illustration-141226",
+    "title": "Review of the Year 2026: Top 25 Illustration",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "48bb733fd0335379",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-moving-image-141226",
+    "title": "Review of the Year 2026: Top 25 Moving Image",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "a44a3c2e99e90e4b",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-photography-141226",
+    "title": "Review of the Year 2026: Top 25 Photography",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "cb09723a020ddcaf",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-50-most-read-141226",
+    "title": "Review of the Year 2026: Top 50 Most Read",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "4047094ec13c43f1",
+    "url": "https://www.itsnicethat.com/review-of-the-year/review-of-the-year-2026-141226",
+    "title": "Review of the Year 2026",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "36e21eadc93041a6",
+    "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
+    "title": "The Accessibility Debt Of Vibe Coding — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-17T08:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-18T05:14:24.965Z"
   },
   {
     "id": "c6314847413b045d",
     "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
     "title": "AI Agent Security - OWASP Cheat Sheet Series",
     "source": "cheatsheetseries.owasp.org",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -30,9 +213,10 @@
     "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/mcp",
     "title": "MCP connections | OpenAI API",
     "source": "developers.openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -278,227 +462,6 @@
     "firstCollectedAt": "2026-12-15T12:45:38.000Z"
   },
   {
-    "id": "8b25794eb178530c",
-    "url": "https://www.smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices",
-    "title": "Debugging Mobile Applications On Real Devices — Smashing Magazine",
-    "source": "smashingmagazine.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-15T10:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-15T19:30:17.989Z"
-  },
-  {
-    "id": "7bf182a7c57873d1",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
-    "title": "Introducing Nano Banana 3",
-    "source": "blog.google",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-08T00:00:00.000Z",
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "5c9c76e32fecf61a",
-    "url": "https://cyber-ivy.com/artikel/papercut-hunderte-ki-agenten-angriff-2026",
-    "title": "PaperCut-Angriff: KI-Agenten treffen 395 Organisationen | Cyber Ivy",
-    "source": "cyber-ivy.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "f30b552b4d579ed8",
-    "url": "https://interoperable-context.org/letter",
-    "title": "Interoperable Context",
-    "source": "interoperable-context.org",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "dbf5d392efbdf04b",
-    "url": "https://ki-briefing.com/p/nsa-bremst-ki-forschung-zu-verschluesselung",
-    "title": "NSA bremst KI-Forschung zu Verschlüsselung",
-    "source": "ki-briefing.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-15T04:00:00.000Z",
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "04ea2c5f087f3bdc",
-    "url": "https://legal.pwc.de/de/news/fachbeitraege/bsig-e-pflichtenkreis-der-geschaeftsfuehrung-und-organhaftungsrisiken-durch-das-zweite-gesetz-zur-erhoehung-der-sicherheit-informationstechnischer-systeme",
-    "title": "BSIG-E: Pflichtenkreis der Geschäftsführung und Organhaftungsrisiken durch das Zweite Gesetz zur Erhöhung der Sicherheit informationstechnischer Systeme - PwC Legal",
-    "source": "legal.pwc.de",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "c4edf539eef4135c",
-    "url": "https://openrouter.ai/state-of-ai/2026",
-    "title": "State of AI 2026 | OpenRouter",
-    "source": "openrouter.ai",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "80d6e8d36d51af1d",
-    "url": "https://reg4tech.com/google-discovers-weaponized-zero-day-exploits-created-with-ai",
-    "title": "Google discovers weaponized zero-day exploits created with AI – Reg4Tech",
-    "source": "reg4tech.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "898f96a8783b87c2",
-    "url": "https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster",
-    "title": "China’s Moore Threads Delivers 20,000 MTT S5000 GPUs For A Single AI Cluster, Marking Its Largest Deployment Yet And Another Step Towards Replacing NVIDIA Hardware",
-    "source": "wccftech.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-06T12:30:28.000Z",
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "8f6d530ca6edaf8d",
-    "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261119_Lagebericht.html",
-    "title": "BSI - Presse - BSI-Jahreslagebericht: Cybersicherheitslage in Deutschland ist angespannt bis kritisch",
-    "source": "bsi.bund.de",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "12b52e3baec020aa",
-    "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Technologien_sicher_gestalten/Kuenstliche-Intelligenz/KI-Agenten/ki-agenten_node.html",
-    "title": "BSI - KI-Agenten",
-    "source": "bsi.bund.de",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "3c6f40e74b412abc",
-    "url": "https://www.it-daily.net/it-sicherheit/cybercrime/ki-gesteuerte-ransomware",
-    "title": "KI-gesteuerte Ransomware-Operation aufgedeckt",
-    "source": "it-daily.net",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-09-07T07:17:54.000Z",
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "b8e6e236693ce8ce",
-    "url": "https://www.knpp.de/nis-2-haftung-geschaeftsfuerer",
-    "title": "NIS2: Privathaftung der Geschäftsführer und was zu tun ist",
-    "source": "knpp.de",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "d4adff2c60bec67e",
-    "url": "https://www.nis2-service.com/glossar/leitungsorganhaftung",
-    "title": "Leitungsorganhaftung — NIS2 Glossar | NIS2 Service",
-    "source": "nis2-service.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "cf4033f46c6c24c3",
-    "url": "https://www.oberberg.net/category/news",
-    "title": "News Archive - Oberberg-Online Informationssysteme GmbH",
-    "source": "oberberg.net",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "7c7bbf45c771cad4",
-    "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
-    "title": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers | US unions | The Guardian",
-    "source": "theguardian.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-08T14:00:41.000Z",
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
-    "id": "33402d3c8487106e",
-    "url": "https://www.yahoo.com/news/politics/articles/trump-ai-task-force-summons-222749746.html",
-    "title": "Trump’s AI task force summons CEOs for cybersecurity roundtable",
-    "source": "yahoo.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-15T04:02:48.000Z",
-    "firstCollectedAt": "2026-12-15T04:02:48.000Z"
-  },
-  {
     "id": "caebb5df6f36417b",
     "url": "https://x.com/hwchase17/status/2121635683999883577",
     "title": "Harrison Chase on X: \"Goal Engineering: How to Design Goals\" / X",
@@ -509,6 +472,6 @@
     ],
     "publishedAt": "2026-11-14T16:05:39.000Z",
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-17T05:46:24.314Z"
+    "firstCollectedAt": "2026-12-18T05:14:24.965Z"
   }
 ]

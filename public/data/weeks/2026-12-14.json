@@ -6,8 +6,8 @@
   "date": "2026-12-14",
   "editionNumber": "039",
   "displayDate": "Week of 2026-12-14",
-  "headline": "**Agent control** shifts from models to context and approvals",
-  "summary": "This week keeps the agent workflow story focused on control surfaces, with portable context and MCP wiring becoming the new design boundary. It also sharpens the governance burden around autonomous actions, as security guidance and attack reporting treat permissions, approvals, and auditability as product decisions.",
+  "headline": "**Context transport** and **repo work** keep changing",
+  "summary": "This week’s strongest signal is that agent workflows are shifting from app-local prompts to portable context and orchestration surfaces, with fresh platform docs showing how MCP connections, approvals and tracing now shape the runtime. A second thread shows designers moving closer to code and pull requests, while security guidance says that same shift raises the cost of weak permissions and unclear trust boundaries.",
   "questions": [
     {
       "id": "41",
@@ -25,13 +25,13 @@
       "why": "If context becomes portable, your design system, specs and workflow artifacts need to work across multiple agents, not one.",
       "uncertainty": "This is still mostly platform capability and position-setting, not proof of broad adoption. What remains unknown is how many teams will standardize on these interfaces, which artifacts prove most reusable, and whether agent-to-agent portability meaningfully improves shipping outcomes.",
       "counts": {
-        "total": 5,
-        "web": 4,
+        "total": 6,
+        "web": 5,
         "newsletters": 1
       },
-      "publisherCount": 3,
+      "publisherCount": 4,
       "firstSeen": "2026-12-15",
-      "lastUpdatedAt": "2026-12-17T05:46:24.314Z",
+      "lastUpdatedAt": "2026-12-18T05:14:24.965Z",
       "signals": [
         {
           "source": "developers.figma.com",
@@ -53,22 +53,23 @@
           "evidence": "It gives AI agents the design context they need to generate code from your Figma files, and lets agents write native Figma content back to the canvas."
         },
         {
-          "source": "interoperable-context.org",
-          "title": "Interoperable Context",
-          "kind": "Newsletter",
+          "source": "developers.openai.com",
+          "title": "MCP connections | OpenAI API",
+          "kind": "Web",
           "discoveryKinds": [
-            "newsletter inbox"
+            "web research",
+            "web crawl"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
-          "firstCollectedAt": "2026-12-15T04:02:48.000Z",
-          "sourceId": "f30b552b4d579ed8",
-          "url": "https://interoperable-context.org/letter",
-          "happened": "The interoperable-context letter says customers should be able to share information across AI tools they choose.",
-          "changes": "It argues for common formats and protocols so context can move across agents.",
+          "firstCollectedAt": "2026-12-17T05:46:24.314Z",
+          "sourceId": "32bc492fa7c95d3d",
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/mcp",
+          "happened": "OpenAI’s Agents API discovers MCP tools and calls the server.",
+          "changes": "This shows the agent-runtime layer can own tool invocation rather than the app handling each call.",
           "verdict": "Read",
-          "role": "Supports",
-          "evidence": "We believe this next era requires “interoperable context.” Interoperable context gives customers the freedom to share their information across the AI tools they choose."
+          "role": "Context",
+          "evidence": "The Agents API discovers the tools, calls the server, and returns results to the agent."
         },
         {
           "source": "developers.openai.com",
@@ -90,22 +91,40 @@
           "evidence": "These tool calls can either be allowed automatically, or restricted with explicit approval required by you as the developer."
         },
         {
-          "source": "developers.openai.com",
-          "title": "MCP connections | OpenAI API",
+          "source": "openai.com",
+          "title": "An open-source spec for Codex orchestration: Symphony. | OpenAI",
           "kind": "Web",
           "discoveryKinds": [
             "web research"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
-          "firstCollectedAt": "2026-12-17T05:46:24.314Z",
-          "sourceId": "32bc492fa7c95d3d",
-          "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/mcp",
-          "happened": "OpenAI’s Agents API discovers MCP tools and calls the server.",
-          "changes": "This shows the agent-runtime layer can own tool invocation rather than the app handling each call.",
+          "firstCollectedAt": "2026-12-18T05:14:24.965Z",
+          "sourceId": "f9ff221789e0942d",
+          "url": "https://openai.com/index/open-source-codex-orchestration-symphony",
+          "happened": "OpenAI describes Symphony as turning a project board into a control plane for coding agents.",
+          "changes": "It extends the control-point idea from design context to task orchestration.",
           "verdict": "Read",
           "role": "Context",
-          "evidence": "The Agents API discovers the tools, calls the server, and returns results to the agent."
+          "evidence": "Symphony ⁠ (opens in a new window) is an agent orchestrator that turns a project-management board like Linear into a control plane for coding agents."
+        },
+        {
+          "source": "interoperable-context.org",
+          "title": "Interoperable Context",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-15T04:02:48.000Z",
+          "sourceId": "f30b552b4d579ed8",
+          "url": "https://interoperable-context.org/letter",
+          "happened": "The interoperable-context letter says customers should be able to share information across AI tools they choose.",
+          "changes": "It argues for common formats and protocols so context can move across agents.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "We believe this next era requires “interoperable context.” Interoperable context gives customers the freedom to share their information across the AI tools they choose."
         },
         {
           "source": "developers.figma.com",
@@ -167,6 +186,21 @@
             "32bc492fa7c95d3d",
             "ec5894f89c2d8325"
           ]
+        },
+        {
+          "at": "2026-12-18T05:14:24.965Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://openai.com/index/open-source-codex-orchestration-symphony.",
+          "before": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
+          "after": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
+          "sourceIds": [
+            "4c9fca65b0ec4e42",
+            "32bc492fa7c95d3d",
+            "48990fc2064b7dca",
+            "f9ff221789e0942d",
+            "f30b552b4d579ed8",
+            "ec5894f89c2d8325"
+          ]
         }
       ]
     },
@@ -201,8 +235,8 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-17",
-          "publishedAt": "2026-12-17T05:46:25.875Z",
+          "timing": "2026-12-18",
+          "publishedAt": "2026-12-18T05:14:26.447Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -377,14 +411,69 @@
       "why": "If you ship agentic features, security review now affects UX, permission design and release timing.",
       "uncertainty": "The current sources establish rising risk and stronger oversight pressure, but not a single best practice for product teams. Stronger evidence would be independent evaluations of which permission models, logging patterns and review gates actually reduce misuse without killing usability.",
       "counts": {
-        "total": 4,
-        "web": 1,
-        "newsletters": 3
+        "total": 6,
+        "web": 2,
+        "newsletters": 4
       },
-      "publisherCount": 3,
+      "publisherCount": 4,
       "firstSeen": "2026-12-15",
-      "lastUpdatedAt": "2026-12-17T05:46:24.314Z",
+      "lastUpdatedAt": "2026-12-18T05:14:24.965Z",
       "signals": [
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "AI Agent Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-17T05:46:24.314Z",
+          "sourceId": "c6314847413b045d",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+          "happened": "OWASP recommends least privilege for agents.",
+          "changes": "It frames permission scoping as a baseline safeguard rather than an optional control.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Tool Security & Least Privilege &para; Grant agents the minimum tools required for their specific task."
+        },
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "MCP Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-18T05:14:24.965Z",
+          "sourceId": "c4522ec264b8e45a",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
+          "happened": "OWASP says MCP introduces a new attack surface because agents dynamically execute tools with access to sensitive systems.",
+          "changes": "That links protocol design directly to governance burden.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "However, MCP introduces a fundamentally new attack surface: AI agents dynamically executing tools based on natural language, with access to sensitive systems."
+        },
+        {
+          "source": "itsnicethat.com",
+          "title": "Review of the Year 2026: Top 25 Branding",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-17T08:01:57.000Z",
+          "sourceId": "8dd0f62af462414c",
+          "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226",
+          "happened": "Its Nice That’s year-end coverage notes the creative industry feels more uncertain than ever.",
+          "changes": "This is context for why governance and review concerns matter in practice.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "You know them, we know them, they’re everywhere."
+        },
         {
           "source": "bsi.bund.de",
           "title": "BSI - KI-Agenten",
@@ -420,24 +509,6 @@
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "Besonders besorgniserregend ist dabei die immer kürzer werdende Zeitspanne zwischen Bekanntwerden einer Schwachstelle und deren Ausnutzung ( Time-to-Exploit ): Im letzten Berichtszeitraum vergingen bis zur ersten bekannt"
-        },
-        {
-          "source": "cheatsheetseries.owasp.org",
-          "title": "AI Agent Security - OWASP Cheat Sheet Series",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-17T05:46:24.314Z",
-          "sourceId": "c6314847413b045d",
-          "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
-          "happened": "OWASP recommends least privilege for agents.",
-          "changes": "It frames permission scoping as a baseline safeguard rather than an optional control.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "Tool Security & Least Privilege &para; Grant agents the minimum tools required for their specific task."
         },
         {
           "source": "reg4tech.com",
@@ -482,6 +553,21 @@
             "12b52e3baec020aa",
             "8f6d530ca6edaf8d",
             "c6314847413b045d",
+            "80d6e8d36d51af1d"
+          ]
+        },
+        {
+          "at": "2026-12-18T05:14:24.965Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet, https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226.",
+          "before": "Yes. The BSI now describes AI agents as systems that act independently, request access to sensitive data and create new risks for accounts and devices, while its annual security report says Germany’s threat landscape has worsened and the time between disclosure and exploitation keeps shrinking. In parallel, reporting on AI-assisted exploits shows attackers using models for vulnerability research, exploit development and target selection. The consequence for design and product teams is that agent features cannot be treated as a UX layer only, because permissioning, auditability and failure modes are now part of the product surface. The evidence is strong on risk, but still uneven on which controls work best.",
+          "after": "Yes. The BSI now describes AI agents as systems that act independently, request access to sensitive data and create new risks for accounts and devices, while its annual security report says Germany’s threat landscape has worsened and the time between disclosure and exploitation keeps shrinking. In parallel, reporting on AI-assisted exploits shows attackers using models for vulnerability research, exploit development and target selection. The consequence for design and product teams is that agent features cannot be treated as a UX layer only, because permissioning, auditability and failure modes are now part of the product surface. The evidence is strong on risk, but still uneven on which controls work best.",
+          "sourceIds": [
+            "c6314847413b045d",
+            "c4522ec264b8e45a",
+            "8dd0f62af462414c",
+            "12b52e3baec020aa",
+            "8f6d530ca6edaf8d",
             "80d6e8d36d51af1d"
           ]
         }
@@ -661,12 +747,12 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-17T05:46:24.314Z",
-  "lastCollectedAt": "2026-12-17T05:46:24.314Z",
-  "crawlCompletedAt": "06:46",
+  "generatedAt": "2026-12-18T05:14:24.965Z",
+  "lastCollectedAt": "2026-12-18T05:14:24.965Z",
+  "crawlCompletedAt": "06:14",
   "finalizedAt": null,
-  "revision": "b3db14eba954",
-  "sourceCount": 39,
+  "revision": "8939d94b4de1",
+  "sourceCount": 36,
   "webSourceCount": 7,
   "teamContributionCount": 8,
   "sourceWarnings": [
