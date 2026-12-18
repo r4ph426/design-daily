@@ -60,6 +60,8 @@ export function applyToolboxReview(before,review,sources,now=new Date()) {
       fields[field]=value.trim();
     }
     if(existing){
+      // Preserve editorial recommendations during automatic source reviews.
+      fields.recommendation = existing.recommendation;
       const diff=editable.filter(field=>existing[field]!==fields[field]).map(field=>({field,before:existing[field],after:fields[field]}));
       if(!diff.length)continue;
       Object.assign(existing,fields,{reviewed});
