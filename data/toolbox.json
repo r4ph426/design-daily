@@ -1,5 +1,5 @@
 {
-  "weekLabel": "Last 7 days · 8 Dec 2026 – 14 Dec 2026",
+  "weekLabel": "Last 7 days · 15 Dec 2026 – 21 Dec 2026",
   "weeklySignals": [],
   "tools": [
     {
@@ -460,10 +460,10 @@
         "Drafting",
         "Review"
       ],
-      "description": "A timeline inside Figma Design for editable keyframe animation, reusable motion styles, and supported Lottie exports. The 30 September release extends its open beta.",
+      "description": "Add that Figma Motion can export animations from Figma Motion to MP4, WebM, GIF, or SVG, with larger-than-1920×1080 or over-30 FPS exports limited to specific paid plans.",
       "verdict": "Worth trying",
       "confidence": "Medium",
-      "reviewed": "17 Dec 2026",
+      "reviewed": "21 Dec 2026",
       "source": "help.figma.com",
       "url": "https://help.figma.com/hc/en-us/articles/41307983648407-Export-animations-from-Figma",
       "access": "Export requires file permission to copy and share. MP4, WebM, GIF, and SVG exports above 1920 × 1080 or 30 FPS require Professional, Education, Organization, or Enterprise.",
@@ -506,10 +506,10 @@
         "Drafting",
         "Creative exploration"
       ],
-      "description": "An open-source UI collection delivered as editable local components through the shadcn registry, with an optional connection through shadcn MCP.",
+      "description": "Add that Iconiq UI can be connected to shadcn MCP so editable components can be installed straight from an AI editor.",
       "verdict": "Watching",
       "confidence": "Medium",
-      "reviewed": "7 Oct 2026",
+      "reviewed": "21 Dec 2026",
       "source": "iconiqui.com",
       "url": "https://iconiqui.com/",
       "access": "Open source; shadcn setup",
@@ -529,10 +529,10 @@
         "UI sketches",
         "Review"
       ],
-      "description": "The Figma agent can connect a library from the file, reference specific components, variables, and styles with @, and use that context to produce outputs aligned to the team system.",
+      "description": "Add that the Figma agent can generate and remix designs, automate busywork, and provide design feedback directly in Figma Design.",
       "verdict": "Worth trying",
       "confidence": "Medium",
-      "reviewed": "9 Nov 2026",
+      "reviewed": "21 Dec 2026",
       "source": "help.figma.com",
       "url": "https://help.figma.com/hc/en-us/articles/37998629035799-Work-with-the-Figma-agent-in-design-files",
       "access": "Figma plan and file access",
@@ -600,13 +600,13 @@
         "UI sketches",
         "Creative exploration"
       ],
-      "description": "The repository provides animated React, Tailwind CSS, and React Native components, plus design briefs and JSON prompts, with examples that include motion, charts, navigation, and other UI patterns.",
+      "description": "Add that this repository provides animated React, Tailwind CSS, and React Native components for AI coding agents, with source code, design briefs, and JSON prompts.",
       "recommendation": "Use one component as a starting point for a single screen or interaction, then verify it fits your stack and motion rules.",
       "access": "Open source",
       "setup": "Project install or registry setup; host details vary",
       "verdict": "Watching",
       "confidence": "Medium",
-      "reviewed": "2 Nov 2026",
+      "reviewed": "21 Dec 2026",
       "source": "github.com",
       "url": "https://github.com/richawo/Design-components-for-AI-agents"
     },
@@ -674,13 +674,13 @@
         "Review",
         "Accessibility"
       ],
-      "description": "This open-source MCP server turns an AI coding agent into a UI designer with a visual canvas, vetted design patterns, and a quality gate before designs are shown.",
+      "description": "Add that this MCP server gives agents a visual canvas, vetted design patterns, and a quality gate before designs are shown, with plain HTML/CSS and open JSON outputs.",
       "recommendation": "Try it on one design iteration that needs a quality gate, then compare the canvas output with your current review criteria.",
       "access": "Open source",
       "setup": "Not stated; MCP client setup required",
       "verdict": "Watching",
       "confidence": "Medium",
-      "reviewed": "16 Nov 2026",
+      "reviewed": "21 Dec 2026",
       "source": "github.com",
       "url": "https://github.com/vicmaster/framesmith"
     },

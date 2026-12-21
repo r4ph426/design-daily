@@ -1,38 +1,78 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "changes": [
     {
       "kind": "changed",
-      "id": "13",
-      "title": "Canva MCP",
-      "url": "https://www.canva.dev/docs/apps/mcp/",
+      "id": "20",
+      "title": "Figma Motion",
+      "url": "https://help.figma.com/hc/en-us/articles/41307983648407-Export-animations-from-Figma",
       "fields": [
         {
           "field": "description",
-          "before": "Canva provides a remote MCP server for AI assistants, and the docs now state it exposes design creation, editing, asset and brand management, library search, export, and commenting through MCP-compatible tools.",
-          "after": "Canva provides a remote MCP server for AI assistants, and the docs state it exposes design creation, editing, asset and brand management, library search, export, and commenting through MCP-compatible tools."
+          "before": "A timeline inside Figma Design for editable keyframe animation, reusable motion styles, and supported Lottie exports. The 30 September release extends its open beta.",
+          "after": "Add that Figma Motion can export animations from Figma Motion to MP4, WebM, GIF, or SVG, with larger-than-1920×1080 or over-30 FPS exports limited to specific paid plans."
         }
       ],
-      "evidence": "it&#x27;s built on the Canva MCP server. The Canva MCP server enables AI assistants to seamlessly interact with Canva&#x27;s design capabilities. By exposing Canva&#x27;s capabilities (including design creation and editing, asset and brand management, library search, export, and commenting) as MCP-compatible tools, you can give your users access"
+      "evidence": "export animations created in Figma Motion to share designs with others, move content between tools, or save copies of your work outside of Figma. Export an animation to MP4, WebM, GIF, or SVG Exporting animations larger than 1920 × 1080 or exceeding 30 FPS requires the Professional , Education , Organization , and Enterprise plans. Top-level"
     },
     {
       "kind": "changed",
-      "id": "16",
-      "title": "UI Design Agent Kit",
-      "url": "https://github.com/muzimu217/ui-design-agent-kit",
+      "id": "23",
+      "title": "Figma agent",
+      "url": "https://help.figma.com/hc/en-us/articles/37998629035799-Work-with-the-Figma-agent-in-design-files",
       "fields": [
         {
-          "field": "recommendation",
-          "before": "Its explicit design contract and browser evidence are promising. The kit is broad and opinionated, so test one bounded workflow before adopting its full tool routing.",
-          "after": "Try it on one design-spec-to-UI loop, then compare the rendered result with the original spec and accessibility requirements."
+          "field": "description",
+          "before": "The Figma agent can connect a library from the file, reference specific components, variables, and styles with @, and use that context to produce outputs aligned to the team system.",
+          "after": "Add that the Figma agent can generate and remix designs, automate busywork, and provide design feedback directly in Figma Design."
         }
       ],
-      "evidence": "，仅保留方法论、证据与论文入口。 简体中文 | English 专门为 UI 设计而设：从口语需求到可验证界面的项目级 AI 设计工作流。 整理需求 · 查找素材 · 确认设计 · 实现交互 · 浏览器验收。 不是通用编码助手，也不是应用脚手架——技能路由、六道门与验收纪律全部围绕\"界面质量\"这一件事闭环。 快速开始 · 线上展厅 · 产品案例 · 使用说明 · 交付标准 工作流成果展厅：展示已收录案例、入口与验证记录，不充当可执行 AI 客户端。 工作流把控：一条有确认节点的 UI 设计与实现流程——真实交付记录逐步回放（睿耳案例 18 步骤），每个节点有状态、有产物、有证据路径，未过门不前进。 产品介绍视频（2 分 45 秒）：由仓库 video-production/ 的"
+      "evidence": "Work with the Figma agent in design files Who can use this feature Starter , Professional , Education (not K-12) , Organization , and Enterprise plans In Figma Design, you can collaborate with an agent to generate and remix designs, automate busywork, and get design feedback. To get started, select any layer on the canvas and click Agents to open"
+    },
+    {
+      "kind": "changed",
+      "id": "22",
+      "title": "Iconiq UI",
+      "url": "https://iconiqui.com/",
+      "fields": [
+        {
+          "field": "description",
+          "before": "An open-source UI collection delivered as editable local components through the shadcn registry, with an optional connection through shadcn MCP.",
+          "after": "Add that Iconiq UI can be connected to shadcn MCP so editable components can be installed straight from an AI editor."
+        }
+      ],
+      "evidence": "happened, not decoration fighting for attention. View components Vercel Open Source Program Install Iconiq UI components straight from your editor. Connect Iconiq UI to shadcn MCP and install editable components straight from your AI editor. Prefer browsing? Explore every component in the marketplace. Set up MCP View marketplace Sponsors Visit"
+    },
+    {
+      "kind": "changed",
+      "id": "auto-33b8e3ab06b7",
+      "title": "Design-components-for-AI-agents",
+      "url": "https://github.com/richawo/Design-components-for-AI-agents",
+      "fields": [
+        {
+          "field": "description",
+          "before": "The repository provides animated React, Tailwind CSS, and React Native components, plus design briefs and JSON prompts, with examples that include motion, charts, navigation, and other UI patterns.",
+          "after": "Add that this repository provides animated React, Tailwind CSS, and React Native components for AI coding agents, with source code, design briefs, and JSON prompts."
+        }
+      ],
+      "evidence": "Repository files navigation README License More items React components for AI coding agents Bring taste to what your agent ships. Animated React, Tailwind CSS and React Native components for Claude Code, Cursor, Codex and other AI coding agents. Every component comes with source code, a design brief and a JSON prompt. Explore components ·"
+    },
+    {
+      "kind": "changed",
+      "id": "auto-3f42ae6014de",
+      "title": "Framesmith uses a visual canvas and quality gate for UI design",
+      "url": "https://github.com/vicmaster/framesmith",
+      "fields": [
+        {
+          "field": "description",
+          "before": "This open-source MCP server turns an AI coding agent into a UI designer with a visual canvas, vetted design patterns, and a quality gate before designs are shown.",
+          "after": "Add that this MCP server gives agents a visual canvas, vetted design patterns, and a quality gate before designs are shown, with plain HTML/CSS and open JSON outputs."
+        }
+      ],
+      "evidence": "review a real design in your browser, agree on it, and only then does the code get written. It works with any MCP client: Claude Code, Codex, Cursor, Windsurf, VS Code, Claude Desktop, Gemini CLI and more. Designs are plain HTML/CSS and open JSON in your repo. MIT licensed. See it at framesmith.dev . The site was designed in framesmith, and its"
     }
   ],
   "warnings": [
-    "Could not verify source: Figma Motion",
-    "Could not verify source: mossaique",
-    "Could not verify source: awesome-ai-agent-skills"
+    "Could not verify source: mossaique"
   ]
 }
