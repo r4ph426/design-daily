@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
   "cadence": "weekly",
-  "weekStart": "2026-12-14",
-  "weekEnd": "2026-12-18",
-  "date": "2026-12-14",
-  "editionNumber": "039",
-  "displayDate": "Week of 2026-12-14",
-  "headline": "This week, **repo-native design** and **MCP control** harden",
-  "summary": "The clearest shift is that AI work is moving from demo surfaces into design repos, approval gates, and runtime inspection. A second thread tightens the practical burden on teams: accessibility and governance now need to be built into faster AI workflows, not repaired after shipping.",
+  "weekStart": "2026-12-21",
+  "weekEnd": "2026-12-25",
+  "date": "2026-12-21",
+  "editionNumber": "040",
+  "displayDate": "Week of 2026-12-21",
+  "headline": "**Repo design** raises **review burden** and **accessibility debt**",
+  "summary": "This week points to product designers moving closer to code, with a new operating model, review burden, and drift checks becoming part of the job. A separate thread shows AI-generated interfaces can speed delivery while widening accessibility risk unless teams add explicit testing and accessible patterns.",
   "questions": [
     {
-      "id": "37",
-      "threadId": "2026-12-14:are-product-designers-being-pulled-into-the-code-repository-as-a",
+      "id": "46",
+      "threadId": "2026-12-21:are-product-designers-being-pulled-into-the-code-repository-as-a",
       "slug": "are-product-designers-being-pulled-into-the-code-repository-as-a",
       "category": "Process",
       "tags": [
@@ -19,19 +19,19 @@
         "UI"
       ],
       "aiLens": true,
-      "editorialTitle": "**Design in repo**",
+      "editorialTitle": "**Design in repo** changes the handoff",
       "question": "Are product designers being pulled into the code repository as AI workflows accelerate?",
-      "answer": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
-      "why": "If your team is considering AI-assisted implementation, this affects staffing, review gates and who owns visual drift.",
-      "uncertainty": "These examples are concentrated in one company and one social post. Broader adoption, long-term quality impacts and whether the same model works outside mobile product teams remain unknown; stronger evidence would be independent case studies across different stacks.",
+      "answer": "Yes, at least in the examples surfaced this week. Babbel says designers now ship directly in the SwiftUI repo with Claude Code, while a second source from GOV.UK describes AI work requiring native app patterns, app-specific research, and earlier design adjustments rather than a traditional handoff. The tradeoff is speed and tighter alignment with implementation, but the bottleneck shifts to review, branch discipline, and who is accountable for drift.",
+      "why": "If your team is moving design into the repo, you will need stronger review rules, clearer ownership, and a shared design system before speed helps instead of confusing delivery.",
+      "uncertainty": "The evidence is still limited to specific organizations and one LinkedIn post plus one government case. I would want broader cross-team reporting or internal adoption data before calling this a general shift.",
       "counts": {
-        "total": 6,
-        "web": 4,
-        "newsletters": 2
+        "total": 2,
+        "web": 2,
+        "newsletters": 0
       },
-      "publisherCount": 5,
-      "firstSeen": "2026-12-14",
-      "lastUpdatedAt": "2026-12-17T05:46:24.314Z",
+      "publisherCount": 2,
+      "firstSeen": "2026-12-21",
+      "lastUpdatedAt": "2026-12-21T05:30:07.897Z",
       "signals": [
         {
           "source": "linkedin.com",
@@ -40,402 +40,74 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-18",
-          "publishedAt": "2026-12-18T12:46:38.364Z",
+          "timing": "2026-12-21",
+          "publishedAt": "2026-12-21T05:30:09.660Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
-          "happened": "Babbel says product designers no longer prototype beside the product and instead design directly in the SwiftUI repo with Claude Code.",
-          "changes": "Design work shifts into the codebase, with machine-readable components, branch status visibility, drift checks and screenshot comparisons used to keep output aligned.",
+          "happened": "Babbel’s product designers moved from prototyping beside the product to designing directly in the SwiftUI repo with Claude Code.",
+          "changes": "The post says the tooling was easy, but the operating model and review burden were the hard parts, and a machine-readable design system was required.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "They design directly in our SwiftUI repo with Claude Code."
+          "evidence": "Ralf Chille 1mo Report this post At Babbel , our product designers no longer prototype next to the product."
         },
         {
-          "source": "openai.com",
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex | OpenAI",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research",
-            "web crawl"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-16T11:43:11.777Z",
-          "sourceId": "5434977b39764cde",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex/?from=bd_signal",
-          "happened": "OpenAI says the designer can create a preview, open a PR and ship the change herself.",
-          "changes": "This adds an independent example of a designer shipping through a repository workflow.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "She can create a working preview, refine it, open a pull request, and ship the change herself."
-        },
-        {
-          "source": "vanjek.co",
-          "title": "AI Design process ⁘ George Vanjek",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-15T12:45:38.000Z",
-          "sourceId": "550d26165a945980",
-          "url": "https://vanjek.co/bits/design-process",
-          "happened": "A designer describes moving from sketching to sandboxed prototypes.",
-          "changes": "This supports the broader pattern of design execution moving closer to code.",
-          "verdict": "Read",
-          "role": "Context",
-          "evidence": "Sandbox When I think it’s ready, I build a fully coded prototype."
-        },
-        {
-          "source": "openai.com",
-          "title": "At CodeRabbit, a designer turns ideas into software with Codex | OpenAI",
+          "source": "insidegovuk.blog.gov.uk",
+          "title": "Designing GOV.UK Chat for the GOV.UK app – Inside GOV.UK",
           "kind": "Web",
           "discoveryKinds": [
             "web research"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
-          "firstCollectedAt": "2026-12-15T19:30:17.989Z",
-          "sourceId": "5410625b4f9dcddc",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "happened": "OpenAI’s CodeRabbit story says a product designer can take ideas to customers with Codex.",
-          "changes": "The designer creates a live preview, opens a PR and ships the change herself.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "At CodeRabbit, Isabella takes her designs all the way to customers with Codex ⁠ ."
-        },
-        {
-          "source": "maggieappleton.com",
-          "title": "Speculative Design in Unreasonable Times",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "2026-12-09",
-          "publishedAt": "2026-12-09T00:00:00.000Z",
-          "firstCollectedAt": "2026-12-15T12:45:38.000Z",
-          "sourceId": "3bda51816aad5c23",
-          "url": "https://maggieappleton.com/unreasonable-times",
-          "happened": "Maggie Appleton argues designers need speculative habits as AI capabilities shift faster than design cycles.",
-          "changes": "This supports the idea that design practice is being pulled toward earlier and more adaptive judgment, though not specifically repo work.",
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "968610a4a2b6b46e",
+          "url": "https://insidegovuk.blog.gov.uk/2026/08/19/designing-gov-uk-chat-for-the-gov-uk-app",
+          "happened": "GOV.UK said designing a live AI conversational experience required different skills than other GDS work.",
+          "changes": "The team adapted designs through app-specific patterns, user research rounds, and small-scale testing rather than relying on a static handoff.",
           "verdict": "Read",
           "role": "Context",
-          "evidence": "I gave a talk at LGTM, GitHub’s internal design conference, about what it means to do design when AI capabilities are shifting faster than our design cycles."
-        },
-        {
-          "source": "smashingmagazine.com",
-          "title": "How To Make Your Design System Documentation AI-Ready — Smashing Magazine",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "2026-12-08",
-          "publishedAt": "2026-12-08T10:00:00.000Z",
-          "firstCollectedAt": "2026-12-14T13:57:20.438Z",
-          "sourceId": "1cdc694c9fe5e798",
-          "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
-          "happened": "A Smashing Magazine piece argues that agent-ready design system docs can be audited with tools like DS ARC.",
-          "changes": "This frames documentation as an input to code generation and review, reinforcing why repo-adjacent workflows need better source-of-truth discipline.",
-          "verdict": "Read",
-          "role": "Context",
-          "evidence": "It gives you an audit of machine-readability using a rubric based on the Design System Documentation Spec, and provides you with the transcripts of how the agents ran against your documentation."
+          "evidence": "Designing for a live, conversation-based interaction with a generative AI system is very different to other things we design at GDS and requires different skills."
         }
       ],
       "further": [],
       "history": [
         {
-          "at": "2026-12-14T13:57:20.438Z",
+          "at": "2026-12-21T05:30:07.897Z",
           "kind": "New",
-          "reason": "New current evidence shows designers shipping through PRs and in-repo workflows, which changes how teams organize review and ownership.",
+          "reason": "Current evidence materially introduces designers shipping through PRs and repo-based workflow changes, which alters operating models and review burden.",
           "before": null,
-          "after": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
+          "after": "Yes, at least in the examples surfaced this week. Babbel says designers now ship directly in the SwiftUI repo with Claude Code, while a second source from GOV.UK describes AI work requiring native app patterns, app-specific research, and earlier design adjustments rather than a traditional handoff. The tradeoff is speed and tighter alignment with implementation, but the bottleneck shifts to review, branch discipline, and who is accountable for drift.",
           "sourceIds": [
             "1778518010abc466",
-            "1cdc694c9fe5e798"
-          ]
-        },
-        {
-          "at": "2026-12-15T19:30:17.989Z",
-          "kind": "Evidence added",
-          "reason": "Answer retained verbatim. Added verified citations: https://openai.com/business/customer-stories/coderabbit-design-production-codex, https://maggieappleton.com/unreasonable-times.",
-          "before": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
-          "after": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
-          "sourceIds": [
-            "1778518010abc466",
-            "5410625b4f9dcddc",
-            "3bda51816aad5c23",
-            "1cdc694c9fe5e798"
-          ]
-        },
-        {
-          "at": "2026-12-16T11:43:11.777Z",
-          "kind": "Evidence added",
-          "reason": "Answer retained verbatim. Added verified citations: https://openai.com/business/customer-stories/coderabbit-design-production-codex/?from=bd_signal.",
-          "before": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
-          "after": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
-          "sourceIds": [
-            "1778518010abc466",
-            "5434977b39764cde",
-            "5410625b4f9dcddc",
-            "3bda51816aad5c23",
-            "1cdc694c9fe5e798"
-          ]
-        },
-        {
-          "at": "2026-12-17T05:46:24.314Z",
-          "kind": "Evidence added",
-          "reason": "Answer retained verbatim. Added verified citations: https://vanjek.co/bits/design-process.",
-          "before": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
-          "after": "Yes, at least in some product teams. Babbel says designers now work directly in the SwiftUI repo with Claude Code, supported by machine-readable components, drift checks and screenshot comparisons, while a separate write-up argues the review burden shifts once designers ship through PRs. The practical consequence is that design quality control moves from handoff to code review, so designers need stronger repo literacy and clearer ownership rules. The evidence is still narrow, but it shows a real operating-model change rather than a tooling stunt.",
-          "sourceIds": [
-            "1778518010abc466",
-            "5434977b39764cde",
-            "550d26165a945980",
-            "5410625b4f9dcddc",
-            "3bda51816aad5c23",
-            "1cdc694c9fe5e798"
+            "968610a4a2b6b46e"
           ]
         }
       ]
     },
     {
-      "id": "42",
-      "threadId": "2026-12-14:do-ai-agents-increase-the-governance-burden-enough-to-change-ent",
-      "slug": "do-ai-agents-increase-the-governance-burden-enough-to-change-ent",
-      "category": "Process",
-      "tags": [
-        "Process",
-        "UX"
-      ],
-      "aiLens": true,
-      "editorialTitle": "**Security burden**",
-      "question": "Do AI agents increase the governance burden enough to change enterprise security work?",
-      "answer": "Yes. The BSI now describes AI agents as systems that act independently, request access to sensitive data and create new risks for accounts and devices, while its annual security report says Germany’s threat landscape has worsened and the time between disclosure and exploitation keeps shrinking. In parallel, reporting on AI-assisted exploits shows attackers using models for vulnerability research, exploit development and target selection. The consequence for design and product teams is that agent features cannot be treated as a UX layer only, because permissioning, auditability and failure modes are now part of the product surface. The evidence is strong on risk, but still uneven on which controls work best.",
-      "why": "If you ship agentic features, security review now affects UX, permission design and release timing.",
-      "uncertainty": "The current sources establish rising risk and stronger oversight pressure, but not a single best practice for product teams. Stronger evidence would be independent evaluations of which permission models, logging patterns and review gates actually reduce misuse without killing usability.",
-      "counts": {
-        "total": 7,
-        "web": 3,
-        "newsletters": 4
-      },
-      "publisherCount": 5,
-      "firstSeen": "2026-12-15",
-      "lastUpdatedAt": "2026-12-18T12:46:36.920Z",
-      "signals": [
-        {
-          "source": "cheatsheetseries.owasp.org",
-          "title": "AI Agent Security - OWASP Cheat Sheet Series",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research",
-            "web crawl"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-17T05:46:24.314Z",
-          "sourceId": "c6314847413b045d",
-          "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
-          "happened": "OWASP recommends least privilege for agents.",
-          "changes": "It frames permission scoping as a baseline safeguard rather than an optional control.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "Tool Security & Least Privilege &para; Grant agents the minimum tools required for their specific task."
-        },
-        {
-          "source": "cheatsheetseries.owasp.org",
-          "title": "MCP Security - OWASP Cheat Sheet Series",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research",
-            "web crawl"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-18T05:14:24.965Z",
-          "sourceId": "c4522ec264b8e45a",
-          "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
-          "happened": "OWASP says MCP introduces a new attack surface because agents dynamically execute tools with access to sensitive systems.",
-          "changes": "That links protocol design directly to governance burden.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "However, MCP introduces a fundamentally new attack surface: AI agents dynamically executing tools based on natural language, with access to sensitive systems."
-        },
-        {
-          "source": "developers.openai.com",
-          "title": "MCP servers | OpenAI API",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-18T12:46:36.920Z",
-          "sourceId": "8f086a24d994e466",
-          "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp",
-          "happened": "OpenAI says MCP tool calls can be automatically allowed or approval-gated.",
-          "changes": "That confirms the need for explicit control points in product design.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "These tool calls can either be allowed automatically, or restricted with explicit approval required by you as the developer."
-        },
-        {
-          "source": "itsnicethat.com",
-          "title": "Review of the Year 2026: Top 25 Branding",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-17T08:01:57.000Z",
-          "sourceId": "8dd0f62af462414c",
-          "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226",
-          "happened": "Its Nice That’s year-end coverage notes the creative industry feels more uncertain than ever.",
-          "changes": "This is context for why governance and review concerns matter in practice.",
-          "verdict": "Read",
-          "role": "Context",
-          "evidence": "You know them, we know them, they’re everywhere."
-        },
-        {
-          "source": "bsi.bund.de",
-          "title": "BSI - KI-Agenten",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-15T04:02:48.000Z",
-          "sourceId": "12b52e3baec020aa",
-          "url": "https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Technologien_sicher_gestalten/Kuenstliche-Intelligenz/KI-Agenten/ki-agenten_node.html",
-          "happened": "The BSI defines AI agents as systems that act independently in the digital world.",
-          "changes": "It says agents can research online, send email and use other software to complete tasks.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "KI -Agenten gehen einen entscheidenden Schritt weiter: Sie führen von Nutzerinnen und Nutzern erstellte Aufgaben im Grunde selbstständig und in mehreren Schritten aus, ohne dass eine Person jeden Schritt einzeln bestätig"
-        },
-        {
-          "source": "bsi.bund.de",
-          "title": "BSI - Presse - BSI-Jahreslagebericht: Cybersicherheitslage in Deutschland ist angespannt bis kritisch",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-15T04:02:48.000Z",
-          "sourceId": "8f6d530ca6edaf8d",
-          "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261119_Lagebericht.html",
-          "happened": "The BSI says the time from vulnerability disclosure to exploitation is getting shorter.",
-          "changes": "This raises the operational pressure on teams shipping connected or agentic products.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "Besonders besorgniserregend ist dabei die immer kürzer werdende Zeitspanne zwischen Bekanntwerden einer Schwachstelle und deren Ausnutzung ( Time-to-Exploit ): Im letzten Berichtszeitraum vergingen bis zur ersten bekannt"
-        },
-        {
-          "source": "reg4tech.com",
-          "title": "Google discovers weaponized zero-day exploits created with AI – Reg4Tech",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-15T04:02:48.000Z",
-          "sourceId": "80d6e8d36d51af1d",
-          "url": "https://reg4tech.com/google-discovers-weaponized-zero-day-exploits-created-with-ai",
-          "happened": "GTIG says it found evidence of a zero-day exploit developed with AI help.",
-          "changes": "This shows attackers are already using AI in exploit workflows, not just in generic assistance.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "The Google Threat Intelligence Group (GTIG) today released evidence of a zero-day exploit developed by a cybercriminal group with the help of AI."
-        }
-      ],
-      "further": [],
-      "history": [
-        {
-          "at": "2026-12-15T19:30:17.989Z",
-          "kind": "New",
-          "reason": "New public security guidance and incident reporting make agent risk a live product-design constraint, not just a concept discussion.",
-          "before": null,
-          "after": "Yes. The BSI now describes AI agents as systems that act independently, request access to sensitive data and create new risks for accounts and devices, while its annual security report says Germany’s threat landscape has worsened and the time between disclosure and exploitation keeps shrinking. In parallel, reporting on AI-assisted exploits shows attackers using models for vulnerability research, exploit development and target selection. The consequence for design and product teams is that agent features cannot be treated as a UX layer only, because permissioning, auditability and failure modes are now part of the product surface. The evidence is strong on risk, but still uneven on which controls work best.",
-          "sourceIds": [
-            "12b52e3baec020aa",
-            "8f6d530ca6edaf8d",
-            "80d6e8d36d51af1d"
-          ]
-        },
-        {
-          "at": "2026-12-17T05:46:24.314Z",
-          "kind": "Evidence added",
-          "reason": "Answer retained verbatim. Added verified citations: https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html.",
-          "before": "Yes. The BSI now describes AI agents as systems that act independently, request access to sensitive data and create new risks for accounts and devices, while its annual security report says Germany’s threat landscape has worsened and the time between disclosure and exploitation keeps shrinking. In parallel, reporting on AI-assisted exploits shows attackers using models for vulnerability research, exploit development and target selection. The consequence for design and product teams is that agent features cannot be treated as a UX layer only, because permissioning, auditability and failure modes are now part of the product surface. The evidence is strong on risk, but still uneven on which controls work best.",
-          "after": "Yes. The BSI now describes AI agents as systems that act independently, request access to sensitive data and create new risks for accounts and devices, while its annual security report says Germany’s threat landscape has worsened and the time between disclosure and exploitation keeps shrinking. In parallel, reporting on AI-assisted exploits shows attackers using models for vulnerability research, exploit development and target selection. The consequence for design and product teams is that agent features cannot be treated as a UX layer only, because permissioning, auditability and failure modes are now part of the product surface. The evidence is strong on risk, but still uneven on which controls work best.",
-          "sourceIds": [
-            "12b52e3baec020aa",
-            "8f6d530ca6edaf8d",
-            "c6314847413b045d",
-            "80d6e8d36d51af1d"
-          ]
-        },
-        {
-          "at": "2026-12-18T05:14:24.965Z",
-          "kind": "Evidence added",
-          "reason": "Answer retained verbatim. Added verified citations: https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet, https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226.",
-          "before": "Yes. The BSI now describes AI agents as systems that act independently, request access to sensitive data and create new risks for accounts and devices, while its annual security report says Germany’s threat landscape has worsened and the time between disclosure and exploitation keeps shrinking. In parallel, reporting on AI-assisted exploits shows attackers using models for vulnerability research, exploit development and target selection. The consequence for design and product teams is that agent features cannot be treated as a UX layer only, because permissioning, auditability and failure modes are now part of the product surface. The evidence is strong on risk, but still uneven on which controls work best.",
-          "after": "Yes. The BSI now describes AI agents as systems that act independently, request access to sensitive data and create new risks for accounts and devices, while its annual security report says Germany’s threat landscape has worsened and the time between disclosure and exploitation keeps shrinking. In parallel, reporting on AI-assisted exploits shows attackers using models for vulnerability research, exploit development and target selection. The consequence for design and product teams is that agent features cannot be treated as a UX layer only, because permissioning, auditability and failure modes are now part of the product surface. The evidence is strong on risk, but still uneven on which controls work best.",
-          "sourceIds": [
-            "c6314847413b045d",
-            "c4522ec264b8e45a",
-            "8dd0f62af462414c",
-            "12b52e3baec020aa",
-            "8f6d530ca6edaf8d",
-            "80d6e8d36d51af1d"
-          ]
-        },
-        {
-          "at": "2026-12-18T12:46:36.920Z",
-          "kind": "Evidence added",
-          "reason": "Answer retained verbatim. Added verified citations: https://developers.openai.com/api/docs/guides/tools-connectors-mcp.",
-          "before": "Yes. The BSI now describes AI agents as systems that act independently, request access to sensitive data and create new risks for accounts and devices, while its annual security report says Germany’s threat landscape has worsened and the time between disclosure and exploitation keeps shrinking. In parallel, reporting on AI-assisted exploits shows attackers using models for vulnerability research, exploit development and target selection. The consequence for design and product teams is that agent features cannot be treated as a UX layer only, because permissioning, auditability and failure modes are now part of the product surface. The evidence is strong on risk, but still uneven on which controls work best.",
-          "after": "Yes. The BSI now describes AI agents as systems that act independently, request access to sensitive data and create new risks for accounts and devices, while its annual security report says Germany’s threat landscape has worsened and the time between disclosure and exploitation keeps shrinking. In parallel, reporting on AI-assisted exploits shows attackers using models for vulnerability research, exploit development and target selection. The consequence for design and product teams is that agent features cannot be treated as a UX layer only, because permissioning, auditability and failure modes are now part of the product surface. The evidence is strong on risk, but still uneven on which controls work best.",
-          "sourceIds": [
-            "c6314847413b045d",
-            "c4522ec264b8e45a",
-            "8f086a24d994e466",
-            "8dd0f62af462414c",
-            "12b52e3baec020aa",
-            "8f6d530ca6edaf8d",
-            "80d6e8d36d51af1d"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "45",
-      "threadId": "2026-12-14:are-faster-ai-generated-interfaces-creating-a-new-accessibility-",
+      "id": "47",
+      "threadId": "2026-12-21:are-faster-ai-generated-interfaces-creating-a-new-accessibility-",
       "slug": "are-faster-ai-generated-interfaces-creating-a-new-accessibility-",
       "category": "UI",
       "tags": [
         "UI",
-        "UX"
+        "Process"
       ],
       "aiLens": true,
-      "editorialTitle": "**Accessibility debt**",
+      "editorialTitle": "**Accessibility debt** comes with faster AI code",
       "question": "Are faster AI-generated interfaces creating a new accessibility debt for teams?",
-      "answer": "Likely yes, based on the evidence this week. Smashing Magazine argues that vibe coding pushes teams to ship visually functional code that still misses contrast, labels and semantic structure, and ties that to testing limits and legal risk. The practical consequence is that accessibility has to move earlier into prompts, review checklists and automated tests, because cleanup after the fact is likely to be slower and more expensive. The sources are suggestive, not definitive, on real-world frequency.",
-      "why": "If your team uses AI to speed delivery, accessibility needs to be built into prompts and review, not patched later.",
-      "uncertainty": "It is not yet clear how often AI-generated defects exceed ordinary handoff mistakes, or which mix of prompt constraints, linting and human review actually prevents them. Stronger evidence would be independent audits comparing accessibility outcomes across AI-assisted and conventional production work. These examples come from a single publisher and do not establish an industry-wide trend.",
+      "answer": "Yes, the week’s evidence points that way. Smashing Magazine argues that vibe-coded output can look functional while missing semantic structure, alt text, contrast, and other accessibility needs, and GOV.UK’s chat work shows teams already having to solve text-size and screen-reader issues during implementation. The practical consequence is that speed alone is not a gain unless prompt, review, and testing steps explicitly catch accessibility failures before they ship.",
+      "why": "You cannot treat AI-assisted UI speed as a net win unless accessibility checks are built into the workflow, otherwise remediation and compliance work will land later.",
+      "uncertainty": "The Smashing piece summarizes research rather than presenting a new controlled study in this packet, and the GOV.UK example is a single service case. Better evidence would be comparative testing across multiple teams and outcomes over time.",
       "counts": {
-        "total": 1,
-        "web": 1,
+        "total": 3,
+        "web": 3,
         "newsletters": 0
       },
-      "publisherCount": 1,
-      "firstSeen": "2026-12-18",
-      "lastUpdatedAt": "2026-12-18T12:46:36.920Z",
+      "publisherCount": 3,
+      "firstSeen": "2026-12-21",
+      "lastUpdatedAt": "2026-12-21T05:30:07.897Z",
       "signals": [
         {
           "source": "smashingmagazine.com",
@@ -449,405 +121,152 @@
           "firstCollectedAt": "2026-12-18T05:14:24.965Z",
           "sourceId": "36e21eadc93041a6",
           "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
-          "happened": "The article says delivery may be faster, but accessibility debt accumulates.",
-          "changes": "It links AI-generated output to missed usability details for assistive tech users.",
+          "happened": "The article says faster delivery can create accessibility debt because models miss what makes a UI usable for disabled users.",
+          "changes": "It frames accessibility debt as a direct tradeoff of speed when teams rely on vibe coding without rigorous auditing.",
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "Delivery times may be faster, but accessibility debt accumulates because large language models miss what makes a user interface usable for people with disabilities."
+        },
+        {
+          "source": "insidegovuk.blog.gov.uk",
+          "title": "Designing GOV.UK Chat for the GOV.UK app – Inside GOV.UK",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "968610a4a2b6b46e",
+          "url": "https://insidegovuk.blog.gov.uk/2026/08/19/designing-gov-uk-chat-for-the-gov-uk-app",
+          "happened": "GOV.UK said the chat app introduced new accessibility challenges.",
+          "changes": "The team had to ensure controls worked with larger text and announced character limits to screen readers like VoiceOver and TalkBack.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "We also needed to address new accessibility challenges."
+        },
+        {
+          "source": "w3.org",
+          "title": "Accessibility Conformance Testing (ACT) Overview | Web Accessibility Initiative (WAI) | W3C",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "b60b222bfbc7055a",
+          "url": "https://www.w3.org/WAI/standards-guidelines/act",
+          "happened": "W3C’s ACT overview describes automated, semi-automated, and manual accessibility testing.",
+          "changes": "That establishes the testing categories teams need if they want to catch accessibility problems before release.",
+          "verdict": "Track",
+          "role": "Context",
+          "evidence": "These test rules address automated, semi-automated, and manual testing."
         }
       ],
       "further": [],
       "history": [
         {
-          "at": "2026-12-18T12:46:36.920Z",
+          "at": "2026-12-21T05:30:07.897Z",
           "kind": "New",
-          "reason": "A current accessibility-specific report adds a distinct UI consequence that was not covered by the existing questions.",
+          "reason": "Fresh evidence directly links AI-generated output to accessibility failures and shows concrete accessible chat design work, which strengthens the earlier concern into a current question.",
           "before": null,
-          "after": "Likely yes, based on the evidence this week. Smashing Magazine argues that vibe coding pushes teams to ship visually functional code that still misses contrast, labels and semantic structure, and ties that to testing limits and legal risk. The practical consequence is that accessibility has to move earlier into prompts, review checklists and automated tests, because cleanup after the fact is likely to be slower and more expensive. The sources are suggestive, not definitive, on real-world frequency.",
+          "after": "Yes, the week’s evidence points that way. Smashing Magazine argues that vibe-coded output can look functional while missing semantic structure, alt text, contrast, and other accessibility needs, and GOV.UK’s chat work shows teams already having to solve text-size and screen-reader issues during implementation. The practical consequence is that speed alone is not a gain unless prompt, review, and testing steps explicitly catch accessibility failures before they ship.",
           "sourceIds": [
-            "36e21eadc93041a6"
+            "36e21eadc93041a6",
+            "968610a4a2b6b46e",
+            "b60b222bfbc7055a"
           ]
         }
       ]
-    }
-  ],
-  "retiredQuestions": [
+    },
     {
-      "id": "38",
-      "threadId": "2026-12-14:are-design-system-docs-becoming-operational-input-for-ai-tools",
-      "slug": "are-design-system-docs-becoming-operational-input-for-ai-tools",
+      "id": "48",
+      "threadId": "2026-12-21:do-ai-agents-increase-the-governance-burden-enough-to-change-ent",
+      "slug": "do-ai-agents-increase-the-governance-burden-enough-to-change-ent",
       "category": "Process",
       "tags": [
         "Process",
-        "UI"
+        "Culture"
       ],
       "aiLens": true,
-      "editorialTitle": "**AI-ready docs**",
-      "question": "Are design system docs becoming operational input for AI tools?",
-      "answer": "Yes, and the evidence is stronger than just vendor hype. Smashing Magazine reports on an audit of around 1,000 agent runs and says teams are already using AI widely, with many seeing UI built outside the design system and only 17% rating their documentation as very AI-ready. The concrete consequence is that documentation is no longer just reference material, it is becoming executable operational input that affects consistency, governance and what agents generate. That raises the bar for token naming, component clarity and examples that machines can reliably parse.",
-      "why": "If docs become machine input, documentation quality directly affects product consistency and AI output quality.",
-      "uncertainty": "The main evidence comes from one article and one survey cited inside it, so the scale is uncertain. It is not yet clear which documentation patterns actually improve outcomes most, or how quickly this changes non-design-system teams; a wider set of independent audits would change the answer.",
+      "editorialTitle": "**AI agents** increase the governance load",
+      "question": "Do AI agents increase the governance burden enough to change enterprise security work?",
+      "answer": "The public evidence this week says yes, but narrowly. W3C’s Linked Web Storage work says centralized personal data has worsened security and privacy challenges and that AI agents can unlock value only if users keep control over how data is used, while the government AI design kit adds that products need explicit heuristics for accessibility, clarity, and friction when humans and agents share workflows. That suggests security and governance can no longer sit only at infrastructure level; product teams will need stronger data-control, review, and policy boundaries inside the experience itself.",
+      "why": "If AI agents are in your product roadmap, security and design can’t remain separate conversations. You will need clearer data boundaries and governance patterns in the product, not just in policy.",
+      "uncertainty": "The evidence here is mostly standards and design guidance, not enterprise deployment data. I would want more examples of production AI agents changing security operating models before claiming widespread change.",
       "counts": {
         "total": 2,
         "web": 2,
         "newsletters": 0
       },
       "publisherCount": 2,
-      "firstSeen": "2026-12-14",
-      "lastUpdatedAt": "2026-12-14T13:57:20.438Z",
+      "firstSeen": "2026-12-21",
+      "lastUpdatedAt": "2026-12-21T05:30:07.897Z",
       "signals": [
         {
-          "source": "smashingmagazine.com",
-          "title": "How To Make Your Design System Documentation AI-Ready — Smashing Magazine",
+          "source": "w3.org",
+          "title": "Linked Web Storage: towards a more decentralized web | 2026 | Blog | W3C",
           "kind": "Web",
           "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "2026-12-08",
-          "publishedAt": "2026-12-08T10:00:00.000Z",
-          "firstCollectedAt": "2026-12-14T13:57:20.438Z",
-          "sourceId": "1cdc694c9fe5e798",
-          "url": "https://www.smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready",
-          "happened": "Luke Murphy describes around 1,000 agent runs against design system documentation.",
-          "changes": "The test turns documentation into a machine-facing surface and gives a practical method for evaluating how agents read it.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page."
-        },
-        {
-          "source": "github.com",
-          "title": "oak-open-curriculum-ecosystem/docs/architecture/architectural-decisions/148-design-token-architecture.md at main · oaknational/oak-open-curriculum-ecosystem · GitHub",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-14T13:57:20.438Z",
-          "sourceId": "095d8c9e0720f65b",
-          "url": "https://github.com/oaknational/oak-open-curriculum-ecosystem/blob/main/docs/architecture/architectural-decisions/148-design-token-architecture.md",
-          "happened": "Oak’s architecture decision adopts DTCG JSON as the source format for all design tokens.",
-          "changes": "This shows another team treating structured design data as a source of truth for downstream systems, though not specifically AI agents.",
-          "verdict": "Read",
-          "role": "Context",
-          "evidence": "Decision Source Format: DTCG JSON Adopt the W3C Design Tokens Community Group (DTCG) JSON format as the source format for all design tokens."
-        }
-      ],
-      "further": [],
-      "history": [
-        {
-          "at": "2026-12-14T13:57:20.438Z",
-          "kind": "New",
-          "reason": "New current evidence connects documentation quality to agent behavior and design-system drift, making this a live process issue.",
-          "before": null,
-          "after": "Yes, and the evidence is stronger than just vendor hype. Smashing Magazine reports on an audit of around 1,000 agent runs and says teams are already using AI widely, with many seeing UI built outside the design system and only 17% rating their documentation as very AI-ready. The concrete consequence is that documentation is no longer just reference material, it is becoming executable operational input that affects consistency, governance and what agents generate. That raises the bar for token naming, component clarity and examples that machines can reliably parse.",
-          "sourceIds": [
-            "1cdc694c9fe5e798",
-            "095d8c9e0720f65b"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "39",
-      "threadId": "2026-12-14:are-brand-and-publication-teams-still-choosing-slower-more-tacti",
-      "slug": "are-brand-and-publication-teams-still-choosing-slower-more-tacti",
-      "category": "Culture",
-      "tags": [
-        "Culture",
-        "Process"
-      ],
-      "aiLens": false,
-      "editorialTitle": "**Handmade systems**",
-      "question": "Are brand and publication teams still choosing slower, more tactile making over automation?",
-      "answer": "Yes, but mostly in carefully scoped cultural and brand projects rather than as a broad industry reversal. Wedge’s Ojala packaging, No Ideas’ Book Ideas imprint and Void’s anniversary profile all describe deliberately slow, hand-made, or self-funded processes that trade speed for texture, authorship and stronger cultural fit. The design consequence is that craft is being used as a strategic differentiator, especially where the product’s story depends on specificity and trust. This is not evidence that automation is fading, only that some teams are choosing hand-built process because it creates a clearer point of view.",
-      "why": "This affects when to use automation versus craft as a differentiator in your own brand systems and editorial work.",
-      "uncertainty": "These are illustrative case studies from one media outlet, not a market-wide sample. What remains unknown is whether this craft-first approach is commercially durable at scale, and whether it spreads beyond niche cultural work; broader comparative evidence would change the answer.",
-      "counts": {
-        "total": 3,
-        "web": 0,
-        "newsletters": 3
-      },
-      "publisherCount": 1,
-      "firstSeen": "2026-12-14",
-      "lastUpdatedAt": "2026-12-14T13:57:20.438Z",
-      "signals": [
-        {
-          "source": "itsnicethat.com",
-          "title": "The illustration and type on Wedge’s Ojala packaging was hand drawn by a third generation Mexican signpainter",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-14T08:02:01.000Z",
-          "sourceId": "f5c173c7ef6105a0",
-          "url": "https://www.itsnicethat.com/articles/wedge-ojala-branding-project-101226",
-          "happened": "Wedge says hand-painted typography took time and required back-and-forth to standardize a chaotic approach.",
-          "changes": "The final brand relies on deliberate manual work and coordination, showing craft as part of the brand system rather than decoration.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "The process of bringing in any hand-made element to a project takes time, but especially with something like hand-painted typography."
-        },
-        {
-          "source": "itsnicethat.com",
-          "title": "Design harder, print slower: No Ideas’ publishing imprint is book design with artistic freedom",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-14T08:02:01.000Z",
-          "sourceId": "6079a8e1c4ad4552",
-          "url": "https://www.itsnicethat.com/articles/no-ideas-book-ideas-graphic-design-project-071226",
-          "happened": "No Ideas says new technology prioritizes speed over time, care and detail.",
-          "changes": "The studio frames slower making as a conscious counter-position, with books and physical outcomes demanding time.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "“Everything is changing because of new technology, but these tools prioritise speed over time, care and attention to detail."
-        },
-        {
-          "source": "itsnicethat.com",
-          "title": "Ten years of Void: The Athens-based publisher making beautiful, unusual books",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-14T08:02:01.000Z",
-          "sourceId": "a21f58a0cec219a4",
-          "url": "https://www.itsnicethat.com/articles/void-photography-publication-discover-081226",
-          "happened": "Void published a Price Transparency Guide explaining how books are made and how readers can sustain them.",
-          "changes": "This links process transparency to support and positioning, showing that production choices can become part of the product story.",
-          "verdict": "Read",
-          "role": "Context",
-          "evidence": "They recently published a Price Transparency Guide on their website, to explain how the books are made and how readers’ support can sustain them as independent publishers."
-        }
-      ],
-      "further": [],
-      "history": [
-        {
-          "at": "2026-12-14T13:57:20.438Z",
-          "kind": "New",
-          "reason": "New evidence from independent projects shows deliberate resistance to speed and automation in selected brand and publication workflows.",
-          "before": null,
-          "after": "Yes, but mostly in carefully scoped cultural and brand projects rather than as a broad industry reversal. Wedge’s Ojala packaging, No Ideas’ Book Ideas imprint and Void’s anniversary profile all describe deliberately slow, hand-made, or self-funded processes that trade speed for texture, authorship and stronger cultural fit. The design consequence is that craft is being used as a strategic differentiator, especially where the product’s story depends on specificity and trust. This is not evidence that automation is fading, only that some teams are choosing hand-built process because it creates a clearer point of view.",
-          "sourceIds": [
-            "f5c173c7ef6105a0",
-            "6079a8e1c4ad4552",
-            "a21f58a0cec219a4"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "41",
-      "threadId": "2026-12-14:are-interoperable-context-standards-becoming-the-new-control-poi",
-      "slug": "are-interoperable-context-standards-becoming-the-new-control-poi",
-      "category": "Process",
-      "tags": [
-        "Process",
-        "UI"
-      ],
-      "aiLens": true,
-      "editorialTitle": "**Agent context**",
-      "question": "Are interoperable context standards becoming the new control point for agent workflows?",
-      "answer": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
-      "why": "If context becomes portable, your design system, specs and workflow artifacts need to work across multiple agents, not one.",
-      "uncertainty": "This is still mostly platform capability and position-setting, not proof of broad adoption. What remains unknown is how many teams will standardize on these interfaces, which artifacts prove most reusable, and whether agent-to-agent portability meaningfully improves shipping outcomes.",
-      "counts": {
-        "total": 6,
-        "web": 5,
-        "newsletters": 1
-      },
-      "publisherCount": 4,
-      "firstSeen": "2026-12-15",
-      "lastUpdatedAt": "2026-12-18T05:14:24.965Z",
-      "signals": [
-        {
-          "source": "developers.figma.com",
-          "title": "Introduction | Developer Docs",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research",
             "web crawl"
           ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-15T19:30:17.989Z",
-          "sourceId": "4c9fca65b0ec4e42",
-          "url": "https://developers.figma.com/docs/figma-mcp-server",
-          "happened": "Figma says its MCP server brings design context into AI workflows.",
-          "changes": "Agents can write native Figma content, use the design system as source of truth, and generate designs from live UI.",
+          "timing": "2026-12-17",
+          "publishedAt": "2026-12-17T14:14:00.000Z",
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "dc9fe39be8390f87",
+          "url": "https://www.w3.org/blog/2026/linked-web-storage-towards-a-more-decentralized-web",
+          "happened": "W3C says centralized personal data has long created security and privacy challenges, amplified by AI progress.",
+          "changes": "The post frames linked storage as a way to keep users in control while still enabling AI agents to use data.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "It gives AI agents the design context they need to generate code from your Figma files, and lets agents write native Figma content back to the canvas."
+          "evidence": "Centralization of personal data has long created security and privacy challenges, which have only become more acute recently with the progress of AI."
         },
         {
-          "source": "developers.openai.com",
-          "title": "MCP connections | OpenAI API",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research",
-            "web crawl"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-17T05:46:24.314Z",
-          "sourceId": "32bc492fa7c95d3d",
-          "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/mcp",
-          "happened": "OpenAI’s Agents API discovers MCP tools and calls the server.",
-          "changes": "This shows the agent-runtime layer can own tool invocation rather than the app handling each call.",
-          "verdict": "Read",
-          "role": "Context",
-          "evidence": "The Agents API discovers the tools, calls the server, and returns results to the agent."
-        },
-        {
-          "source": "developers.openai.com",
-          "title": "MCP servers | OpenAI API",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research",
-            "web crawl"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-16T11:43:11.777Z",
-          "sourceId": "48990fc2064b7dca",
-          "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp?site_locale=en",
-          "happened": "OpenAI says MCP tool calls can be allowed automatically or restricted with explicit approval.",
-          "changes": "This adds a concrete governance mechanism around external tool access.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "These tool calls can either be allowed automatically, or restricted with explicit approval required by you as the developer."
-        },
-        {
-          "source": "openai.com",
-          "title": "An open-source spec for Codex orchestration: Symphony. | OpenAI",
+          "source": "design-kit.ai.gov.uk",
+          "title": "i.AI Design Kit",
           "kind": "Web",
           "discoveryKinds": [
             "web research"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
-          "firstCollectedAt": "2026-12-18T05:14:24.965Z",
-          "sourceId": "f9ff221789e0942d",
-          "url": "https://openai.com/index/open-source-codex-orchestration-symphony",
-          "happened": "OpenAI describes Symphony as turning a project board into a control plane for coding agents.",
-          "changes": "It extends the control-point idea from design context to task orchestration.",
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "71b56f15587d9f2f",
+          "url": "https://design-kit.ai.gov.uk/principles/design-heuristics",
+          "happened": "The i.AI design kit calls its heuristics a missing manual for humans and AI agents.",
+          "changes": "It defines explicit heuristics for accessibility, content, friction, and context that shape how agent-facing products should behave.",
           "verdict": "Read",
           "role": "Context",
-          "evidence": "Symphony ⁠ (opens in a new window) is an agent orchestrator that turns a project-management board like Linear into a control plane for coding agents."
-        },
-        {
-          "source": "interoperable-context.org",
-          "title": "Interoperable Context",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-15T04:02:48.000Z",
-          "sourceId": "f30b552b4d579ed8",
-          "url": "https://interoperable-context.org/letter",
-          "happened": "The interoperable-context letter says customers should be able to share information across AI tools they choose.",
-          "changes": "It argues for common formats and protocols so context can move across agents.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "We believe this next era requires “interoperable context.” Interoperable context gives customers the freedom to share their information across the AI tools they choose."
-        },
-        {
-          "source": "developers.figma.com",
-          "title": "What does the MCP server do, and what does my agent do? | Developer Docs",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research",
-            "web crawl"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-15T19:30:17.989Z",
-          "sourceId": "ec5894f89c2d8325",
-          "url": "https://developers.figma.com/docs/figma-mcp-server/mcp-vs-agent/?trk=article-ssr-frontend-pulse_little-text-block",
-          "happened": "Figma says the MCP server is not a one-click way to turn designs into finished code.",
-          "changes": "It frames the server as structured context for an agent, not automation of the whole workflow.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "The MCP server isn&#x27;t a one-click way to turn designs into finished code."
+          "evidence": "Think of them as the missing manual, for humans and AI agents."
         }
       ],
       "further": [],
       "history": [
         {
-          "at": "2026-12-15T19:30:17.989Z",
+          "at": "2026-12-21T05:30:07.897Z",
           "kind": "New",
-          "reason": "Fresh evidence on Figma MCP and interoperable context introduces a distinct workflow control question not covered by prior active items.",
+          "reason": "Current evidence newly ties AI agents to data-control and workflow governance concerns, making this a distinct enterprise consequence rather than a generic AI trend.",
           "before": null,
-          "after": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
+          "after": "The public evidence this week says yes, but narrowly. W3C’s Linked Web Storage work says centralized personal data has worsened security and privacy challenges and that AI agents can unlock value only if users keep control over how data is used, while the government AI design kit adds that products need explicit heuristics for accessibility, clarity, and friction when humans and agents share workflows. That suggests security and governance can no longer sit only at infrastructure level; product teams will need stronger data-control, review, and policy boundaries inside the experience itself.",
           "sourceIds": [
-            "4c9fca65b0ec4e42",
-            "ec5894f89c2d8325",
-            "f30b552b4d579ed8"
-          ]
-        },
-        {
-          "at": "2026-12-16T11:43:11.777Z",
-          "kind": "Evidence added",
-          "reason": "Answer retained verbatim. Added verified citations: https://developers.openai.com/api/docs/guides/tools-connectors-mcp?site_locale=en.",
-          "before": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
-          "after": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
-          "sourceIds": [
-            "4c9fca65b0ec4e42",
-            "ec5894f89c2d8325",
-            "f30b552b4d579ed8",
-            "48990fc2064b7dca"
-          ]
-        },
-        {
-          "at": "2026-12-17T05:46:24.314Z",
-          "kind": "Evidence added",
-          "reason": "Answer retained verbatim. Added verified citations: https://developers.openai.com/api/docs/guides/agents-api/tools/mcp.",
-          "before": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
-          "after": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
-          "sourceIds": [
-            "4c9fca65b0ec4e42",
-            "f30b552b4d579ed8",
-            "48990fc2064b7dca",
-            "32bc492fa7c95d3d",
-            "ec5894f89c2d8325"
-          ]
-        },
-        {
-          "at": "2026-12-18T05:14:24.965Z",
-          "kind": "Evidence added",
-          "reason": "Answer retained verbatim. Added verified citations: https://openai.com/index/open-source-codex-orchestration-symphony.",
-          "before": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
-          "after": "Yes, at least at the level of platform direction and developer tooling. Figma’s MCP server now lets agents read design context, write native content back to the canvas, and generate code from live UI, while the interoperable-context proposal argues that knowledge bases, instructions and artifacts should move across agents through common formats and protocols. The practical consequence is that teams will be judged less on whether they “use AI” and more on how well they expose reusable context across tools. The evidence is vendor-led, so the near-term risk is assuming adoption is broader than it is.",
-          "sourceIds": [
-            "4c9fca65b0ec4e42",
-            "32bc492fa7c95d3d",
-            "48990fc2064b7dca",
-            "f9ff221789e0942d",
-            "f30b552b4d579ed8",
-            "ec5894f89c2d8325"
+            "dc9fe39be8390f87",
+            "71b56f15587d9f2f"
           ]
         }
       ]
     }
   ],
-  "generatedAt": "2026-12-18T12:46:36.920Z",
-  "lastCollectedAt": "2026-12-18T12:46:36.920Z",
-  "crawlCompletedAt": "13:46",
-  "finalizedAt": "2026-12-18T13:30:38.934Z",
-  "revision": "d7a2bc572dc5",
-  "sourceCount": 38,
+  "retiredQuestions": [],
+  "generatedAt": "2026-12-21T05:30:07.897Z",
+  "lastCollectedAt": "2026-12-21T05:30:07.897Z",
+  "crawlCompletedAt": "06:30",
+  "finalizedAt": null,
+  "revision": "1b9ccf53125b",
+  "sourceCount": 22,
   "webSourceCount": 7,
   "teamContributionCount": 8,
   "sourceWarnings": [
-    "70 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "93 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }

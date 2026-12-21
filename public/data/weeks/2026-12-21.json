@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 2,
+  "cadence": "weekly",
+  "weekStart": "2026-12-21",
+  "weekEnd": "2026-12-25",
+  "date": "2026-12-21",
+  "editionNumber": "040",
+  "displayDate": "Week of 2026-12-21",
+  "headline": "**Repo design** raises **review burden** and **accessibility debt**",
+  "summary": "This week points to product designers moving closer to code, with a new operating model, review burden, and drift checks becoming part of the job. A separate thread shows AI-generated interfaces can speed delivery while widening accessibility risk unless teams add explicit testing and accessible patterns.",
+  "questions": [
+    {
+      "id": "46",
+      "threadId": "2026-12-21:are-product-designers-being-pulled-into-the-code-repository-as-a",
+      "slug": "are-product-designers-being-pulled-into-the-code-repository-as-a",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UI"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Design in repo** changes the handoff",
+      "question": "Are product designers being pulled into the code repository as AI workflows accelerate?",
+      "answer": "Yes, at least in the examples surfaced this week. Babbel says designers now ship directly in the SwiftUI repo with Claude Code, while a second source from GOV.UK describes AI work requiring native app patterns, app-specific research, and earlier design adjustments rather than a traditional handoff. The tradeoff is speed and tighter alignment with implementation, but the bottleneck shifts to review, branch discipline, and who is accountable for drift.",
+      "why": "If your team is moving design into the repo, you will need stronger review rules, clearer ownership, and a shared design system before speed helps instead of confusing delivery.",
+      "uncertainty": "The evidence is still limited to specific organizations and one LinkedIn post plus one government case. I would want broader cross-team reporting or internal adoption data before calling this a general shift.",
+      "counts": {
+        "total": 2,
+        "web": 2,
+        "newsletters": 0
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-21",
+      "lastUpdatedAt": "2026-12-21T05:30:07.897Z",
+      "signals": [
+        {
+          "source": "linkedin.com",
+          "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-21",
+          "publishedAt": "2026-12-21T05:30:09.660Z",
+          "firstCollectedAt": "2026-12-07T07:59:45.873Z",
+          "sourceId": "1778518010abc466",
+          "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
+          "happened": "Babbel’s product designers moved from prototyping beside the product to designing directly in the SwiftUI repo with Claude Code.",
+          "changes": "The post says the tooling was easy, but the operating model and review burden were the hard parts, and a machine-readable design system was required.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Ralf Chille 1mo Report this post At Babbel , our product designers no longer prototype next to the product."
+        },
+        {
+          "source": "insidegovuk.blog.gov.uk",
+          "title": "Designing GOV.UK Chat for the GOV.UK app – Inside GOV.UK",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "968610a4a2b6b46e",
+          "url": "https://insidegovuk.blog.gov.uk/2026/08/19/designing-gov-uk-chat-for-the-gov-uk-app",
+          "happened": "GOV.UK said designing a live AI conversational experience required different skills than other GDS work.",
+          "changes": "The team adapted designs through app-specific patterns, user research rounds, and small-scale testing rather than relying on a static handoff.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Designing for a live, conversation-based interaction with a generative AI system is very different to other things we design at GDS and requires different skills."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-21T05:30:07.897Z",
+          "kind": "New",
+          "reason": "Current evidence materially introduces designers shipping through PRs and repo-based workflow changes, which alters operating models and review burden.",
+          "before": null,
+          "after": "Yes, at least in the examples surfaced this week. Babbel says designers now ship directly in the SwiftUI repo with Claude Code, while a second source from GOV.UK describes AI work requiring native app patterns, app-specific research, and earlier design adjustments rather than a traditional handoff. The tradeoff is speed and tighter alignment with implementation, but the bottleneck shifts to review, branch discipline, and who is accountable for drift.",
+          "sourceIds": [
+            "1778518010abc466",
+            "968610a4a2b6b46e"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "threadId": "2026-12-21:are-faster-ai-generated-interfaces-creating-a-new-accessibility-",
+      "slug": "are-faster-ai-generated-interfaces-creating-a-new-accessibility-",
+      "category": "UI",
+      "tags": [
+        "UI",
+        "Process"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Accessibility debt** comes with faster AI code",
+      "question": "Are faster AI-generated interfaces creating a new accessibility debt for teams?",
+      "answer": "Yes, the week’s evidence points that way. Smashing Magazine argues that vibe-coded output can look functional while missing semantic structure, alt text, contrast, and other accessibility needs, and GOV.UK’s chat work shows teams already having to solve text-size and screen-reader issues during implementation. The practical consequence is that speed alone is not a gain unless prompt, review, and testing steps explicitly catch accessibility failures before they ship.",
+      "why": "You cannot treat AI-assisted UI speed as a net win unless accessibility checks are built into the workflow, otherwise remediation and compliance work will land later.",
+      "uncertainty": "The Smashing piece summarizes research rather than presenting a new controlled study in this packet, and the GOV.UK example is a single service case. Better evidence would be comparative testing across multiple teams and outcomes over time.",
+      "counts": {
+        "total": 3,
+        "web": 3,
+        "newsletters": 0
+      },
+      "publisherCount": 3,
+      "firstSeen": "2026-12-21",
+      "lastUpdatedAt": "2026-12-21T05:30:07.897Z",
+      "signals": [
+        {
+          "source": "smashingmagazine.com",
+          "title": "The Accessibility Debt Of Vibe Coding — Smashing Magazine",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-17",
+          "publishedAt": "2026-12-17T08:00:00.000Z",
+          "firstCollectedAt": "2026-12-18T05:14:24.965Z",
+          "sourceId": "36e21eadc93041a6",
+          "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
+          "happened": "The article says faster delivery can create accessibility debt because models miss what makes a UI usable for disabled users.",
+          "changes": "It frames accessibility debt as a direct tradeoff of speed when teams rely on vibe coding without rigorous auditing.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Delivery times may be faster, but accessibility debt accumulates because large language models miss what makes a user interface usable for people with disabilities."
+        },
+        {
+          "source": "insidegovuk.blog.gov.uk",
+          "title": "Designing GOV.UK Chat for the GOV.UK app – Inside GOV.UK",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "968610a4a2b6b46e",
+          "url": "https://insidegovuk.blog.gov.uk/2026/08/19/designing-gov-uk-chat-for-the-gov-uk-app",
+          "happened": "GOV.UK said the chat app introduced new accessibility challenges.",
+          "changes": "The team had to ensure controls worked with larger text and announced character limits to screen readers like VoiceOver and TalkBack.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "We also needed to address new accessibility challenges."
+        },
+        {
+          "source": "w3.org",
+          "title": "Accessibility Conformance Testing (ACT) Overview | Web Accessibility Initiative (WAI) | W3C",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "b60b222bfbc7055a",
+          "url": "https://www.w3.org/WAI/standards-guidelines/act",
+          "happened": "W3C’s ACT overview describes automated, semi-automated, and manual accessibility testing.",
+          "changes": "That establishes the testing categories teams need if they want to catch accessibility problems before release.",
+          "verdict": "Track",
+          "role": "Context",
+          "evidence": "These test rules address automated, semi-automated, and manual testing."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-21T05:30:07.897Z",
+          "kind": "New",
+          "reason": "Fresh evidence directly links AI-generated output to accessibility failures and shows concrete accessible chat design work, which strengthens the earlier concern into a current question.",
+          "before": null,
+          "after": "Yes, the week’s evidence points that way. Smashing Magazine argues that vibe-coded output can look functional while missing semantic structure, alt text, contrast, and other accessibility needs, and GOV.UK’s chat work shows teams already having to solve text-size and screen-reader issues during implementation. The practical consequence is that speed alone is not a gain unless prompt, review, and testing steps explicitly catch accessibility failures before they ship.",
+          "sourceIds": [
+            "36e21eadc93041a6",
+            "968610a4a2b6b46e",
+            "b60b222bfbc7055a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "threadId": "2026-12-21:do-ai-agents-increase-the-governance-burden-enough-to-change-ent",
+      "slug": "do-ai-agents-increase-the-governance-burden-enough-to-change-ent",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "Culture"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**AI agents** increase the governance load",
+      "question": "Do AI agents increase the governance burden enough to change enterprise security work?",
+      "answer": "The public evidence this week says yes, but narrowly. W3C’s Linked Web Storage work says centralized personal data has worsened security and privacy challenges and that AI agents can unlock value only if users keep control over how data is used, while the government AI design kit adds that products need explicit heuristics for accessibility, clarity, and friction when humans and agents share workflows. That suggests security and governance can no longer sit only at infrastructure level; product teams will need stronger data-control, review, and policy boundaries inside the experience itself.",
+      "why": "If AI agents are in your product roadmap, security and design can’t remain separate conversations. You will need clearer data boundaries and governance patterns in the product, not just in policy.",
+      "uncertainty": "The evidence here is mostly standards and design guidance, not enterprise deployment data. I would want more examples of production AI agents changing security operating models before claiming widespread change.",
+      "counts": {
+        "total": 2,
+        "web": 2,
+        "newsletters": 0
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-21",
+      "lastUpdatedAt": "2026-12-21T05:30:07.897Z",
+      "signals": [
+        {
+          "source": "w3.org",
+          "title": "Linked Web Storage: towards a more decentralized web | 2026 | Blog | W3C",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-17",
+          "publishedAt": "2026-12-17T14:14:00.000Z",
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "dc9fe39be8390f87",
+          "url": "https://www.w3.org/blog/2026/linked-web-storage-towards-a-more-decentralized-web",
+          "happened": "W3C says centralized personal data has long created security and privacy challenges, amplified by AI progress.",
+          "changes": "The post frames linked storage as a way to keep users in control while still enabling AI agents to use data.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Centralization of personal data has long created security and privacy challenges, which have only become more acute recently with the progress of AI."
+        },
+        {
+          "source": "design-kit.ai.gov.uk",
+          "title": "i.AI Design Kit",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "71b56f15587d9f2f",
+          "url": "https://design-kit.ai.gov.uk/principles/design-heuristics",
+          "happened": "The i.AI design kit calls its heuristics a missing manual for humans and AI agents.",
+          "changes": "It defines explicit heuristics for accessibility, content, friction, and context that shape how agent-facing products should behave.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Think of them as the missing manual, for humans and AI agents."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-21T05:30:07.897Z",
+          "kind": "New",
+          "reason": "Current evidence newly ties AI agents to data-control and workflow governance concerns, making this a distinct enterprise consequence rather than a generic AI trend.",
+          "before": null,
+          "after": "The public evidence this week says yes, but narrowly. W3C’s Linked Web Storage work says centralized personal data has worsened security and privacy challenges and that AI agents can unlock value only if users keep control over how data is used, while the government AI design kit adds that products need explicit heuristics for accessibility, clarity, and friction when humans and agents share workflows. That suggests security and governance can no longer sit only at infrastructure level; product teams will need stronger data-control, review, and policy boundaries inside the experience itself.",
+          "sourceIds": [
+            "dc9fe39be8390f87",
+            "71b56f15587d9f2f"
+          ]
+        }
+      ]
+    }
+  ],
+  "retiredQuestions": [],
+  "generatedAt": "2026-12-21T05:30:07.897Z",
+  "lastCollectedAt": "2026-12-21T05:30:07.897Z",
+  "crawlCompletedAt": "06:30",
+  "finalizedAt": null,
+  "revision": "1b9ccf53125b",
+  "sourceCount": 22,
+  "webSourceCount": 7,
+  "teamContributionCount": 8,
+  "sourceWarnings": [
+    "93 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+  ]
+}

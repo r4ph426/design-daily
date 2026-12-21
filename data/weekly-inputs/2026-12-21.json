@@ -1,0 +1,293 @@
+[
+  {
+    "id": "1778518010abc466",
+    "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
+    "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+    "source": "linkedin.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-21T05:30:09.660Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "e2a9762424c98639",
+    "url": "https://academy.openai.com/public/clubs/champions-ecqup/resources/redesign-one-recurring-workflow-with-ai-2026-08-21",
+    "title": "Redesign one recurring workflow with AI - Resource | OpenAI Academy",
+    "source": "academy.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
+  },
+  {
+    "id": "71b56f15587d9f2f",
+    "url": "https://design-kit.ai.gov.uk/principles/design-heuristics",
+    "title": "i.AI Design Kit",
+    "source": "design-kit.ai.gov.uk",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
+  },
+  {
+    "id": "d0e96bcef83b3b78",
+    "url": "https://designnotes.blog.gov.uk/2026/03/31/when-ai-answers-the-question-what-happens-to-the-user-journey",
+    "title": "When AI answers the question, what happens to the user journey? – Design in government",
+    "source": "designnotes.blog.gov.uk",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
+  },
+  {
+    "id": "968610a4a2b6b46e",
+    "url": "https://insidegovuk.blog.gov.uk/2026/08/19/designing-gov-uk-chat-for-the-gov-uk-app",
+    "title": "Designing GOV.UK Chat for the GOV.UK app – Inside GOV.UK",
+    "source": "insidegovuk.blog.gov.uk",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
+  },
+  {
+    "id": "8ead5a2d5475f420",
+    "url": "https://openai.com/business/solutions/design",
+    "title": "ChatGPT for Design teams | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
+  },
+  {
+    "id": "b60b222bfbc7055a",
+    "url": "https://www.w3.org/WAI/standards-guidelines/act",
+    "title": "Accessibility Conformance Testing (ACT) Overview | Web Accessibility Initiative (WAI) | W3C",
+    "source": "w3.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
+  },
+  {
+    "id": "8f086a24d994e466",
+    "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp",
+    "title": "MCP servers | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web research",
+      "web crawl"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-18T12:46:36.920Z"
+  },
+  {
+    "id": "c4522ec264b8e45a",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
+    "title": "MCP Security - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web research",
+      "web crawl"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-18T05:14:24.965Z"
+  },
+  {
+    "id": "dc9fe39be8390f87",
+    "url": "https://www.w3.org/blog/2026/linked-web-storage-towards-a-more-decentralized-web",
+    "title": "Linked Web Storage: towards a more decentralized web | 2026 | Blog | W3C",
+    "source": "w3.org",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-17T14:14:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
+  },
+  {
+    "id": "8dd0f62af462414c",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226",
+    "title": "Review of the Year 2026: Top 25 Branding",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "fb148b00d319467a",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
+    "title": "Review of the Year 2026: Top 25 Graphic Design",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "3c53b7ad06f09055",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-illustration-141226",
+    "title": "Review of the Year 2026: Top 25 Illustration",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "48bb733fd0335379",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-moving-image-141226",
+    "title": "Review of the Year 2026: Top 25 Moving Image",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "a44a3c2e99e90e4b",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-photography-141226",
+    "title": "Review of the Year 2026: Top 25 Photography",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "cb09723a020ddcaf",
+    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-50-most-read-141226",
+    "title": "Review of the Year 2026: Top 50 Most Read",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "4047094ec13c43f1",
+    "url": "https://www.itsnicethat.com/review-of-the-year/review-of-the-year-2026-141226",
+    "title": "Review of the Year 2026",
+    "source": "itsnicethat.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-17T08:01:57.000Z",
+    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
+  },
+  {
+    "id": "36e21eadc93041a6",
+    "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
+    "title": "The Accessibility Debt Of Vibe Coding — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-17T08:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-18T05:14:24.965Z"
+  },
+  {
+    "id": "c6314847413b045d",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+    "title": "AI Agent Security - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web research",
+      "web crawl"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-17T05:46:24.314Z"
+  },
+  {
+    "id": "35f3f551ad9d50d3",
+    "url": "https://blog.readymag.com/designers-responsibility",
+    "title": "The gray areas of a designer’s responsibility",
+    "source": "blog.readymag.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-16T13:47:40.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
+  },
+  {
+    "id": "5434977b39764cde",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex/?from=bd_signal",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web research",
+      "web crawl"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
+  },
+  {
+    "id": "5410625b4f9dcddc",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web research",
+      "web crawl"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-15T19:30:17.989Z"
+  }
+]
