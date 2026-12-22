@@ -6,8 +6,8 @@
   "date": "2026-12-21",
   "editionNumber": "040",
   "displayDate": "Week of 2026-12-21",
-  "headline": "**Repo design** raises **review burden** and **accessibility debt**",
-  "summary": "This week points to product designers moving closer to code, with a new operating model, review burden, and drift checks becoming part of the job. A separate thread shows AI-generated interfaces can speed delivery while widening accessibility risk unless teams add explicit testing and accessible patterns.",
+  "headline": "This week, **agentic design** pushes review and governance earlier",
+  "summary": "The strongest evidence this week is about designers and agents moving closer to code, with review burden, branch discipline, and accessibility checks becoming part of the design job. The weaker but still important thread is that AI systems are now dragging security, data control, and approval boundaries into the product experience itself.",
   "questions": [
     {
       "id": "46",
@@ -40,8 +40,8 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-21",
-          "publishedAt": "2026-12-21T05:30:09.660Z",
+          "timing": "2026-12-22",
+          "publishedAt": "2026-12-22T06:39:52.627Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -56,7 +56,8 @@
           "title": "Designing GOV.UK Chat for the GOV.UK app – Inside GOV.UK",
           "kind": "Web",
           "discoveryKinds": [
-            "web research"
+            "web research",
+            "web crawl"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
@@ -132,7 +133,8 @@
           "title": "Designing GOV.UK Chat for the GOV.UK app – Inside GOV.UK",
           "kind": "Web",
           "discoveryKinds": [
-            "web research"
+            "web research",
+            "web crawl"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
@@ -227,7 +229,8 @@
           "title": "i.AI Design Kit",
           "kind": "Web",
           "discoveryKinds": [
-            "web research"
+            "web research",
+            "web crawl"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
@@ -258,15 +261,15 @@
     }
   ],
   "retiredQuestions": [],
-  "generatedAt": "2026-12-21T05:30:07.897Z",
-  "lastCollectedAt": "2026-12-21T05:30:07.897Z",
-  "crawlCompletedAt": "06:30",
+  "generatedAt": "2026-12-22T06:39:51.194Z",
+  "lastCollectedAt": "2026-12-22T06:39:51.194Z",
+  "crawlCompletedAt": "07:39",
   "finalizedAt": null,
-  "revision": "1b9ccf53125b",
-  "sourceCount": 22,
+  "revision": "3f0a50ae9b2c",
+  "sourceCount": 36,
   "webSourceCount": 7,
   "teamContributionCount": 8,
   "sourceWarnings": [
-    "93 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "79 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }

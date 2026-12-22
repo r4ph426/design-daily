@@ -8,9 +8,178 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-21T05:30:09.660Z",
+    "publishedAt": "2026-12-22T06:39:52.627Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "7952100613d7af06",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+    "title": "LLM Prompt Injection Prevention - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-22T06:39:51.194Z"
+  },
+  {
+    "id": "dfdf1ee09587a82a",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html?trk=public_post_comment-text",
+    "title": "Secure Coding with AI - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-22T06:39:51.194Z"
+  },
+  {
+    "id": "32bc492fa7c95d3d",
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/mcp",
+    "title": "MCP connections | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-22T06:39:51.194Z"
+  },
+  {
+    "id": "890b2a5565f4d57d",
+    "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp?quickstart-panels=remote-mcp",
+    "title": "MCP servers | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-22T06:39:51.194Z"
+  },
+  {
+    "id": "f28709c7fc5533e0",
+    "url": "https://developers.openai.com/api/docs/mcp?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Building MCP servers for plugins and API integrations | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-22T06:39:51.194Z"
+  },
+  {
+    "id": "49857bbbb2f8af4d",
+    "url": "https://openai.com/index/codex-collaborator-creative-team",
+    "title": "How Codex became a collaborator for OpenAI’s creative team | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-22T06:39:51.194Z"
+  },
+  {
+    "id": "f6b93302265de776",
+    "url": "https://openai.com/index/harness-engineering",
+    "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-22T06:39:51.194Z"
+  },
+  {
+    "id": "6c00cfd6a985df0b",
+    "url": "https://ki-briefing.com/p/229-mio-euro-staatlich-gesicherte-finanzierung-fuer-mistral",
+    "title": "Mistral AI sichert 229 Mio. Euro staatlich gestützte Finanzierung",
+    "source": "ki-briefing.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-22T04:00:00.000Z",
+    "discoveredAt": "2026-12-22T04:01:27.000Z",
+    "firstCollectedAt": "2026-12-22T04:01:27.000Z"
+  },
+  {
+    "id": "fec49a11119163b3",
+    "url": "https://openintelligence.foundation/protect-open-models",
+    "title": "Protect Open Models. Protect Free Speech. Protect American Innovation. - The Open Intelligence Foundation",
+    "source": "openintelligence.foundation",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T04:01:27.000Z",
+    "firstCollectedAt": "2026-12-22T04:01:27.000Z"
+  },
+  {
+    "id": "7c15b92f8f920c91",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China | TechCrunch",
+    "source": "techcrunch.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-17T19:55:41.000Z",
+    "discoveredAt": "2026-12-22T04:01:27.000Z",
+    "firstCollectedAt": "2026-12-22T04:01:27.000Z"
+  },
+  {
+    "id": "fa4fe6f1d0157298",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+    "title": "Mistral takes aim at China’s open AI dominance with 2 new models | TechCrunch",
+    "source": "techcrunch.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-17T18:29:37.000Z",
+    "discoveredAt": "2026-12-22T04:01:27.000Z",
+    "firstCollectedAt": "2026-12-22T04:01:27.000Z"
+  },
+  {
+    "id": "c2b4a23540776c43",
+    "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+    "title": "Google unveils Gemini Titanium cybersecurity AI model",
+    "source": "cnbc.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-16T16:00:01.000Z",
+    "discoveredAt": "2026-12-22T04:01:27.000Z",
+    "firstCollectedAt": "2026-12-22T04:01:27.000Z"
+  },
+  {
+    "id": "2b09f39f8a1e4ae1",
+    "url": "https://www.wunc.org/national/2026-12-16/states-sue-openai-meta-anthropic-and-chinese-ai-giants-over-catastrophic-risks",
+    "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over &#x27;catastrophic&#x27; risks | WUNC News",
+    "source": "wunc.org",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-16T13:00:03.000Z",
+    "discoveredAt": "2026-12-22T04:01:27.000Z",
+    "firstCollectedAt": "2026-12-22T04:01:27.000Z"
   },
   {
     "id": "e2a9762424c98639",
@@ -30,9 +199,10 @@
     "url": "https://design-kit.ai.gov.uk/principles/design-heuristics",
     "title": "i.AI Design Kit",
     "source": "design-kit.ai.gov.uk",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -56,9 +226,10 @@
     "url": "https://insidegovuk.blog.gov.uk/2026/08/19/designing-gov-uk-chat-for-the-gov-uk-app",
     "title": "Designing GOV.UK Chat for the GOV.UK app – Inside GOV.UK",
     "source": "insidegovuk.blog.gov.uk",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -82,9 +253,10 @@
     "url": "https://www.w3.org/WAI/standards-guidelines/act",
     "title": "Accessibility Conformance Testing (ACT) Overview | Web Accessibility Initiative (WAI) | W3C",
     "source": "w3.org",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -234,6 +406,19 @@
     "publishedAt": "2026-12-17T08:00:00.000Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-18T05:14:24.965Z"
+  },
+  {
+    "id": "ad4e6d69a06b3e2e",
+    "url": "https://shop.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
+    "title": "The Accessibility Debt Of Vibe Coding — Smashing Magazine",
+    "source": "shop.smashingmagazine.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": "2026-12-17T08:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-22T06:39:51.194Z"
   },
   {
     "id": "c6314847413b045d",
