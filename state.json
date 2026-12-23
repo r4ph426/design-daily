@@ -1,10 +1,18 @@
 {
   "schemaVersion": 1,
-  "activeIncident": null,
+  "activeIncident": {
+    "id": "51260898372-1",
+    "fingerprint": "cd22cc9b68b5d58b7c033a6c8d776e2f334fb1eeeb7b98eca764a87cd1fae029",
+    "firstDetectedAt": "2026-12-23T05:56:57.460Z"
+  },
   "deliveries": {
     "48289341083-1": {
       "status": "accepted",
       "at": "2026-12-09T11:14:39.995Z"
+    },
+    "51260898372-1": {
+      "status": "sending",
+      "at": "2026-12-23T05:56:57.460Z"
     }
   }
 }
