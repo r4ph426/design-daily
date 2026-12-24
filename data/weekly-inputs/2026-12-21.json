@@ -8,9 +8,425 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-22T06:39:52.627Z",
+    "publishedAt": "2026-12-24T05:58:16.637Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "c6314847413b045d",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+    "title": "AI Agent Security - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
+  },
+  {
+    "id": "c4522ec264b8e45a",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
+    "title": "MCP Security - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
+  },
+  {
+    "id": "02a3703d9c04f666",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_AI_Model_Ops_Cheat_Sheet.html?trk=article-ssr-frontend-pulse_little-text-block",
+    "title": "Secure AI Model Ops - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
+  },
+  {
+    "id": "8f086a24d994e466",
+    "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp",
+    "title": "MCP servers | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
+  },
+  {
+    "id": "91db4bb8ac53025d",
+    "url": "https://developers.openai.com/api/docs/mcp?site_locale=en",
+    "title": "Building MCP servers for plugins and API integrations | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
+  },
+  {
+    "id": "eb8ab7911d5f4911",
+    "url": "https://developers.openai.com/plugins/concepts/mcp-server",
+    "title": "MCP server – Plugins | OpenAI Developers",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
+  },
+  {
+    "id": "4e1eb79ac8da0731",
+    "url": "https://www.slanted.de/product/latent-figures",
+    "title": "Latent Figures - slanted Slanted Publishers",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "a830d4f471e5228a",
+    "url": "https://www.slanted.de/product/limited-special-edition-amsterdam-dtf-transfer",
+    "title": "Limited Special Edition Amsterdam: DTF Transfer + Slanted Magazine",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "f9bbb5bbddd0f5a3",
+    "url": "https://www.slanted.de/product/limited-special-edition-type-fashion",
+    "title": "Limited Special Edition Type Fashion - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "0215bf829b4e0371",
+    "url": "https://www.slanted.de/product/limited-special-edition-ukraine",
+    "title": "Limited Special Edition Ukraine: Sticker Set + Slanted Magazine #43–Ukraine - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "fc53571206e1448c",
+    "url": "https://www.slanted.de/product/slanted-28-warsaw",
+    "title": "Slanted Magazine #28—Warsaw - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "d895799e8e53e9d0",
+    "url": "https://www.slanted.de/product/slanted-30-athens",
+    "title": "Slanted Magazine #30—Athens - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "708a9a80c67d71a6",
+    "url": "https://www.slanted.de/product/slanted-32-dubai",
+    "title": "Slanted Magazine #32 - Dubai - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "4a3cd6b8eaf8daa3",
+    "url": "https://www.slanted.de/product/slanted-magazine-35-los-angeles",
+    "title": "Slanted Magazine #35—L.A. - Los Angeles - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "7bac4f55f8b11995",
+    "url": "https://www.slanted.de/product/slanted-magazine-41-amsterdam",
+    "title": "Slanted Magazine #41—Amsterdam Slanted Publishers- slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "e96a31e35cab25ab",
+    "url": "https://www.slanted.de/product/slanted-magazine-43-ukraine",
+    "title": "Slanted Magazine #43—Ukraine - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "a4384fc681a25d06",
+    "url": "https://www.slanted.de/product/slanted-magazine-44-type-fashion",
+    "title": "Slanted Magazine #44—Type Fashion - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "1c43c7797f2d7648",
+    "url": "https://www.slanted.de/product/slanted-magazine-45-sex",
+    "title": "Slanted Magazine #45—Sex - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "3423ef061c9fedd5",
+    "url": "https://www.slanted.de/product/slanted-magazine-46-cairo",
+    "title": "Slanted Magazine #46—Cairo - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "49404582112d495b",
+    "url": "https://www.slanted.de/product/slanted-magazine-47-digital-tools",
+    "title": "Slanted Magazine #47—Digital Tools - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "9ec71bdcc4a07445",
+    "url": "https://www.slanted.de/product/slanted-special-issue-georgia-armenia",
+    "title": "Slanted Special Issue Georgia/Armenia - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "743c4f1f80ce5e50",
+    "url": "https://www.slanted.de/product/slanted-special-issue-rwanda",
+    "title": "Slanted Special Issue – Rwanda - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "e19db49f7728255c",
+    "url": "https://www.slanted.de/product/special-edition-cairo",
+    "title": "Limited Special Edition Cairo: Photo Prints + Slanted Magazine #46 - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "e5bcf527f6f50517",
+    "url": "https://www.slanted.de/product/special-edition-digital-tools-2",
+    "title": "Limited Special Edition Digital Tools: Art Prints + Slanted Magazine #47 - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "8a8b2dbc805442c1",
+    "url": "https://www.slanted.de/product/special-edition-sex",
+    "title": "Limited Special Edition Sex: Art Prints + Slanted Magazine #45—Sex - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "b22f9a5edc6ab334",
+    "url": "https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own",
+    "title": "Designing AI Recommendations Users Can Own — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-22T13:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
+  },
+  {
+    "id": "76d0e776b5a13da3",
+    "url": "https://aiforui.dev/prompts",
+    "title": "AI Prompts for Building Better UI",
+    "source": "aiforui.dev",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-12T00:00:00.000Z",
+    "discoveredAt": "2026-12-22T12:45:07.000Z",
+    "firstCollectedAt": "2026-12-22T12:45:07.000Z"
+  },
+  {
+    "id": "7d81fa3878e0b218",
+    "url": "https://elyx.design/updates/launch",
+    "title": "Design should live where your product gets made — Elyx",
+    "source": "elyx.design",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "discoveredAt": "2026-12-22T12:45:07.000Z",
+    "firstCollectedAt": "2026-12-22T12:45:07.000Z"
+  },
+  {
+    "id": "4500311e2386d157",
+    "url": "https://josefrichter.design/blog/design-factories",
+    "title": "You too need a design factory | Josef Richter",
+    "source": "josefrichter.design",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T12:45:07.000Z",
+    "firstCollectedAt": "2026-12-22T12:45:07.000Z"
+  },
+  {
+    "id": "5d8b0dd821afaec4",
+    "url": "https://lethain.com/everything-that-hasnt-changed",
+    "title": "Everything that hasn't changed | Irrational Exuberance",
+    "source": "lethain.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-12T13:00:00.000Z",
+    "discoveredAt": "2026-12-22T12:45:07.000Z",
+    "firstCollectedAt": "2026-12-22T12:45:07.000Z"
+  },
+  {
+    "id": "5af197fe4f121431",
+    "url": "https://paper.design/blog/components",
+    "title": "Components in Paper, for you and your agent",
+    "source": "paper.design",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T12:45:07.000Z",
+    "firstCollectedAt": "2026-12-22T12:45:07.000Z"
+  },
+  {
+    "id": "9f0e1e0622806d1b",
+    "url": "https://www.petermerholz.com/newsletter/of-course-you-can-measure-design-quality",
+    "title": "Of course you can measure design quality",
+    "source": "petermerholz.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-30T13:00:00.000Z",
+    "discoveredAt": "2026-12-22T12:45:07.000Z",
+    "firstCollectedAt": "2026-12-22T12:45:07.000Z"
   },
   {
     "id": "7952100613d7af06",
@@ -182,6 +598,19 @@
     "firstCollectedAt": "2026-12-22T04:01:27.000Z"
   },
   {
+    "id": "b8568dd02e25ac49",
+    "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026",
+    "title": "Security incident of 19–20 December 2026 | 2026 | Blog | W3C",
+    "source": "w3.org",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-21T22:58:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
+  },
+  {
     "id": "e2a9762424c98639",
     "url": "https://academy.openai.com/public/clubs/champions-ecqup/resources/redesign-one-recurring-workflow-with-ai-2026-08-21",
     "title": "Redesign one recurring workflow with AI - Resource | OpenAI Academy",
@@ -195,284 +624,16 @@
     "firstCollectedAt": "2026-12-21T05:30:07.897Z"
   },
   {
-    "id": "71b56f15587d9f2f",
-    "url": "https://design-kit.ai.gov.uk/principles/design-heuristics",
-    "title": "i.AI Design Kit",
-    "source": "design-kit.ai.gov.uk",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web research",
-      "web crawl"
-    ],
-    "publishedAt": null,
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
-  },
-  {
-    "id": "d0e96bcef83b3b78",
-    "url": "https://designnotes.blog.gov.uk/2026/03/31/when-ai-answers-the-question-what-happens-to-the-user-journey",
-    "title": "When AI answers the question, what happens to the user journey? – Design in government",
-    "source": "designnotes.blog.gov.uk",
-    "sourceKind": "web research",
-    "discoveryKinds": [
-      "web research"
-    ],
-    "publishedAt": null,
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
-  },
-  {
-    "id": "968610a4a2b6b46e",
-    "url": "https://insidegovuk.blog.gov.uk/2026/08/19/designing-gov-uk-chat-for-the-gov-uk-app",
-    "title": "Designing GOV.UK Chat for the GOV.UK app – Inside GOV.UK",
-    "source": "insidegovuk.blog.gov.uk",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web research",
-      "web crawl"
-    ],
-    "publishedAt": null,
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
-  },
-  {
-    "id": "8ead5a2d5475f420",
-    "url": "https://openai.com/business/solutions/design",
-    "title": "ChatGPT for Design teams | OpenAI",
-    "source": "openai.com",
-    "sourceKind": "web research",
-    "discoveryKinds": [
-      "web research"
-    ],
-    "publishedAt": null,
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
-  },
-  {
-    "id": "b60b222bfbc7055a",
-    "url": "https://www.w3.org/WAI/standards-guidelines/act",
-    "title": "Accessibility Conformance Testing (ACT) Overview | Web Accessibility Initiative (WAI) | W3C",
-    "source": "w3.org",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web research",
-      "web crawl"
-    ],
-    "publishedAt": null,
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
-  },
-  {
-    "id": "8f086a24d994e466",
-    "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp",
-    "title": "MCP servers | OpenAI API",
-    "source": "developers.openai.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web research",
-      "web crawl"
-    ],
-    "publishedAt": null,
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-18T12:46:36.920Z"
-  },
-  {
-    "id": "c4522ec264b8e45a",
-    "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
-    "title": "MCP Security - OWASP Cheat Sheet Series",
-    "source": "cheatsheetseries.owasp.org",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web research",
-      "web crawl"
-    ],
-    "publishedAt": null,
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-18T05:14:24.965Z"
-  },
-  {
-    "id": "dc9fe39be8390f87",
-    "url": "https://www.w3.org/blog/2026/linked-web-storage-towards-a-more-decentralized-web",
-    "title": "Linked Web Storage: towards a more decentralized web | 2026 | Blog | W3C",
-    "source": "w3.org",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-17T14:14:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
-  },
-  {
-    "id": "8dd0f62af462414c",
-    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-branding-141226",
-    "title": "Review of the Year 2026: Top 25 Branding",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-17T08:01:57.000Z",
-    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
-  },
-  {
-    "id": "fb148b00d319467a",
-    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
-    "title": "Review of the Year 2026: Top 25 Graphic Design",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-17T08:01:57.000Z",
-    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
-  },
-  {
-    "id": "3c53b7ad06f09055",
-    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-illustration-141226",
-    "title": "Review of the Year 2026: Top 25 Illustration",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-17T08:01:57.000Z",
-    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
-  },
-  {
-    "id": "48bb733fd0335379",
-    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-moving-image-141226",
-    "title": "Review of the Year 2026: Top 25 Moving Image",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-17T08:01:57.000Z",
-    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
-  },
-  {
-    "id": "a44a3c2e99e90e4b",
-    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-photography-141226",
-    "title": "Review of the Year 2026: Top 25 Photography",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-17T08:01:57.000Z",
-    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
-  },
-  {
-    "id": "cb09723a020ddcaf",
-    "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-50-most-read-141226",
-    "title": "Review of the Year 2026: Top 50 Most Read",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-17T08:01:57.000Z",
-    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
-  },
-  {
-    "id": "4047094ec13c43f1",
-    "url": "https://www.itsnicethat.com/review-of-the-year/review-of-the-year-2026-141226",
-    "title": "Review of the Year 2026",
-    "source": "itsnicethat.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-17T08:01:57.000Z",
-    "firstCollectedAt": "2026-12-17T08:01:57.000Z"
-  },
-  {
     "id": "36e21eadc93041a6",
     "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
     "title": "The Accessibility Debt Of Vibe Coding — Smashing Magazine",
     "source": "smashingmagazine.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-17T08:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-18T05:14:24.965Z"
-  },
-  {
-    "id": "ad4e6d69a06b3e2e",
-    "url": "https://shop.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
-    "title": "The Accessibility Debt Of Vibe Coding — Smashing Magazine",
-    "source": "shop.smashingmagazine.com",
     "sourceKind": "web research",
     "discoveryKinds": [
       "web research"
     ],
     "publishedAt": "2026-12-17T08:00:00.000Z",
     "discoveredAt": null,
-    "firstCollectedAt": "2026-12-22T06:39:51.194Z"
-  },
-  {
-    "id": "c6314847413b045d",
-    "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
-    "title": "AI Agent Security - OWASP Cheat Sheet Series",
-    "source": "cheatsheetseries.owasp.org",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web research",
-      "web crawl"
-    ],
-    "publishedAt": null,
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-17T05:46:24.314Z"
-  },
-  {
-    "id": "35f3f551ad9d50d3",
-    "url": "https://blog.readymag.com/designers-responsibility",
-    "title": "The gray areas of a designer’s responsibility",
-    "source": "blog.readymag.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-16T13:47:40.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
-  },
-  {
-    "id": "5434977b39764cde",
-    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex/?from=bd_signal",
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex | OpenAI",
-    "source": "openai.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web research",
-      "web crawl"
-    ],
-    "publishedAt": null,
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-16T11:43:11.777Z"
-  },
-  {
-    "id": "5410625b4f9dcddc",
-    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "title": "At CodeRabbit, a designer turns ideas into software with Codex | OpenAI",
-    "source": "openai.com",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web research",
-      "web crawl"
-    ],
-    "publishedAt": null,
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-15T19:30:17.989Z"
+    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
   }
 ]

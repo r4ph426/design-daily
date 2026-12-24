@@ -6,8 +6,8 @@
   "date": "2026-12-21",
   "editionNumber": "040",
   "displayDate": "Week of 2026-12-21",
-  "headline": "This week, **agentic design** pushes review and governance earlier",
-  "summary": "The strongest evidence this week is about designers and agents moving closer to code, with review burden, branch discipline, and accessibility checks becoming part of the design job. The weaker but still important thread is that AI systems are now dragging security, data control, and approval boundaries into the product experience itself.",
+  "headline": "**Repo workflows** and **agent governance** reshape design work this week",
+  "summary": "Two process questions stand out: designers are moving closer to repositories, and agentic tools are forcing stricter approval and permission boundaries. A separate UI concern is that faster AI output still appears to create avoidable accessibility debt unless review catches it early.",
   "questions": [
     {
       "id": "46",
@@ -40,8 +40,8 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-22",
-          "publishedAt": "2026-12-22T06:39:52.627Z",
+          "timing": "2026-12-24",
+          "publishedAt": "2026-12-24T05:58:16.637Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -115,7 +115,7 @@
           "title": "The Accessibility Debt Of Vibe Coding — Smashing Magazine",
           "kind": "Web",
           "discoveryKinds": [
-            "web crawl"
+            "web research"
           ],
           "timing": "2026-12-17",
           "publishedAt": "2026-12-17T08:00:00.000Z",
@@ -198,14 +198,68 @@
       "why": "If AI agents are in your product roadmap, security and design can’t remain separate conversations. You will need clearer data boundaries and governance patterns in the product, not just in policy.",
       "uncertainty": "The evidence here is mostly standards and design guidance, not enterprise deployment data. I would want more examples of production AI agents changing security operating models before claiming widespread change.",
       "counts": {
-        "total": 2,
-        "web": 2,
+        "total": 5,
+        "web": 5,
         "newsletters": 0
       },
-      "publisherCount": 2,
+      "publisherCount": 4,
       "firstSeen": "2026-12-21",
-      "lastUpdatedAt": "2026-12-21T05:30:07.897Z",
+      "lastUpdatedAt": "2026-12-24T05:58:15.276Z",
       "signals": [
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "AI Agent Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "c6314847413b045d",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+          "happened": "OWASP defines AI agents as autonomous systems with tools, memory, and actions, and says they add unique security risks.",
+          "changes": "It expands the security surface beyond traditional LLM prompt injection.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "AI Agent Security Cheat Sheet &para; Introduction &para; AI agents are autonomous systems powered by Large Language Models (LLMs) that can reason, plan, use tools, maintain memory, and take actions to accomplish goals."
+        },
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "MCP Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "c4522ec264b8e45a",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
+          "happened": "OWASP says MCP introduces a new attack surface because agents dynamically execute tools based on natural language.",
+          "changes": "It ties the governance burden directly to tool execution and trust boundaries.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "However, MCP introduces a fundamentally new attack surface: AI agents dynamically executing tools based on natural language, with access to sensitive systems."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "MCP servers | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "8f086a24d994e466",
+          "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp",
+          "happened": "OpenAI says tool calls can be allowed automatically or require explicit approval.",
+          "changes": "That creates a concrete control point for product and security teams.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "These tool calls can either be allowed automatically, or restricted with explicit approval required by you as the developer."
+        },
         {
           "source": "w3.org",
           "title": "Linked Web Storage: towards a more decentralized web | 2026 | Blog | W3C",
@@ -256,20 +310,34 @@
             "dc9fe39be8390f87",
             "71b56f15587d9f2f"
           ]
+        },
+        {
+          "at": "2026-12-24T05:58:15.276Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html, https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet, https://developers.openai.com/api/docs/guides/tools-connectors-mcp.",
+          "before": "The public evidence this week says yes, but narrowly. W3C’s Linked Web Storage work says centralized personal data has worsened security and privacy challenges and that AI agents can unlock value only if users keep control over how data is used, while the government AI design kit adds that products need explicit heuristics for accessibility, clarity, and friction when humans and agents share workflows. That suggests security and governance can no longer sit only at infrastructure level; product teams will need stronger data-control, review, and policy boundaries inside the experience itself.",
+          "after": "The public evidence this week says yes, but narrowly. W3C’s Linked Web Storage work says centralized personal data has worsened security and privacy challenges and that AI agents can unlock value only if users keep control over how data is used, while the government AI design kit adds that products need explicit heuristics for accessibility, clarity, and friction when humans and agents share workflows. That suggests security and governance can no longer sit only at infrastructure level; product teams will need stronger data-control, review, and policy boundaries inside the experience itself.",
+          "sourceIds": [
+            "c6314847413b045d",
+            "c4522ec264b8e45a",
+            "8f086a24d994e466",
+            "dc9fe39be8390f87",
+            "71b56f15587d9f2f"
+          ]
         }
       ]
     }
   ],
   "retiredQuestions": [],
-  "generatedAt": "2026-12-22T06:39:51.194Z",
-  "lastCollectedAt": "2026-12-22T06:39:51.194Z",
-  "crawlCompletedAt": "07:39",
+  "generatedAt": "2026-12-24T05:58:15.276Z",
+  "lastCollectedAt": "2026-12-24T05:58:15.276Z",
+  "crawlCompletedAt": "06:58",
   "finalizedAt": null,
-  "revision": "3f0a50ae9b2c",
-  "sourceCount": 36,
+  "revision": "17b2405614de",
+  "sourceCount": 49,
   "webSourceCount": 7,
   "teamContributionCount": 8,
   "sourceWarnings": [
-    "79 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "67 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }
