@@ -6,8 +6,8 @@
   "date": "2026-12-21",
   "editionNumber": "040",
   "displayDate": "Week of 2026-12-21",
-  "headline": "**Repo workflows** and **agent governance** reshape design work this week",
-  "summary": "Two process questions stand out: designers are moving closer to repositories, and agentic tools are forcing stricter approval and permission boundaries. A separate UI concern is that faster AI output still appears to create avoidable accessibility debt unless review catches it early.",
+  "headline": "**Repo workflows** and **decision ownership** redraw this week’s design work",
+  "summary": "Two questions stand out: designers moving into repos is turning into an operating model problem, and AI recommendations are pushing interfaces toward explicit ownership and evidence. Security around MCP and agents remains important, but the strongest current evidence still points to workflow and decision UI changes.",
   "questions": [
     {
       "id": "46",
@@ -25,13 +25,13 @@
       "why": "If your team is moving design into the repo, you will need stronger review rules, clearer ownership, and a shared design system before speed helps instead of confusing delivery.",
       "uncertainty": "The evidence is still limited to specific organizations and one LinkedIn post plus one government case. I would want broader cross-team reporting or internal adoption data before calling this a general shift.",
       "counts": {
-        "total": 2,
-        "web": 2,
+        "total": 3,
+        "web": 3,
         "newsletters": 0
       },
-      "publisherCount": 2,
+      "publisherCount": 3,
       "firstSeen": "2026-12-21",
-      "lastUpdatedAt": "2026-12-21T05:30:07.897Z",
+      "lastUpdatedAt": "2026-12-25T05:54:35.018Z",
       "signals": [
         {
           "source": "linkedin.com",
@@ -40,8 +40,8 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-24",
-          "publishedAt": "2026-12-24T05:58:16.637Z",
+          "timing": "2026-12-25",
+          "publishedAt": "2026-12-25T05:54:36.410Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -50,6 +50,24 @@
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "Ralf Chille 1mo Report this post At Babbel , our product designers no longer prototype next to the product."
+        },
+        {
+          "source": "openai.com",
+          "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-22T06:39:51.194Z",
+          "sourceId": "f6b93302265de776",
+          "url": "https://openai.com/index/harness-engineering",
+          "happened": "OpenAI says agent-first engineering changes the team’s primary job.",
+          "changes": "The team’s work becomes designing environments, specifying intent, and building feedback loops rather than writing code directly.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "To do that, we needed to understand what changes when a software engineering team’s primary job is no longer to write code, but to design environments, specify intent, and build feedback loops that allow Codex agents to "
         },
         {
           "source": "insidegovuk.blog.gov.uk",
@@ -83,9 +101,80 @@
             "1778518010abc466",
             "968610a4a2b6b46e"
           ]
+        },
+        {
+          "at": "2026-12-25T05:54:35.018Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://openai.com/index/harness-engineering.",
+          "before": "Yes, at least in the examples surfaced this week. Babbel says designers now ship directly in the SwiftUI repo with Claude Code, while a second source from GOV.UK describes AI work requiring native app patterns, app-specific research, and earlier design adjustments rather than a traditional handoff. The tradeoff is speed and tighter alignment with implementation, but the bottleneck shifts to review, branch discipline, and who is accountable for drift.",
+          "after": "Yes, at least in the examples surfaced this week. Babbel says designers now ship directly in the SwiftUI repo with Claude Code, while a second source from GOV.UK describes AI work requiring native app patterns, app-specific research, and earlier design adjustments rather than a traditional handoff. The tradeoff is speed and tighter alignment with implementation, but the bottleneck shifts to review, branch discipline, and who is accountable for drift.",
+          "sourceIds": [
+            "1778518010abc466",
+            "f6b93302265de776",
+            "968610a4a2b6b46e"
+          ]
         }
       ]
     },
+    {
+      "id": "50",
+      "threadId": "2026-12-21:are-ai-recommendations-forcing-teams-to-redesign-the-interface-a",
+      "slug": "are-ai-recommendations-forcing-teams-to-redesign-the-interface-a",
+      "category": "UX",
+      "tags": [
+        "UX",
+        "UI"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Ownership** beats confidence theater",
+      "question": "Are AI recommendations forcing teams to redesign the interface around decision ownership?",
+      "answer": "Probably yes for high-stakes workflows. Smashing Magazine argues that the real UX problem is not explanation alone, but giving people the evidence, assumptions, impacts, and controls they need to own the decision, while its examples show how weak confidence badges and one-click acceptance fail at the point of accountability. The practical consequence is that AI surfaces need decision scaffolding, not just model output, if the user remains responsible for what happens next.",
+      "why": "If an AI feature asks someone to approve, route, or change something, you need stronger decision UI than a confidence score and a button.",
+      "uncertainty": "This is strongest for enterprise and operational decisions, not every AI feature. I would want more product examples outside one article before treating the pattern as universal. These examples come from a single publisher and do not establish an industry-wide trend.",
+      "counts": {
+        "total": 1,
+        "web": 1,
+        "newsletters": 0
+      },
+      "publisherCount": 1,
+      "firstSeen": "2026-12-25",
+      "lastUpdatedAt": "2026-12-25T05:54:35.018Z",
+      "signals": [
+        {
+          "source": "smashingmagazine.com",
+          "title": "Designing AI Recommendations Users Can Own — Smashing Magazine",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-22",
+          "publishedAt": "2026-12-22T13:00:00.000Z",
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "b22f9a5edc6ab334",
+          "url": "https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own",
+          "happened": "The article proposes a five-question diagnostic for AI decision support.",
+          "changes": "It reframes the interface problem around evidence, assumptions, impacts, controls, and rationales.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-25T05:54:35.018Z",
+          "kind": "New",
+          "reason": "Fresh evidence introduced a specific ownership-centered interaction pattern that was not covered by the prior week.",
+          "before": null,
+          "after": "Probably yes for high-stakes workflows. Smashing Magazine argues that the real UX problem is not explanation alone, but giving people the evidence, assumptions, impacts, and controls they need to own the decision, while its examples show how weak confidence badges and one-click acceptance fail at the point of accountability. The practical consequence is that AI surfaces need decision scaffolding, not just model output, if the user remains responsible for what happens next.",
+          "sourceIds": [
+            "b22f9a5edc6ab334"
+          ]
+        }
+      ]
+    }
+  ],
+  "retiredQuestions": [
     {
       "id": "47",
       "threadId": "2026-12-21:are-faster-ai-generated-interfaces-creating-a-new-accessibility-",
@@ -328,16 +417,15 @@
       ]
     }
   ],
-  "retiredQuestions": [],
-  "generatedAt": "2026-12-24T05:58:15.276Z",
-  "lastCollectedAt": "2026-12-24T05:58:15.276Z",
-  "crawlCompletedAt": "06:58",
+  "generatedAt": "2026-12-25T05:54:35.018Z",
+  "lastCollectedAt": "2026-12-25T05:54:35.018Z",
+  "crawlCompletedAt": "06:54",
   "finalizedAt": null,
-  "revision": "17b2405614de",
-  "sourceCount": 49,
+  "revision": "5223611aefe8",
+  "sourceCount": 47,
   "webSourceCount": 7,
   "teamContributionCount": 8,
   "sourceWarnings": [
-    "67 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "59 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }

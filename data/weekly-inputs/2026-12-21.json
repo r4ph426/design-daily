@@ -8,18 +8,58 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-24T05:58:16.637Z",
+    "publishedAt": "2026-12-25T05:54:36.410Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "670389e31fb749db",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html?trk=public_post_comment-text",
+    "title": "LLM Prompt Injection Prevention - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-25T05:54:35.018Z"
+  },
+  {
+    "id": "2964b067a1dd45c9",
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/tools/mcp?site_locale=en",
+    "title": "MCP connections | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-25T05:54:35.018Z"
+  },
+  {
+    "id": "0def6d370d9b3a22",
+    "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server?trk=public_post_comment-text",
+    "title": "Add custom MCP server | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-25T05:54:35.018Z"
   },
   {
     "id": "c6314847413b045d",
     "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
     "title": "AI Agent Security - OWASP Cheat Sheet Series",
     "source": "cheatsheetseries.owasp.org",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -30,9 +70,10 @@
     "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
     "title": "MCP Security - OWASP Cheat Sheet Series",
     "source": "cheatsheetseries.owasp.org",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -56,9 +97,10 @@
     "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp",
     "title": "MCP servers | OpenAI API",
     "source": "developers.openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -263,32 +305,6 @@
     "id": "49404582112d495b",
     "url": "https://www.slanted.de/product/slanted-magazine-47-digital-tools",
     "title": "Slanted Magazine #47—Digital Tools - slanted",
-    "source": "slanted.de",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-22T13:15:29.000Z",
-    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
-  },
-  {
-    "id": "9ec71bdcc4a07445",
-    "url": "https://www.slanted.de/product/slanted-special-issue-georgia-armenia",
-    "title": "Slanted Special Issue Georgia/Armenia - slanted",
-    "source": "slanted.de",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-22T13:15:29.000Z",
-    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
-  },
-  {
-    "id": "743c4f1f80ce5e50",
-    "url": "https://www.slanted.de/product/slanted-special-issue-rwanda",
-    "title": "Slanted Special Issue – Rwanda - slanted",
     "source": "slanted.de",
     "sourceKind": "newsletter inbox",
     "discoveryKinds": [
@@ -596,44 +612,5 @@
     "publishedAt": "2026-12-16T13:00:03.000Z",
     "discoveredAt": "2026-12-22T04:01:27.000Z",
     "firstCollectedAt": "2026-12-22T04:01:27.000Z"
-  },
-  {
-    "id": "b8568dd02e25ac49",
-    "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026",
-    "title": "Security incident of 19–20 December 2026 | 2026 | Blog | W3C",
-    "source": "w3.org",
-    "sourceKind": "web crawl",
-    "discoveryKinds": [
-      "web crawl"
-    ],
-    "publishedAt": "2026-12-21T22:58:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
-  },
-  {
-    "id": "e2a9762424c98639",
-    "url": "https://academy.openai.com/public/clubs/champions-ecqup/resources/redesign-one-recurring-workflow-with-ai-2026-08-21",
-    "title": "Redesign one recurring workflow with AI - Resource | OpenAI Academy",
-    "source": "academy.openai.com",
-    "sourceKind": "web research",
-    "discoveryKinds": [
-      "web research"
-    ],
-    "publishedAt": null,
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-21T05:30:07.897Z"
-  },
-  {
-    "id": "36e21eadc93041a6",
-    "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
-    "title": "The Accessibility Debt Of Vibe Coding — Smashing Magazine",
-    "source": "smashingmagazine.com",
-    "sourceKind": "web research",
-    "discoveryKinds": [
-      "web research"
-    ],
-    "publishedAt": "2026-12-17T08:00:00.000Z",
-    "discoveredAt": null,
-    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
   }
 ]
