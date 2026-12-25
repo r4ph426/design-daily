@@ -8,9 +8,48 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-25T05:54:36.410Z",
+    "publishedAt": "2026-12-25T13:47:37.591Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "a9616a0541174f80",
+    "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server",
+    "title": "Add custom MCP server | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-25T13:47:36.041Z"
+  },
+  {
+    "id": "adc2fb98c295eaf3",
+    "url": "https://developers.openai.com/blog/codex-as-a-platform",
+    "title": "Codex as a platform: build on the open agent harness | OpenAI Developers",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-25T13:47:36.041Z"
+  },
+  {
+    "id": "abf0eb04b64113b5",
+    "url": "https://openai.com/index/harness-engineering/?trk=public_post_comment-text",
+    "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-25T13:47:36.041Z"
   },
   {
     "id": "670389e31fb749db",
@@ -367,6 +406,19 @@
     "firstCollectedAt": "2026-12-24T05:58:15.276Z"
   },
   {
+    "id": "e1488c8321c4d39e",
+    "url": "https://shop.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own",
+    "title": "Designing AI Recommendations Users Can Own — Smashing Magazine",
+    "source": "shop.smashingmagazine.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": "2026-12-22T13:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-25T13:47:36.041Z"
+  },
+  {
     "id": "76d0e776b5a13da3",
     "url": "https://aiforui.dev/prompts",
     "title": "AI Prompts for Building Better UI",
@@ -527,9 +579,10 @@
     "url": "https://openai.com/index/harness-engineering",
     "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
     "source": "openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,

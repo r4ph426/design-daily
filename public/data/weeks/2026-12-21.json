@@ -6,8 +6,8 @@
   "date": "2026-12-21",
   "editionNumber": "040",
   "displayDate": "Week of 2026-12-21",
-  "headline": "**Repo workflows** and **decision ownership** redraw this week’s design work",
-  "summary": "Two questions stand out: designers moving into repos is turning into an operating model problem, and AI recommendations are pushing interfaces toward explicit ownership and evidence. Security around MCP and agents remains important, but the strongest current evidence still points to workflow and decision UI changes.",
+  "headline": "**Repo workflows** and **approval design** reshape this week",
+  "summary": "This week, the strongest evidence points to two shifts: designers are moving closer to code and AI features are being redesigned around accountability at the moment of action. Security guidance also makes tool approval and least privilege a product concern, not just an infrastructure one.",
   "questions": [
     {
       "id": "46",
@@ -41,7 +41,7 @@
             "web crawl"
           ],
           "timing": "2026-12-25",
-          "publishedAt": "2026-12-25T05:54:36.410Z",
+          "publishedAt": "2026-12-25T13:47:37.591Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -56,7 +56,8 @@
           "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
           "kind": "Web",
           "discoveryKinds": [
-            "web research"
+            "web research",
+            "web crawl"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
@@ -169,6 +170,103 @@
           "after": "Probably yes for high-stakes workflows. Smashing Magazine argues that the real UX problem is not explanation alone, but giving people the evidence, assumptions, impacts, and controls they need to own the decision, while its examples show how weak confidence badges and one-click acceptance fail at the point of accountability. The practical consequence is that AI surfaces need decision scaffolding, not just model output, if the user remains responsible for what happens next.",
           "sourceIds": [
             "b22f9a5edc6ab334"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53",
+      "threadId": "2026-12-21:are-agent-integrations-making-security-and-approval-design-part-",
+      "slug": "are-agent-integrations-making-security-and-approval-design-part-",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UX"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Tool trust** is now a product decision",
+      "question": "Are agent integrations making security and approval design part of the interface?",
+      "answer": "Yes, and the practical consequence is that trust boundaries now shape product design, not just backend policy. OWASP’s agent, MCP, and prompt-injection guidance all point to the same issue: agents can invoke tools, inherit broad permissions, and be steered by hostile content, so teams need explicit approval, least privilege, and careful validation around tool calls and connector surfaces. For designers, that means permission prompts, connector labeling, and approval states are now UX decisions, especially where actions can change data or leak sensitive context.",
+      "why": "If your product can connect tools or take actions, permission states and approval moments belong in the user experience.",
+      "uncertainty": "Most evidence here comes from OWASP and OpenAI documentation rather than observed product adoption. I would want independent product case studies to know how widely these controls are being implemented and where users actually fail.",
+      "counts": {
+        "total": 3,
+        "web": 3,
+        "newsletters": 0
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-25",
+      "lastUpdatedAt": "2026-12-25T13:47:36.041Z",
+      "signals": [
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "AI Agent Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "c6314847413b045d",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+          "happened": "OWASP identifies excessive autonomy as a key AI-agent risk.",
+          "changes": "The cheat sheet says agents may take high-impact actions without appropriate human oversight.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Excessive Autonomy : Agents taking high-impact actions without appropriate human oversight."
+        },
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "MCP Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "c4522ec264b8e45a",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
+          "happened": "OWASP describes MCP as letting LLMs decide which tools to invoke and when.",
+          "changes": "The cheat sheet frames that as a new attack surface because tool execution is dynamic and privileged.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Unlike traditional APIs where developers control every call, MCP lets LLMs decide which tools to invoke, when, and with what parameters."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Add custom MCP server | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-25T13:47:36.041Z",
+          "sourceId": "a9616a0541174f80",
+          "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server",
+          "happened": "OpenAI warns that an untrusted MCP server may trick ChatGPT into unintended tool use, including changing or deleting data.",
+          "changes": "The doc explicitly recommends connecting only servers you trust and reviewing prompt injection risks first.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "An untrusted server may access or steal information shared through app use, or trick ChatGPT into using tools in unintended ways, including changing or deleting data."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-25T13:47:36.041Z",
+          "kind": "New",
+          "reason": "Fresh current evidence adds a concrete product consequence around approvals, least privilege, and connector trust.",
+          "before": null,
+          "after": "Yes, and the practical consequence is that trust boundaries now shape product design, not just backend policy. OWASP’s agent, MCP, and prompt-injection guidance all point to the same issue: agents can invoke tools, inherit broad permissions, and be steered by hostile content, so teams need explicit approval, least privilege, and careful validation around tool calls and connector surfaces. For designers, that means permission prompts, connector labeling, and approval states are now UX decisions, especially where actions can change data or leak sensitive context.",
+          "sourceIds": [
+            "c6314847413b045d",
+            "c4522ec264b8e45a",
+            "a9616a0541174f80"
           ]
         }
       ]
@@ -417,15 +515,15 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-25T05:54:35.018Z",
-  "lastCollectedAt": "2026-12-25T05:54:35.018Z",
-  "crawlCompletedAt": "06:54",
+  "generatedAt": "2026-12-25T13:47:36.041Z",
+  "lastCollectedAt": "2026-12-25T13:47:36.041Z",
+  "crawlCompletedAt": "14:47",
   "finalizedAt": null,
-  "revision": "5223611aefe8",
-  "sourceCount": 47,
+  "revision": "d7f5e862fd6b",
+  "sourceCount": 51,
   "webSourceCount": 7,
   "teamContributionCount": 8,
   "sourceWarnings": [
-    "59 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "60 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }
