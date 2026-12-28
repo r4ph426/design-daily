@@ -1,6 +1,76 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-28",
   "changes": [
+    {
+      "kind": "changed",
+      "id": "01",
+      "title": "Figma MCP",
+      "url": "https://developers.figma.com/docs/figma-mcp-server/",
+      "fields": [
+        {
+          "field": "description",
+          "before": "Figma’s official MCP reads design context and can create or update native frames, components, variables, auto layout, and specs through supported clients and skills.",
+          "after": "Figma’s official MCP now offers a remote server as the recommended setup, with the broadest feature set for design context, canvas writing, live UI capture, code generation, comments, and specs."
+        }
+      ],
+      "evidence": "connect to the Figma MCP server in two ways: Remote MCP server (recommended) : Connects directly to Figma’s hosted endpoint at https://mcp.figma.com/mcp , without the Figma desktop app. The remote server offers the broadest set of features and is the best choice for most users. Learn how to install the remote MCP server. Desktop MCP server : Runs"
+    },
+    {
+      "kind": "changed",
+      "id": "02",
+      "title": "Playwright MCP",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "fields": [
+        {
+          "field": "description",
+          "before": "Lets an AI agent inspect and operate browser interfaces through structured accessibility data for repeatable product checks and walkthroughs.",
+          "after": "Playwright MCP is presented as a better fit for coding agents when they need persistent browser context, while still supporting exploratory automation, self-healing tests, and long-running workflows."
+        }
+      ],
+      "evidence": "coding agent , you might benefit from using the CLI+SKILLS instead. CLI : Modern coding agents increasingly favor CLI–based workflows exposed as SKILLs over MCP because CLI invocations are more token-efficient: they avoid loading large tool schemas and verbose accessibility trees into the model context, allowing agents to act through concise,"
+    },
+    {
+      "kind": "changed",
+      "id": "14",
+      "title": "Canva Skills",
+      "url": "https://github.com/canva-sdks/canva-skills",
+      "fields": [
+        {
+          "field": "description",
+          "before": "The official Canva skills package adds reusable workflows for resize, bulk create, feedback implementation, and approval-gated edits, bundled for Claude, Cursor, and Codex through the Canva Connector.",
+          "after": "The official Canva skills package now has host-specific plugin packaging for Claude, Codex, Cursor, and Antigravity, with installable workflows for resize, creation, and related Canva connector tasks."
+        }
+      ],
+      "evidence": "plugins/canva/ .claude-plugin/plugin.json Codex plugins/canva-codex/ .codex-plugin/plugin.json Cursor plugins/canva-cursor/ .cursor-plugin/plugin.json Antigravity plugins/canva-antigravity/ plugin.json Claude keeps the plugins/canva/ path because the Claude directory reads its manifest from there. What Claude loads from it is unchanged by the"
+    },
+    {
+      "kind": "changed",
+      "id": "17",
+      "title": "Seenry Skills",
+      "url": "https://github.com/ayangabryl/seenry-skills",
+      "fields": [
+        {
+          "field": "description",
+          "before": "An eight-skill design collection for research, composition, assets, motion, mobile UI, branding, decks, and video. Optional Seenry MCP adds captured-screen evidence.",
+          "after": "Seenry now includes dedicated skills for reference research, canvas comparison, motion, review, stress testing, subtraction, audit, libraries, assets, apps, and video, with optional Seenry MCP for captured-screen evidence."
+        }
+      ],
+      "evidence": "critique, UI diff review, accessibility check and motion audit — treats generic AI-slop templates as a High-on-sight blocker while honoring real studio idioms seenry-break Stress-testing a component or screen with realistic worst-case data behind a Demo / Worst case toggle, with a fix for every break seenry-subtract Removing motion, cards, badges"
+    },
+    {
+      "kind": "changed",
+      "id": "18",
+      "title": "Dembrandt",
+      "url": "https://github.com/dembrandt/dembrandt",
+      "fields": [
+        {
+          "field": "description",
+          "before": "This MCP and CLI extracts design tokens from live websites, including colors, typography, spacing, borders, shadows, motion, components, breakpoints, and WCAG contrast findings.",
+          "after": "Dembrandt’s MCP and CLI can extract design tokens from live websites, including colors, typography, spacing, borders, shadows, motion, components, breakpoints, and WCAG contrast findings."
+        }
+      ],
+      "evidence": "run downloads the matching Chromium once, into a shared Playwright cache. The MCP server does not: run npx dembrandt install-browser before its first extraction. Or use npx without installing: npx dembrandt dembrandt.com . Requires Node.js 20.10+ Or install the MCP server straight into your editor and let the agent run it: Using an AI agent?"
+    },
     {
       "kind": "changed",
       "id": "20",
@@ -9,11 +79,11 @@
       "fields": [
         {
           "field": "description",
-          "before": "A timeline inside Figma Design for editable keyframe animation, reusable motion styles, and supported Lottie exports. The 30 September release extends its open beta.",
-          "after": "Add that Figma Motion can export animations from Figma Motion to MP4, WebM, GIF, or SVG, with larger-than-1920×1080 or over-30 FPS exports limited to specific paid plans."
+          "before": "Add that Figma Motion can export animations from Figma Motion to MP4, WebM, GIF, or SVG, with larger-than-1920×1080 or over-30 FPS exports limited to specific paid plans.",
+          "after": "Figma Motion can export animations from top-level frames to MP4, WebM, GIF, or SVG, and supports Lottie-oriented workflows with the usual format limitations."
         }
       ],
-      "evidence": "export animations created in Figma Motion to share designs with others, move content between tools, or save copies of your work outside of Figma. Export an animation to MP4, WebM, GIF, or SVG Exporting animations larger than 1920 × 1080 or exceeding 30 FPS requires the Professional , Education , Organization , and Enterprise plans. Top-level"
+      "evidence": "Note: If you don't see the Animated tab in the Export section, make sure you're selecting a top-level frame. Top-level frames are frames placed directly on the canvas. Only top-level frames can be exported as animations. About exporting Lottie files Lottie is a lightweight, JSON-based animation format that delivers high-quality motion across web,"
     },
     {
       "kind": "changed",
@@ -23,39 +93,11 @@
       "fields": [
         {
           "field": "description",
-          "before": "The Figma agent can connect a library from the file, reference specific components, variables, and styles with @, and use that context to produce outputs aligned to the team system.",
-          "after": "Add that the Figma agent can generate and remix designs, automate busywork, and provide design feedback directly in Figma Design."
+          "before": "Add that the Figma agent can generate and remix designs, automate busywork, and provide design feedback directly in Figma Design.",
+          "after": "The Figma agent can generate and remix designs, automate busywork, and run in the canvas prompt box or a persistent sidebar, including parallel prompts and library-aware context."
         }
       ],
-      "evidence": "Work with the Figma agent in design files Who can use this feature Starter , Professional , Education (not K-12) , Organization , and Enterprise plans In Figma Design, you can collaborate with an agent to generate and remix designs, automate busywork, and get design feedback. To get started, select any layer on the canvas and click Agents to open"
-    },
-    {
-      "kind": "changed",
-      "id": "22",
-      "title": "Iconiq UI",
-      "url": "https://iconiqui.com/",
-      "fields": [
-        {
-          "field": "description",
-          "before": "An open-source UI collection delivered as editable local components through the shadcn registry, with an optional connection through shadcn MCP.",
-          "after": "Add that Iconiq UI can be connected to shadcn MCP so editable components can be installed straight from an AI editor."
-        }
-      ],
-      "evidence": "happened, not decoration fighting for attention. View components Vercel Open Source Program Install Iconiq UI components straight from your editor. Connect Iconiq UI to shadcn MCP and install editable components straight from your AI editor. Prefer browsing? Explore every component in the marketplace. Set up MCP View marketplace Sponsors Visit"
-    },
-    {
-      "kind": "changed",
-      "id": "auto-33b8e3ab06b7",
-      "title": "Design-components-for-AI-agents",
-      "url": "https://github.com/richawo/Design-components-for-AI-agents",
-      "fields": [
-        {
-          "field": "description",
-          "before": "The repository provides animated React, Tailwind CSS, and React Native components, plus design briefs and JSON prompts, with examples that include motion, charts, navigation, and other UI patterns.",
-          "after": "Add that this repository provides animated React, Tailwind CSS, and React Native components for AI coding agents, with source code, design briefs, and JSON prompts."
-        }
-      ],
-      "evidence": "Repository files navigation README License More items React components for AI coding agents Bring taste to what your agent ships. Animated React, Tailwind CSS and React Native components for Claude Code, Cursor, Codex and other AI coding agents. Every component comes with source code, a design brief and a JSON prompt. Explore components ·"
+      "evidence": "the on-canvas prompt box, or use the keyboard shortcut Cmd or Ctrl + Enter . Click Dictate to speak your prompt, or start typing and press Send to run it. You can also click Agents in the left navigation bar of a design file to chat with the agent in a persistent sidebar. Tip : You can turn off on-canvas prompting by clicking Main menu >"
     },
     {
       "kind": "changed",
@@ -65,11 +107,41 @@
       "fields": [
         {
           "field": "description",
-          "before": "This open-source MCP server turns an AI coding agent into a UI designer with a visual canvas, vetted design patterns, and a quality gate before designs are shown.",
-          "after": "Add that this MCP server gives agents a visual canvas, vetted design patterns, and a quality gate before designs are shown, with plain HTML/CSS and open JSON outputs."
+          "before": "Add that this MCP server gives agents a visual canvas, vetted design patterns, and a quality gate before designs are shown, with plain HTML/CSS and open JSON outputs.",
+          "after": "This MCP server gives agents a visual canvas, vetted design patterns, and a quality gate before designs are shown, with plain HTML/CSS and open JSON outputs."
         }
       ],
-      "evidence": "review a real design in your browser, agree on it, and only then does the code get written. It works with any MCP client: Claude Code, Codex, Cursor, Windsurf, VS Code, Claude Desktop, Gemini CLI and more. Designs are plain HTML/CSS and open JSON in your repo. MIT licensed. See it at framesmith.dev . The site was designed in framesmith, and its"
+      "evidence": "It finds the MCP clients on your machine, asks which to set up, and finishes by rendering a canvas, so you know it works. It never damages a config file: it backs it up and changes only the framesmith entry. In Claude Code you can also install it as a plugin: claude plugin install framesmith --marketplace vicmaster/framesmith . You need Node 22.12"
+    },
+    {
+      "kind": "new",
+      "id": "auto-4878bd5e750a",
+      "title": "Ouro UI",
+      "url": "https://github.com/ourostack/ouro-ui",
+      "entry": {
+        "id": "auto-4878bd5e750a",
+        "title": "Ouro UI",
+        "type": "Tool",
+        "categories": [
+          "UI",
+          "Process"
+        ],
+        "practices": [
+          "Drafting",
+          "UI sketches",
+          "Review"
+        ],
+        "description": "Ouro UI defines agent-facing actions that generate both buttons and agent tools, with composed UI cards checked against the app catalog before rendering.",
+        "recommendation": "Source-reviewed; not yet team-tested. Use it on one action-driven screen and verify the card data, action boundaries, and host parity before broad rollout.",
+        "access": "Open source",
+        "setup": "Platform-specific setup required",
+        "verdict": "Watching",
+        "confidence": "Medium",
+        "reviewed": "28 Dec 2026",
+        "source": "github.com",
+        "url": "https://github.com/ourostack/ouro-ui"
+      },
+      "evidence": "servers, App Intents, AppFunctions, Windows App Actions), with a kit and an AX X-ray. Guide: https://ui.ouroboros.bot/docs/ax.md Actions : declare an action once to generate its button and its agent tools; existing MCP tools keep their names and inputs. 8 Each is a read, a write, consequential (the person confirms first) or person-only (no agent"
     }
   ],
   "warnings": [

@@ -1,6 +1,16 @@
 {
-  "weekLabel": "Last 7 days · 15 Dec 2026 – 21 Dec 2026",
-  "weeklySignals": [],
+  "weekLabel": "Last 7 days · 22 Dec 2026 – 28 Dec 2026",
+  "weeklySignals": [
+    {
+      "title": "Ouro UI",
+      "verdict": "Watching",
+      "summary": "Source-reviewed; not yet team-tested. Use it on one action-driven screen and verify the card data, action boundaries, and host parity before broad rollout.",
+      "source": "github.com",
+      "url": "https://github.com/ourostack/ouro-ui",
+      "foundOn": "2026-12-28",
+      "id": "01"
+    }
+  ],
   "tools": [
     {
       "id": "01",
@@ -15,10 +25,10 @@
         "UI sketches",
         "Review"
       ],
-      "description": "Figma’s official MCP reads design context and can create or update native frames, components, variables, auto layout, and specs through supported clients and skills.",
+      "description": "Figma’s official MCP now offers a remote server as the recommended setup, with the broadest feature set for design context, canvas writing, live UI capture, code generation, comments, and specs.",
       "verdict": "Useful now",
       "confidence": "High",
-      "reviewed": "26 Oct 2026",
+      "reviewed": "28 Dec 2026",
       "source": "developers.figma.com",
       "url": "https://developers.figma.com/docs/figma-mcp-server/",
       "access": "Figma account",
@@ -38,10 +48,10 @@
         "Accessibility",
         "Flows"
       ],
-      "description": "Lets an AI agent inspect and operate browser interfaces through structured accessibility data for repeatable product checks and walkthroughs.",
+      "description": "Playwright MCP is presented as a better fit for coding agents when they need persistent browser context, while still supporting exploratory automation, self-healing tests, and long-running workflows.",
       "verdict": "Best practice",
       "confidence": "High",
-      "reviewed": "12 Oct 2026",
+      "reviewed": "28 Dec 2026",
       "source": "github.com/microsoft/playwright-mcp",
       "url": "https://github.com/microsoft/playwright-mcp",
       "access": "Open source",
@@ -317,10 +327,10 @@
         "Creative exploration",
         "Review"
       ],
-      "description": "The official Canva skills package adds reusable workflows for resize, bulk create, feedback implementation, and approval-gated edits, bundled for Claude, Cursor, and Codex through the Canva Connector.",
+      "description": "The official Canva skills package now has host-specific plugin packaging for Claude, Codex, Cursor, and Antigravity, with installable workflows for resize, creation, and related Canva connector tasks.",
       "verdict": "Worth trying",
       "confidence": "High",
-      "reviewed": "2 Nov 2026",
+      "reviewed": "28 Dec 2026",
       "source": "github.com/canva-sdks/canva-skills",
       "url": "https://github.com/canva-sdks/canva-skills",
       "access": "Open source + Canva account",
@@ -393,10 +403,10 @@
         "Review",
         "Creative exploration"
       ],
-      "description": "An eight-skill design collection for research, composition, assets, motion, mobile UI, branding, decks, and video. Optional Seenry MCP adds captured-screen evidence.",
+      "description": "Seenry now includes dedicated skills for reference research, canvas comparison, motion, review, stress testing, subtraction, audit, libraries, assets, apps, and video, with optional Seenry MCP for captured-screen evidence.",
       "verdict": "Worth trying",
       "confidence": "Medium",
-      "reviewed": "7 Oct 2026",
+      "reviewed": "28 Dec 2026",
       "source": "github.com/ayangabryl/seenry-skills",
       "url": "https://github.com/ayangabryl/seenry-skills",
       "access": "Open source",
@@ -415,10 +425,10 @@
         "Review",
         "Pattern research"
       ],
-      "description": "This MCP and CLI extracts design tokens from live websites, including colors, typography, spacing, borders, shadows, motion, components, breakpoints, and WCAG contrast findings.",
+      "description": "Dembrandt’s MCP and CLI can extract design tokens from live websites, including colors, typography, spacing, borders, shadows, motion, components, breakpoints, and WCAG contrast findings.",
       "verdict": "Worth trying",
       "confidence": "Medium",
-      "reviewed": "7 Dec 2026",
+      "reviewed": "28 Dec 2026",
       "source": "github.com/dembrandt/dembrandt",
       "url": "https://github.com/dembrandt/dembrandt",
       "access": "Open source",
@@ -460,10 +470,10 @@
         "Drafting",
         "Review"
       ],
-      "description": "Add that Figma Motion can export animations from Figma Motion to MP4, WebM, GIF, or SVG, with larger-than-1920×1080 or over-30 FPS exports limited to specific paid plans.",
+      "description": "Figma Motion can export animations from top-level frames to MP4, WebM, GIF, or SVG, and supports Lottie-oriented workflows with the usual format limitations.",
       "verdict": "Worth trying",
       "confidence": "Medium",
-      "reviewed": "21 Dec 2026",
+      "reviewed": "28 Dec 2026",
       "source": "help.figma.com",
       "url": "https://help.figma.com/hc/en-us/articles/41307983648407-Export-animations-from-Figma",
       "access": "Export requires file permission to copy and share. MP4, WebM, GIF, and SVG exports above 1920 × 1080 or 30 FPS require Professional, Education, Organization, or Enterprise.",
@@ -529,10 +539,10 @@
         "UI sketches",
         "Review"
       ],
-      "description": "Add that the Figma agent can generate and remix designs, automate busywork, and provide design feedback directly in Figma Design.",
+      "description": "The Figma agent can generate and remix designs, automate busywork, and run in the canvas prompt box or a persistent sidebar, including parallel prompts and library-aware context.",
       "verdict": "Worth trying",
       "confidence": "Medium",
-      "reviewed": "21 Dec 2026",
+      "reviewed": "28 Dec 2026",
       "source": "help.figma.com",
       "url": "https://help.figma.com/hc/en-us/articles/37998629035799-Work-with-the-Figma-agent-in-design-files",
       "access": "Figma plan and file access",
@@ -674,13 +684,13 @@
         "Review",
         "Accessibility"
       ],
-      "description": "Add that this MCP server gives agents a visual canvas, vetted design patterns, and a quality gate before designs are shown, with plain HTML/CSS and open JSON outputs.",
+      "description": "This MCP server gives agents a visual canvas, vetted design patterns, and a quality gate before designs are shown, with plain HTML/CSS and open JSON outputs.",
       "recommendation": "Try it on one design iteration that needs a quality gate, then compare the canvas output with your current review criteria.",
       "access": "Open source",
       "setup": "Not stated; MCP client setup required",
       "verdict": "Watching",
       "confidence": "Medium",
-      "reviewed": "21 Dec 2026",
+      "reviewed": "28 Dec 2026",
       "source": "github.com",
       "url": "https://github.com/vicmaster/framesmith"
     },
@@ -754,6 +764,29 @@
       "reviewed": "16 Nov 2026",
       "source": "github.com",
       "url": "https://github.com/kaydenplayZ/agent-skills-guide"
+    },
+    {
+      "id": "auto-4878bd5e750a",
+      "title": "Ouro UI",
+      "type": "Tool",
+      "categories": [
+        "UI",
+        "Process"
+      ],
+      "practices": [
+        "Drafting",
+        "UI sketches",
+        "Review"
+      ],
+      "description": "Ouro UI defines agent-facing actions that generate both buttons and agent tools, with composed UI cards checked against the app catalog before rendering.",
+      "recommendation": "Source-reviewed; not yet team-tested. Use it on one action-driven screen and verify the card data, action boundaries, and host parity before broad rollout.",
+      "access": "Open source",
+      "setup": "Platform-specific setup required",
+      "verdict": "Watching",
+      "confidence": "Medium",
+      "reviewed": "28 Dec 2026",
+      "source": "github.com",
+      "url": "https://github.com/ourostack/ouro-ui"
     }
   ],
   "findings": [
@@ -865,6 +898,14 @@
       "source": "github.com",
       "url": "https://github.com/kaydenplayZ/agent-skills-guide",
       "foundOn": "2026-11-16"
+    },
+    {
+      "title": "Ouro UI",
+      "verdict": "Watching",
+      "summary": "Source-reviewed; not yet team-tested. Use it on one action-driven screen and verify the card data, action boundaries, and host parity before broad rollout.",
+      "source": "github.com",
+      "url": "https://github.com/ourostack/ouro-ui",
+      "foundOn": "2026-12-28"
     }
   ]
 }
