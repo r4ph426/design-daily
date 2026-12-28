@@ -1,0 +1,565 @@
+[
+  {
+    "id": "1778518010abc466",
+    "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
+    "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+    "source": "linkedin.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-28T06:16:52.315Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "815959bf58e6d871",
+    "url": "https://agenticdesign.school/changelog",
+    "title": "Content updates | Agentic Design School",
+    "source": "agenticdesign.school",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-28T06:16:51.039Z"
+  },
+  {
+    "id": "7f98117c7cc3c086",
+    "url": "https://agenticdesign.school/books/the-agentic-designers-handbook",
+    "title": "The Agentic Designer&#x27;s Handbook — Living Course Book | Agentic Design School",
+    "source": "agenticdesign.school",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-28T06:16:51.039Z"
+  },
+  {
+    "id": "2689df70f2905da5",
+    "url": "https://paper.design/docs/components",
+    "title": "Components",
+    "source": "paper.design",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-28T06:16:51.039Z"
+  },
+  {
+    "id": "173b43888b95de61",
+    "url": "https://paper.design/docs/mcp",
+    "title": "MCP",
+    "source": "paper.design",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-28T06:16:51.039Z"
+  },
+  {
+    "id": "01502a208257d5c5",
+    "url": "https://paper.design/roadmap",
+    "title": "Roadmap • Paper",
+    "source": "paper.design",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-28T06:16:51.039Z"
+  },
+  {
+    "id": "2edebf9c40f80ad7",
+    "url": "https://agenticdesign.school/articles/reference-research-before-you-prompt",
+    "title": "Reference Research Before You Prompt: How to Run Structured UI Teardowns With Agents | Agentic Design School",
+    "source": "agenticdesign.school",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "discoveredAt": "2026-12-27T23:29:44.000Z",
+    "firstCollectedAt": "2026-12-27T23:29:44.000Z"
+  },
+  {
+    "id": "e9f9058ba3a78b52",
+    "url": "https://agenticdesign.school/courses",
+    "title": "Courses | Agentic Design School",
+    "source": "agenticdesign.school",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-27T23:29:44.000Z",
+    "firstCollectedAt": "2026-12-27T23:29:44.000Z"
+  },
+  {
+    "id": "531ce33325e83825",
+    "url": "https://buttondown.com/agenticdesignschool/archive/research-before-you-prompt-structured-ui-teardowns",
+    "title": "Research before you prompt: structured UI teardowns with agents • Buttondown",
+    "source": "buttondown.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-27T23:29:44.000Z",
+    "firstCollectedAt": "2026-12-27T23:29:44.000Z"
+  },
+  {
+    "id": "92c169c998390b36",
+    "url": "https://agenticdesign.school/articles/from-screenshots-to-storyboards",
+    "title": "From Screenshots to Storyboards: How Designers Verify Moving Work With Agents | Agentic Design School",
+    "source": "agenticdesign.school",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "discoveredAt": "2026-12-27T23:29:42.000Z",
+    "firstCollectedAt": "2026-12-27T23:29:42.000Z"
+  },
+  {
+    "id": "9b5d91099d8d6948",
+    "url": "https://buttondown.com/agenticdesignschool/archive/verify-moving-work-with-storyboards-not-folders-of",
+    "title": "Verify moving work with storyboards, not folders of PNGs • Buttondown",
+    "source": "buttondown.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-27T23:29:42.000Z",
+    "firstCollectedAt": "2026-12-27T23:29:42.000Z"
+  },
+  {
+    "id": "a9616a0541174f80",
+    "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server",
+    "title": "Add custom MCP server | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web research",
+      "web crawl"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-25T13:47:36.041Z"
+  },
+  {
+    "id": "c6314847413b045d",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+    "title": "AI Agent Security - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web research",
+      "web crawl"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
+  },
+  {
+    "id": "c4522ec264b8e45a",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
+    "title": "MCP Security - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web research",
+      "web crawl"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
+  },
+  {
+    "id": "a830d4f471e5228a",
+    "url": "https://www.slanted.de/product/limited-special-edition-amsterdam-dtf-transfer",
+    "title": "Limited Special Edition Amsterdam: DTF Transfer + Slanted Magazine",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "f9bbb5bbddd0f5a3",
+    "url": "https://www.slanted.de/product/limited-special-edition-type-fashion",
+    "title": "Limited Special Edition Type Fashion - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "0215bf829b4e0371",
+    "url": "https://www.slanted.de/product/limited-special-edition-ukraine",
+    "title": "Limited Special Edition Ukraine: Sticker Set + Slanted Magazine #43–Ukraine - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "4a3cd6b8eaf8daa3",
+    "url": "https://www.slanted.de/product/slanted-magazine-35-los-angeles",
+    "title": "Slanted Magazine #35—L.A. - Los Angeles - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "7bac4f55f8b11995",
+    "url": "https://www.slanted.de/product/slanted-magazine-41-amsterdam",
+    "title": "Slanted Magazine #41—Amsterdam Slanted Publishers- slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "e96a31e35cab25ab",
+    "url": "https://www.slanted.de/product/slanted-magazine-43-ukraine",
+    "title": "Slanted Magazine #43—Ukraine - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "a4384fc681a25d06",
+    "url": "https://www.slanted.de/product/slanted-magazine-44-type-fashion",
+    "title": "Slanted Magazine #44—Type Fashion - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "1c43c7797f2d7648",
+    "url": "https://www.slanted.de/product/slanted-magazine-45-sex",
+    "title": "Slanted Magazine #45—Sex - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "3423ef061c9fedd5",
+    "url": "https://www.slanted.de/product/slanted-magazine-46-cairo",
+    "title": "Slanted Magazine #46—Cairo - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "49404582112d495b",
+    "url": "https://www.slanted.de/product/slanted-magazine-47-digital-tools",
+    "title": "Slanted Magazine #47—Digital Tools - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "e19db49f7728255c",
+    "url": "https://www.slanted.de/product/special-edition-cairo",
+    "title": "Limited Special Edition Cairo: Photo Prints + Slanted Magazine #46 - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "e5bcf527f6f50517",
+    "url": "https://www.slanted.de/product/special-edition-digital-tools-2",
+    "title": "Limited Special Edition Digital Tools: Art Prints + Slanted Magazine #47 - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "8a8b2dbc805442c1",
+    "url": "https://www.slanted.de/product/special-edition-sex",
+    "title": "Limited Special Edition Sex: Art Prints + Slanted Magazine #45—Sex - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "d414429c4c54e32d",
+    "url": "https://www.slanted.de/sale",
+    "title": "Sale - slanted",
+    "source": "slanted.de",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T13:15:29.000Z",
+    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "b22f9a5edc6ab334",
+    "url": "https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own",
+    "title": "Designing AI Recommendations Users Can Own — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-22T13:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-24T05:58:15.276Z"
+  },
+  {
+    "id": "e1488c8321c4d39e",
+    "url": "https://shop.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own",
+    "title": "Designing AI Recommendations Users Can Own — Smashing Magazine",
+    "source": "shop.smashingmagazine.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": "2026-12-22T13:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-28T06:16:51.039Z"
+  },
+  {
+    "id": "76d0e776b5a13da3",
+    "url": "https://aiforui.dev/prompts",
+    "title": "AI Prompts for Building Better UI",
+    "source": "aiforui.dev",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-12T00:00:00.000Z",
+    "discoveredAt": "2026-12-22T12:45:07.000Z",
+    "firstCollectedAt": "2026-12-22T12:45:07.000Z"
+  },
+  {
+    "id": "7d81fa3878e0b218",
+    "url": "https://elyx.design/updates/launch",
+    "title": "Design should live where your product gets made — Elyx",
+    "source": "elyx.design",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "discoveredAt": "2026-12-22T12:45:07.000Z",
+    "firstCollectedAt": "2026-12-22T12:45:07.000Z"
+  },
+  {
+    "id": "4500311e2386d157",
+    "url": "https://josefrichter.design/blog/design-factories",
+    "title": "You too need a design factory | Josef Richter",
+    "source": "josefrichter.design",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T12:45:07.000Z",
+    "firstCollectedAt": "2026-12-22T12:45:07.000Z"
+  },
+  {
+    "id": "5d8b0dd821afaec4",
+    "url": "https://lethain.com/everything-that-hasnt-changed",
+    "title": "Everything that hasn't changed | Irrational Exuberance",
+    "source": "lethain.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-12T13:00:00.000Z",
+    "discoveredAt": "2026-12-22T12:45:07.000Z",
+    "firstCollectedAt": "2026-12-22T12:45:07.000Z"
+  },
+  {
+    "id": "5af197fe4f121431",
+    "url": "https://paper.design/blog/components",
+    "title": "Components in Paper, for you and your agent",
+    "source": "paper.design",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T12:45:07.000Z",
+    "firstCollectedAt": "2026-12-22T12:45:07.000Z"
+  },
+  {
+    "id": "9f0e1e0622806d1b",
+    "url": "https://www.petermerholz.com/newsletter/of-course-you-can-measure-design-quality",
+    "title": "Of course you can measure design quality",
+    "source": "petermerholz.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-30T13:00:00.000Z",
+    "discoveredAt": "2026-12-22T12:45:07.000Z",
+    "firstCollectedAt": "2026-12-22T12:45:07.000Z"
+  },
+  {
+    "id": "f6b93302265de776",
+    "url": "https://openai.com/index/harness-engineering",
+    "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web research",
+      "web crawl"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-22T06:39:51.194Z"
+  },
+  {
+    "id": "6c00cfd6a985df0b",
+    "url": "https://ki-briefing.com/p/229-mio-euro-staatlich-gesicherte-finanzierung-fuer-mistral",
+    "title": "Mistral AI sichert 229 Mio. Euro staatlich gestützte Finanzierung",
+    "source": "ki-briefing.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-22T04:00:00.000Z",
+    "discoveredAt": "2026-12-22T04:01:27.000Z",
+    "firstCollectedAt": "2026-12-22T04:01:27.000Z"
+  },
+  {
+    "id": "fec49a11119163b3",
+    "url": "https://openintelligence.foundation/protect-open-models",
+    "title": "Protect Open Models. Protect Free Speech. Protect American Innovation. - The Open Intelligence Foundation",
+    "source": "openintelligence.foundation",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-22T04:01:27.000Z",
+    "firstCollectedAt": "2026-12-22T04:01:27.000Z"
+  },
+  {
+    "id": "7c15b92f8f920c91",
+    "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china",
+    "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China | TechCrunch",
+    "source": "techcrunch.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-17T19:55:41.000Z",
+    "discoveredAt": "2026-12-22T04:01:27.000Z",
+    "firstCollectedAt": "2026-12-22T04:01:27.000Z"
+  },
+  {
+    "id": "fa4fe6f1d0157298",
+    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+    "title": "Mistral takes aim at China’s open AI dominance with 2 new models | TechCrunch",
+    "source": "techcrunch.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-17T18:29:37.000Z",
+    "discoveredAt": "2026-12-22T04:01:27.000Z",
+    "firstCollectedAt": "2026-12-22T04:01:27.000Z"
+  },
+  {
+    "id": "c2b4a23540776c43",
+    "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+    "title": "Google unveils Gemini Titanium cybersecurity AI model",
+    "source": "cnbc.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-16T16:00:01.000Z",
+    "discoveredAt": "2026-12-22T04:01:27.000Z",
+    "firstCollectedAt": "2026-12-22T04:01:27.000Z"
+  },
+  {
+    "id": "2b09f39f8a1e4ae1",
+    "url": "https://www.wunc.org/national/2026-12-16/states-sue-openai-meta-anthropic-and-chinese-ai-giants-over-catastrophic-risks",
+    "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over &#x27;catastrophic&#x27; risks | WUNC News",
+    "source": "wunc.org",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-16T13:00:03.000Z",
+    "discoveredAt": "2026-12-22T04:01:27.000Z",
+    "firstCollectedAt": "2026-12-22T04:01:27.000Z"
+  }
+]

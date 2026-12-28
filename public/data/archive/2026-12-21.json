@@ -1,0 +1,529 @@
+{
+  "schemaVersion": 2,
+  "cadence": "weekly",
+  "weekStart": "2026-12-21",
+  "weekEnd": "2026-12-25",
+  "date": "2026-12-21",
+  "editionNumber": "040",
+  "displayDate": "Week of 2026-12-21",
+  "headline": "**Repo workflows** and **approval design** reshape this week",
+  "summary": "This week, the strongest evidence points to two shifts: designers are moving closer to code and AI features are being redesigned around accountability at the moment of action. Security guidance also makes tool approval and least privilege a product concern, not just an infrastructure one.",
+  "questions": [
+    {
+      "id": "46",
+      "threadId": "2026-12-21:are-product-designers-being-pulled-into-the-code-repository-as-a",
+      "slug": "are-product-designers-being-pulled-into-the-code-repository-as-a",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UI"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Design in repo** changes the handoff",
+      "question": "Are product designers being pulled into the code repository as AI workflows accelerate?",
+      "answer": "Yes, at least in the examples surfaced this week. Babbel says designers now ship directly in the SwiftUI repo with Claude Code, while a second source from GOV.UK describes AI work requiring native app patterns, app-specific research, and earlier design adjustments rather than a traditional handoff. The tradeoff is speed and tighter alignment with implementation, but the bottleneck shifts to review, branch discipline, and who is accountable for drift.",
+      "why": "If your team is moving design into the repo, you will need stronger review rules, clearer ownership, and a shared design system before speed helps instead of confusing delivery.",
+      "uncertainty": "The evidence is still limited to specific organizations and one LinkedIn post plus one government case. I would want broader cross-team reporting or internal adoption data before calling this a general shift.",
+      "counts": {
+        "total": 3,
+        "web": 3,
+        "newsletters": 0
+      },
+      "publisherCount": 3,
+      "firstSeen": "2026-12-21",
+      "lastUpdatedAt": "2026-12-25T05:54:35.018Z",
+      "signals": [
+        {
+          "source": "linkedin.com",
+          "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-25",
+          "publishedAt": "2026-12-25T13:47:37.591Z",
+          "firstCollectedAt": "2026-12-07T07:59:45.873Z",
+          "sourceId": "1778518010abc466",
+          "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
+          "happened": "Babbel’s product designers moved from prototyping beside the product to designing directly in the SwiftUI repo with Claude Code.",
+          "changes": "The post says the tooling was easy, but the operating model and review burden were the hard parts, and a machine-readable design system was required.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Ralf Chille 1mo Report this post At Babbel , our product designers no longer prototype next to the product."
+        },
+        {
+          "source": "openai.com",
+          "title": "Harness engineering: leveraging Codex in an agent-first world | OpenAI",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-22T06:39:51.194Z",
+          "sourceId": "f6b93302265de776",
+          "url": "https://openai.com/index/harness-engineering",
+          "happened": "OpenAI says agent-first engineering changes the team’s primary job.",
+          "changes": "The team’s work becomes designing environments, specifying intent, and building feedback loops rather than writing code directly.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "To do that, we needed to understand what changes when a software engineering team’s primary job is no longer to write code, but to design environments, specify intent, and build feedback loops that allow Codex agents to "
+        },
+        {
+          "source": "insidegovuk.blog.gov.uk",
+          "title": "Designing GOV.UK Chat for the GOV.UK app – Inside GOV.UK",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "968610a4a2b6b46e",
+          "url": "https://insidegovuk.blog.gov.uk/2026/08/19/designing-gov-uk-chat-for-the-gov-uk-app",
+          "happened": "GOV.UK said designing a live AI conversational experience required different skills than other GDS work.",
+          "changes": "The team adapted designs through app-specific patterns, user research rounds, and small-scale testing rather than relying on a static handoff.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Designing for a live, conversation-based interaction with a generative AI system is very different to other things we design at GDS and requires different skills."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-21T05:30:07.897Z",
+          "kind": "New",
+          "reason": "Current evidence materially introduces designers shipping through PRs and repo-based workflow changes, which alters operating models and review burden.",
+          "before": null,
+          "after": "Yes, at least in the examples surfaced this week. Babbel says designers now ship directly in the SwiftUI repo with Claude Code, while a second source from GOV.UK describes AI work requiring native app patterns, app-specific research, and earlier design adjustments rather than a traditional handoff. The tradeoff is speed and tighter alignment with implementation, but the bottleneck shifts to review, branch discipline, and who is accountable for drift.",
+          "sourceIds": [
+            "1778518010abc466",
+            "968610a4a2b6b46e"
+          ]
+        },
+        {
+          "at": "2026-12-25T05:54:35.018Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://openai.com/index/harness-engineering.",
+          "before": "Yes, at least in the examples surfaced this week. Babbel says designers now ship directly in the SwiftUI repo with Claude Code, while a second source from GOV.UK describes AI work requiring native app patterns, app-specific research, and earlier design adjustments rather than a traditional handoff. The tradeoff is speed and tighter alignment with implementation, but the bottleneck shifts to review, branch discipline, and who is accountable for drift.",
+          "after": "Yes, at least in the examples surfaced this week. Babbel says designers now ship directly in the SwiftUI repo with Claude Code, while a second source from GOV.UK describes AI work requiring native app patterns, app-specific research, and earlier design adjustments rather than a traditional handoff. The tradeoff is speed and tighter alignment with implementation, but the bottleneck shifts to review, branch discipline, and who is accountable for drift.",
+          "sourceIds": [
+            "1778518010abc466",
+            "f6b93302265de776",
+            "968610a4a2b6b46e"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "50",
+      "threadId": "2026-12-21:are-ai-recommendations-forcing-teams-to-redesign-the-interface-a",
+      "slug": "are-ai-recommendations-forcing-teams-to-redesign-the-interface-a",
+      "category": "UX",
+      "tags": [
+        "UX",
+        "UI"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Ownership** beats confidence theater",
+      "question": "Are AI recommendations forcing teams to redesign the interface around decision ownership?",
+      "answer": "Probably yes for high-stakes workflows. Smashing Magazine argues that the real UX problem is not explanation alone, but giving people the evidence, assumptions, impacts, and controls they need to own the decision, while its examples show how weak confidence badges and one-click acceptance fail at the point of accountability. The practical consequence is that AI surfaces need decision scaffolding, not just model output, if the user remains responsible for what happens next.",
+      "why": "If an AI feature asks someone to approve, route, or change something, you need stronger decision UI than a confidence score and a button.",
+      "uncertainty": "This is strongest for enterprise and operational decisions, not every AI feature. I would want more product examples outside one article before treating the pattern as universal. These examples come from a single publisher and do not establish an industry-wide trend.",
+      "counts": {
+        "total": 1,
+        "web": 1,
+        "newsletters": 0
+      },
+      "publisherCount": 1,
+      "firstSeen": "2026-12-25",
+      "lastUpdatedAt": "2026-12-25T05:54:35.018Z",
+      "signals": [
+        {
+          "source": "smashingmagazine.com",
+          "title": "Designing AI Recommendations Users Can Own — Smashing Magazine",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-22",
+          "publishedAt": "2026-12-22T13:00:00.000Z",
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "b22f9a5edc6ab334",
+          "url": "https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own",
+          "happened": "The article proposes a five-question diagnostic for AI decision support.",
+          "changes": "It reframes the interface problem around evidence, assumptions, impacts, controls, and rationales.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-25T05:54:35.018Z",
+          "kind": "New",
+          "reason": "Fresh evidence introduced a specific ownership-centered interaction pattern that was not covered by the prior week.",
+          "before": null,
+          "after": "Probably yes for high-stakes workflows. Smashing Magazine argues that the real UX problem is not explanation alone, but giving people the evidence, assumptions, impacts, and controls they need to own the decision, while its examples show how weak confidence badges and one-click acceptance fail at the point of accountability. The practical consequence is that AI surfaces need decision scaffolding, not just model output, if the user remains responsible for what happens next.",
+          "sourceIds": [
+            "b22f9a5edc6ab334"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53",
+      "threadId": "2026-12-21:are-agent-integrations-making-security-and-approval-design-part-",
+      "slug": "are-agent-integrations-making-security-and-approval-design-part-",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UX"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Tool trust** is now a product decision",
+      "question": "Are agent integrations making security and approval design part of the interface?",
+      "answer": "Yes, and the practical consequence is that trust boundaries now shape product design, not just backend policy. OWASP’s agent, MCP, and prompt-injection guidance all point to the same issue: agents can invoke tools, inherit broad permissions, and be steered by hostile content, so teams need explicit approval, least privilege, and careful validation around tool calls and connector surfaces. For designers, that means permission prompts, connector labeling, and approval states are now UX decisions, especially where actions can change data or leak sensitive context.",
+      "why": "If your product can connect tools or take actions, permission states and approval moments belong in the user experience.",
+      "uncertainty": "Most evidence here comes from OWASP and OpenAI documentation rather than observed product adoption. I would want independent product case studies to know how widely these controls are being implemented and where users actually fail.",
+      "counts": {
+        "total": 3,
+        "web": 3,
+        "newsletters": 0
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-25",
+      "lastUpdatedAt": "2026-12-25T13:47:36.041Z",
+      "signals": [
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "AI Agent Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "c6314847413b045d",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+          "happened": "OWASP identifies excessive autonomy as a key AI-agent risk.",
+          "changes": "The cheat sheet says agents may take high-impact actions without appropriate human oversight.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Excessive Autonomy : Agents taking high-impact actions without appropriate human oversight."
+        },
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "MCP Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "c4522ec264b8e45a",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
+          "happened": "OWASP describes MCP as letting LLMs decide which tools to invoke and when.",
+          "changes": "The cheat sheet frames that as a new attack surface because tool execution is dynamic and privileged.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Unlike traditional APIs where developers control every call, MCP lets LLMs decide which tools to invoke, when, and with what parameters."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Add custom MCP server | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-25T13:47:36.041Z",
+          "sourceId": "a9616a0541174f80",
+          "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server",
+          "happened": "OpenAI warns that an untrusted MCP server may trick ChatGPT into unintended tool use, including changing or deleting data.",
+          "changes": "The doc explicitly recommends connecting only servers you trust and reviewing prompt injection risks first.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "An untrusted server may access or steal information shared through app use, or trick ChatGPT into using tools in unintended ways, including changing or deleting data."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-25T13:47:36.041Z",
+          "kind": "New",
+          "reason": "Fresh current evidence adds a concrete product consequence around approvals, least privilege, and connector trust.",
+          "before": null,
+          "after": "Yes, and the practical consequence is that trust boundaries now shape product design, not just backend policy. OWASP’s agent, MCP, and prompt-injection guidance all point to the same issue: agents can invoke tools, inherit broad permissions, and be steered by hostile content, so teams need explicit approval, least privilege, and careful validation around tool calls and connector surfaces. For designers, that means permission prompts, connector labeling, and approval states are now UX decisions, especially where actions can change data or leak sensitive context.",
+          "sourceIds": [
+            "c6314847413b045d",
+            "c4522ec264b8e45a",
+            "a9616a0541174f80"
+          ]
+        }
+      ]
+    }
+  ],
+  "retiredQuestions": [
+    {
+      "id": "47",
+      "threadId": "2026-12-21:are-faster-ai-generated-interfaces-creating-a-new-accessibility-",
+      "slug": "are-faster-ai-generated-interfaces-creating-a-new-accessibility-",
+      "category": "UI",
+      "tags": [
+        "UI",
+        "Process"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Accessibility debt** comes with faster AI code",
+      "question": "Are faster AI-generated interfaces creating a new accessibility debt for teams?",
+      "answer": "Yes, the week’s evidence points that way. Smashing Magazine argues that vibe-coded output can look functional while missing semantic structure, alt text, contrast, and other accessibility needs, and GOV.UK’s chat work shows teams already having to solve text-size and screen-reader issues during implementation. The practical consequence is that speed alone is not a gain unless prompt, review, and testing steps explicitly catch accessibility failures before they ship.",
+      "why": "You cannot treat AI-assisted UI speed as a net win unless accessibility checks are built into the workflow, otherwise remediation and compliance work will land later.",
+      "uncertainty": "The Smashing piece summarizes research rather than presenting a new controlled study in this packet, and the GOV.UK example is a single service case. Better evidence would be comparative testing across multiple teams and outcomes over time.",
+      "counts": {
+        "total": 3,
+        "web": 3,
+        "newsletters": 0
+      },
+      "publisherCount": 3,
+      "firstSeen": "2026-12-21",
+      "lastUpdatedAt": "2026-12-21T05:30:07.897Z",
+      "signals": [
+        {
+          "source": "smashingmagazine.com",
+          "title": "The Accessibility Debt Of Vibe Coding — Smashing Magazine",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "2026-12-17",
+          "publishedAt": "2026-12-17T08:00:00.000Z",
+          "firstCollectedAt": "2026-12-18T05:14:24.965Z",
+          "sourceId": "36e21eadc93041a6",
+          "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding",
+          "happened": "The article says faster delivery can create accessibility debt because models miss what makes a UI usable for disabled users.",
+          "changes": "It frames accessibility debt as a direct tradeoff of speed when teams rely on vibe coding without rigorous auditing.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Delivery times may be faster, but accessibility debt accumulates because large language models miss what makes a user interface usable for people with disabilities."
+        },
+        {
+          "source": "insidegovuk.blog.gov.uk",
+          "title": "Designing GOV.UK Chat for the GOV.UK app – Inside GOV.UK",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "968610a4a2b6b46e",
+          "url": "https://insidegovuk.blog.gov.uk/2026/08/19/designing-gov-uk-chat-for-the-gov-uk-app",
+          "happened": "GOV.UK said the chat app introduced new accessibility challenges.",
+          "changes": "The team had to ensure controls worked with larger text and announced character limits to screen readers like VoiceOver and TalkBack.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "We also needed to address new accessibility challenges."
+        },
+        {
+          "source": "w3.org",
+          "title": "Accessibility Conformance Testing (ACT) Overview | Web Accessibility Initiative (WAI) | W3C",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "b60b222bfbc7055a",
+          "url": "https://www.w3.org/WAI/standards-guidelines/act",
+          "happened": "W3C’s ACT overview describes automated, semi-automated, and manual accessibility testing.",
+          "changes": "That establishes the testing categories teams need if they want to catch accessibility problems before release.",
+          "verdict": "Track",
+          "role": "Context",
+          "evidence": "These test rules address automated, semi-automated, and manual testing."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-21T05:30:07.897Z",
+          "kind": "New",
+          "reason": "Fresh evidence directly links AI-generated output to accessibility failures and shows concrete accessible chat design work, which strengthens the earlier concern into a current question.",
+          "before": null,
+          "after": "Yes, the week’s evidence points that way. Smashing Magazine argues that vibe-coded output can look functional while missing semantic structure, alt text, contrast, and other accessibility needs, and GOV.UK’s chat work shows teams already having to solve text-size and screen-reader issues during implementation. The practical consequence is that speed alone is not a gain unless prompt, review, and testing steps explicitly catch accessibility failures before they ship.",
+          "sourceIds": [
+            "36e21eadc93041a6",
+            "968610a4a2b6b46e",
+            "b60b222bfbc7055a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "threadId": "2026-12-21:do-ai-agents-increase-the-governance-burden-enough-to-change-ent",
+      "slug": "do-ai-agents-increase-the-governance-burden-enough-to-change-ent",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "Culture"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**AI agents** increase the governance load",
+      "question": "Do AI agents increase the governance burden enough to change enterprise security work?",
+      "answer": "The public evidence this week says yes, but narrowly. W3C’s Linked Web Storage work says centralized personal data has worsened security and privacy challenges and that AI agents can unlock value only if users keep control over how data is used, while the government AI design kit adds that products need explicit heuristics for accessibility, clarity, and friction when humans and agents share workflows. That suggests security and governance can no longer sit only at infrastructure level; product teams will need stronger data-control, review, and policy boundaries inside the experience itself.",
+      "why": "If AI agents are in your product roadmap, security and design can’t remain separate conversations. You will need clearer data boundaries and governance patterns in the product, not just in policy.",
+      "uncertainty": "The evidence here is mostly standards and design guidance, not enterprise deployment data. I would want more examples of production AI agents changing security operating models before claiming widespread change.",
+      "counts": {
+        "total": 5,
+        "web": 5,
+        "newsletters": 0
+      },
+      "publisherCount": 4,
+      "firstSeen": "2026-12-21",
+      "lastUpdatedAt": "2026-12-24T05:58:15.276Z",
+      "signals": [
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "AI Agent Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "c6314847413b045d",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+          "happened": "OWASP defines AI agents as autonomous systems with tools, memory, and actions, and says they add unique security risks.",
+          "changes": "It expands the security surface beyond traditional LLM prompt injection.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "AI Agent Security Cheat Sheet &para; Introduction &para; AI agents are autonomous systems powered by Large Language Models (LLMs) that can reason, plan, use tools, maintain memory, and take actions to accomplish goals."
+        },
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "MCP Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "c4522ec264b8e45a",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
+          "happened": "OWASP says MCP introduces a new attack surface because agents dynamically execute tools based on natural language.",
+          "changes": "It ties the governance burden directly to tool execution and trust boundaries.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "However, MCP introduces a fundamentally new attack surface: AI agents dynamically executing tools based on natural language, with access to sensitive systems."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "MCP servers | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "8f086a24d994e466",
+          "url": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp",
+          "happened": "OpenAI says tool calls can be allowed automatically or require explicit approval.",
+          "changes": "That creates a concrete control point for product and security teams.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "These tool calls can either be allowed automatically, or restricted with explicit approval required by you as the developer."
+        },
+        {
+          "source": "w3.org",
+          "title": "Linked Web Storage: towards a more decentralized web | 2026 | Blog | W3C",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2026-12-17",
+          "publishedAt": "2026-12-17T14:14:00.000Z",
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "dc9fe39be8390f87",
+          "url": "https://www.w3.org/blog/2026/linked-web-storage-towards-a-more-decentralized-web",
+          "happened": "W3C says centralized personal data has long created security and privacy challenges, amplified by AI progress.",
+          "changes": "The post frames linked storage as a way to keep users in control while still enabling AI agents to use data.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Centralization of personal data has long created security and privacy challenges, which have only become more acute recently with the progress of AI."
+        },
+        {
+          "source": "design-kit.ai.gov.uk",
+          "title": "i.AI Design Kit",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-21T05:30:07.897Z",
+          "sourceId": "71b56f15587d9f2f",
+          "url": "https://design-kit.ai.gov.uk/principles/design-heuristics",
+          "happened": "The i.AI design kit calls its heuristics a missing manual for humans and AI agents.",
+          "changes": "It defines explicit heuristics for accessibility, content, friction, and context that shape how agent-facing products should behave.",
+          "verdict": "Read",
+          "role": "Context",
+          "evidence": "Think of them as the missing manual, for humans and AI agents."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-21T05:30:07.897Z",
+          "kind": "New",
+          "reason": "Current evidence newly ties AI agents to data-control and workflow governance concerns, making this a distinct enterprise consequence rather than a generic AI trend.",
+          "before": null,
+          "after": "The public evidence this week says yes, but narrowly. W3C’s Linked Web Storage work says centralized personal data has worsened security and privacy challenges and that AI agents can unlock value only if users keep control over how data is used, while the government AI design kit adds that products need explicit heuristics for accessibility, clarity, and friction when humans and agents share workflows. That suggests security and governance can no longer sit only at infrastructure level; product teams will need stronger data-control, review, and policy boundaries inside the experience itself.",
+          "sourceIds": [
+            "dc9fe39be8390f87",
+            "71b56f15587d9f2f"
+          ]
+        },
+        {
+          "at": "2026-12-24T05:58:15.276Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html, https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet, https://developers.openai.com/api/docs/guides/tools-connectors-mcp.",
+          "before": "The public evidence this week says yes, but narrowly. W3C’s Linked Web Storage work says centralized personal data has worsened security and privacy challenges and that AI agents can unlock value only if users keep control over how data is used, while the government AI design kit adds that products need explicit heuristics for accessibility, clarity, and friction when humans and agents share workflows. That suggests security and governance can no longer sit only at infrastructure level; product teams will need stronger data-control, review, and policy boundaries inside the experience itself.",
+          "after": "The public evidence this week says yes, but narrowly. W3C’s Linked Web Storage work says centralized personal data has worsened security and privacy challenges and that AI agents can unlock value only if users keep control over how data is used, while the government AI design kit adds that products need explicit heuristics for accessibility, clarity, and friction when humans and agents share workflows. That suggests security and governance can no longer sit only at infrastructure level; product teams will need stronger data-control, review, and policy boundaries inside the experience itself.",
+          "sourceIds": [
+            "c6314847413b045d",
+            "c4522ec264b8e45a",
+            "8f086a24d994e466",
+            "dc9fe39be8390f87",
+            "71b56f15587d9f2f"
+          ]
+        }
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-25T13:47:36.041Z",
+  "lastCollectedAt": "2026-12-25T13:47:36.041Z",
+  "crawlCompletedAt": "14:47",
+  "finalizedAt": "2026-12-25T14:25:49.739Z",
+  "revision": "d7f5e862fd6b",
+  "sourceCount": 51,
+  "webSourceCount": 7,
+  "teamContributionCount": 8,
+  "sourceWarnings": [
+    "60 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+  ]
+}
