@@ -6,8 +6,8 @@
   "date": "2026-12-28",
   "editionNumber": "041",
   "displayDate": "Week of 2026-12-28",
-  "headline": "**Design systems** move into the repo, while **ownership** reframes AI decisions",
-  "summary": "This week’s strongest signal is a shift from handoff to in-repo design work, with practical guardrails, branch status, and screenshot checks becoming part of the designer’s job. A separate UX thread says AI recommendations now need evidence, assumptions, and intervention controls at the decision point, not just explanation.",
+  "headline": "**Repo-native design** and **sovereign AI** reshape the week",
+  "summary": "The strongest current evidence is that designers are being pulled closer to code, with repository-based workflows and component syncing becoming practical rather than theoretical. A second thread is that sovereignty, deployment control, and approval boundaries are turning into product-facing features, not just back-office policy.",
   "questions": [
     {
       "id": "54",
@@ -25,13 +25,13 @@
       "why": "If your team adopts this model, you will need repo literacy, clearer review ownership, and stronger guardrails around design drift and branching.",
       "uncertainty": "The current evidence is still case-based and vendor-adjacent. It is unclear how many teams will adopt this beyond early adopters, and what parts of the workflow stay in design tools versus code repos.",
       "counts": {
-        "total": 3,
-        "web": 3,
+        "total": 4,
+        "web": 4,
         "newsletters": 0
       },
       "publisherCount": 2,
       "firstSeen": "2026-12-28",
-      "lastUpdatedAt": "2026-12-28T06:16:51.039Z",
+      "lastUpdatedAt": "2026-12-29T06:59:30.623Z",
       "signals": [
         {
           "source": "linkedin.com",
@@ -40,8 +40,8 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-28",
-          "publishedAt": "2026-12-28T06:16:52.315Z",
+          "timing": "2026-12-29",
+          "publishedAt": "2026-12-29T06:59:32.182Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -56,7 +56,8 @@
           "title": "Components",
           "kind": "Web",
           "discoveryKinds": [
-            "web research"
+            "web research",
+            "web crawl"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
@@ -68,6 +69,24 @@
           "verdict": "Read",
           "role": "Supports",
           "evidence": "Agents are fluent in JSX, so they can move components between your codebase and Paper quickly and accurately, and keep them linked."
+        },
+        {
+          "source": "paper.design",
+          "title": "Components in Paper, for you and your agent",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-29T06:59:30.623Z",
+          "sourceId": "5af197fe4f121431",
+          "url": "https://paper.design/blog/components",
+          "happened": "Paper says components are designed to stay in sync with the codebase.",
+          "changes": "This reinforces the same operating model from a second Paper source.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "Designed to be kept in sync with your codebase."
         },
         {
           "source": "paper.design",
@@ -101,9 +120,246 @@
             "2689df70f2905da5",
             "01502a208257d5c5"
           ]
+        },
+        {
+          "at": "2026-12-29T06:59:30.623Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://paper.design/blog/components.",
+          "before": "Yes, at least in the examples surfaced this week. Babbel says product designers now design directly in a SwiftUI repo with Claude Code, while Paper is shipping components, MCP, and code-linked workflows that make design files and code more interoperable. The practical consequence is that design work shifts toward branch hygiene, drift checks, machine-readable systems, and review burden, so the bottleneck moves from producing screens to governing changes.",
+          "after": "Yes, at least in the examples surfaced this week. Babbel says product designers now design directly in a SwiftUI repo with Claude Code, while Paper is shipping components, MCP, and code-linked workflows that make design files and code more interoperable. The practical consequence is that design work shifts toward branch hygiene, drift checks, machine-readable systems, and review burden, so the bottleneck moves from producing screens to governing changes.",
+          "sourceIds": [
+            "1778518010abc466",
+            "2689df70f2905da5",
+            "5af197fe4f121431",
+            "01502a208257d5c5"
+          ]
         }
       ]
     },
+    {
+      "id": "57",
+      "threadId": "2026-12-28:are-security-and-approval-concerns-becoming-part-of-the-interfac",
+      "slug": "are-security-and-approval-concerns-becoming-part-of-the-interfac",
+      "category": "Culture",
+      "tags": [
+        "Culture",
+        "UI",
+        "Process"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Governance work** is moving into the design layer",
+      "question": "Are security and approval concerns becoming part of the interface itself for agentic tools?",
+      "answer": "Yes, but the evidence is still early and mostly advisory. This week’s notes and launches repeatedly put approval, permission, and inspection into the workflow: designers are told to inspect generated auth and data rules, require explicit approval before installing third-party skills or MCP servers, and treat hidden design choices as something the system must surface. The consequence for design is that governance is no longer just policy or IT plumbing; it increasingly becomes an interaction pattern with visible checkpoints.",
+      "why": "You may need to design approval states, inspection steps, and trust cues as first-class UI rather than backend policy.",
+      "uncertainty": "Most of the evidence comes from course material and commentary rather than independent product adoption data. It remains unclear which governance patterns will survive outside these examples.",
+      "counts": {
+        "total": 5,
+        "web": 4,
+        "newsletters": 1
+      },
+      "publisherCount": 4,
+      "firstSeen": "2026-12-28",
+      "lastUpdatedAt": "2026-12-29T06:59:30.623Z",
+      "signals": [
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "AI Agent Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "c6314847413b045d",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html",
+          "happened": "OWASP recommends least privilege for agent tools.",
+          "changes": "This establishes security control as a design constraint, not just a policy afterthought.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Tool Security & Least Privilege &para; Grant agents the minimum tools required for their specific task."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Automatic review | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-29T06:59:30.623Z",
+          "sourceId": "20b0e452310d3da8",
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/approvals",
+          "happened": "OpenAI exposes automatic review that approves or denies supported requests as the agent works.",
+          "changes": "This shows approval built into the agent workflow.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Automatic review approves or denies supported approval requests as an agent works, much like the automatic approval function in ChatGPT and Codex."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Add custom MCP server | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-29T06:59:30.623Z",
+          "sourceId": "0def6d370d9b3a22",
+          "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server?trk=public_post_comment-text",
+          "happened": "OpenAI warns that an untrusted MCP server may steal information or trigger unintended tool use.",
+          "changes": "This makes trust warnings part of the user-facing setup path.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "An untrusted server may access or steal information shared through app use, or trick ChatGPT into using tools in unintended ways, including changing or deleting data."
+        },
+        {
+          "source": "buttondown.com",
+          "title": "Research before you prompt: structured UI teardowns with agents • Buttondown",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-27T23:29:44.000Z",
+          "sourceId": "531ce33325e83825",
+          "url": "https://buttondown.com/agenticdesignschool/archive/research-before-you-prompt-structured-ui-teardowns",
+          "happened": "The prototyping note says to check generated auth and data rules and mark what is prototype-only.",
+          "changes": "This places security verification inside the handoff process.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Check the generated auth and data rules, and say what is verified versus prototype-only (this course has not run an Antigravity Apps publish)."
+        },
+        {
+          "source": "agenticdesign.school",
+          "title": "Content updates | Agentic Design School",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-28T06:16:51.039Z",
+          "sourceId": "815959bf58e6d871",
+          "url": "https://agenticdesign.school/changelog",
+          "happened": "The notes frame decision logs as a way to keep hidden choices from becoming defaults.",
+          "changes": "This supports surfacing governance-relevant decisions in the workflow.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "The notes frame it as a practical exercise — write the brief, build, review the decision log, and fold the surfaced gaps back into the next brief — so hidden design choices do not silently become defaults."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-28T06:16:51.039Z",
+          "kind": "New",
+          "reason": "Multiple current sources connect agentic work to approvals, permissions, and visible governance steps.",
+          "before": null,
+          "after": "Yes, but the evidence is still early and mostly advisory. This week’s notes and launches repeatedly put approval, permission, and inspection into the workflow: designers are told to inspect generated auth and data rules, require explicit approval before installing third-party skills or MCP servers, and treat hidden design choices as something the system must surface. The consequence for design is that governance is no longer just policy or IT plumbing; it increasingly becomes an interaction pattern with visible checkpoints.",
+          "sourceIds": [
+            "531ce33325e83825",
+            "815959bf58e6d871"
+          ]
+        },
+        {
+          "at": "2026-12-29T06:59:30.623Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html, https://developers.openai.com/api/docs/guides/agents-api/sessions/approvals, https://developers.openai.com/api/docs/guides/custom-mcp-server?trk=public_post_comment-text.",
+          "before": "Yes, but the evidence is still early and mostly advisory. This week’s notes and launches repeatedly put approval, permission, and inspection into the workflow: designers are told to inspect generated auth and data rules, require explicit approval before installing third-party skills or MCP servers, and treat hidden design choices as something the system must surface. The consequence for design is that governance is no longer just policy or IT plumbing; it increasingly becomes an interaction pattern with visible checkpoints.",
+          "after": "Yes, but the evidence is still early and mostly advisory. This week’s notes and launches repeatedly put approval, permission, and inspection into the workflow: designers are told to inspect generated auth and data rules, require explicit approval before installing third-party skills or MCP servers, and treat hidden design choices as something the system must surface. The consequence for design is that governance is no longer just policy or IT plumbing; it increasingly becomes an interaction pattern with visible checkpoints.",
+          "sourceIds": [
+            "c6314847413b045d",
+            "20b0e452310d3da8",
+            "0def6d370d9b3a22",
+            "531ce33325e83825",
+            "815959bf58e6d871"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "60",
+      "threadId": "2026-12-28:are-ai-vendors-turning-sovereignty-and-deployment-control-into-a",
+      "slug": "are-ai-vendors-turning-sovereignty-and-deployment-control-into-a",
+      "category": "Culture",
+      "tags": [
+        "Culture",
+        "UX"
+      ],
+      "aiLens": false,
+      "editorialTitle": "**Sovereign AI** becomes a product choice",
+      "question": "Are AI vendors turning sovereignty and deployment control into a differentiating product feature?",
+      "answer": "Yes, and this week the signal is concrete rather than rhetorical. Cohere says the Aleph Alpha combination is about giving organizations control over data, deployment, and operating model, while Mistral Discovery frames open access to research tools as part of scientific sovereignty. For design teams, that means deployment mode, data residency, and control boundaries are no longer procurement footnotes; they are part of the value proposition the interface and onboarding must explain clearly.",
+      "why": "If your product is sold into regulated or public-sector environments, your UI now has to communicate deployment control and data boundaries, not just features.",
+      "uncertainty": "The evidence is strongest for enterprise and public-sector positioning, not the broader consumer market. It is still unclear how much of this is branding versus durable product differentiation, and whether customers will choose vendors primarily on sovereignty claims.",
+      "counts": {
+        "total": 2,
+        "web": 0,
+        "newsletters": 2
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-29",
+      "lastUpdatedAt": "2026-12-29T06:59:30.623Z",
+      "signals": [
+        {
+          "source": "cohere.com",
+          "title": "Cohere & Aleph Alpha complete business combination | Cohere",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-29T04:01:13.000Z",
+          "sourceId": "80f364c9116c83b7",
+          "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+          "happened": "Cohere says it will help organizations deploy AI flexibly, govern it to their requirements, and maintain control over data and technology.",
+          "changes": "This ties sovereignty directly to operating requirements and product positioning.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Operating globally as one combined company under the Cohere brand, we are uniquely positioned to help organizations flexibly deploy AI where they need it, govern it according to their requirements, and maintain control o"
+        },
+        {
+          "source": "mistral.ai",
+          "title": "Mistral Discovery: Open Science Research Team | Mistral",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-29T04:01:13.000Z",
+          "sourceId": "2a519ed88fc78ce2",
+          "url": "https://mistral.ai/news/mistral-discovery",
+          "happened": "Mistral says the goal is frontier reasoning that is open, fast, and cheap enough for academic hardware.",
+          "changes": "This frames access and control as part of the product value, not a side promise.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "The goal is not a proprietary oracle locked behind hyperscaler budgets, but frontier reasoning that is open, fast, and cheap enough to run on academic hardware, even a single laptop."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-29T06:59:30.623Z",
+          "kind": "New",
+          "reason": "Fresh current evidence creates a distinct market-facing question about sovereignty as a product feature, with direct implications for enterprise UX.",
+          "before": null,
+          "after": "Yes, and this week the signal is concrete rather than rhetorical. Cohere says the Aleph Alpha combination is about giving organizations control over data, deployment, and operating model, while Mistral Discovery frames open access to research tools as part of scientific sovereignty. For design teams, that means deployment mode, data residency, and control boundaries are no longer procurement footnotes; they are part of the value proposition the interface and onboarding must explain clearly.",
+          "sourceIds": [
+            "80f364c9116c83b7",
+            "2a519ed88fc78ce2"
+          ]
+        }
+      ]
+    }
+  ],
+  "retiredQuestions": [
     {
       "id": "55",
       "threadId": "2026-12-28:are-ai-recommendations-forcing-teams-to-redesign-the-interface-a",
@@ -255,95 +511,17 @@
           ]
         }
       ]
-    },
-    {
-      "id": "57",
-      "threadId": "2026-12-28:are-security-and-approval-concerns-becoming-part-of-the-interfac",
-      "slug": "are-security-and-approval-concerns-becoming-part-of-the-interfac",
-      "category": "Culture",
-      "tags": [
-        "Culture",
-        "UI",
-        "Process"
-      ],
-      "aiLens": true,
-      "editorialTitle": "**Governance work** is moving into the design layer",
-      "question": "Are security and approval concerns becoming part of the interface itself for agentic tools?",
-      "answer": "Yes, but the evidence is still early and mostly advisory. This week’s notes and launches repeatedly put approval, permission, and inspection into the workflow: designers are told to inspect generated auth and data rules, require explicit approval before installing third-party skills or MCP servers, and treat hidden design choices as something the system must surface. The consequence for design is that governance is no longer just policy or IT plumbing; it increasingly becomes an interaction pattern with visible checkpoints.",
-      "why": "You may need to design approval states, inspection steps, and trust cues as first-class UI rather than backend policy.",
-      "uncertainty": "Most of the evidence comes from course material and commentary rather than independent product adoption data. It remains unclear which governance patterns will survive outside these examples.",
-      "counts": {
-        "total": 2,
-        "web": 1,
-        "newsletters": 1
-      },
-      "publisherCount": 2,
-      "firstSeen": "2026-12-28",
-      "lastUpdatedAt": "2026-12-28T06:16:51.039Z",
-      "signals": [
-        {
-          "source": "buttondown.com",
-          "title": "Research before you prompt: structured UI teardowns with agents • Buttondown",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-27T23:29:44.000Z",
-          "sourceId": "531ce33325e83825",
-          "url": "https://buttondown.com/agenticdesignschool/archive/research-before-you-prompt-structured-ui-teardowns",
-          "happened": "The prototyping note says to check generated auth and data rules and mark what is prototype-only.",
-          "changes": "This places security verification inside the handoff process.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "Check the generated auth and data rules, and say what is verified versus prototype-only (this course has not run an Antigravity Apps publish)."
-        },
-        {
-          "source": "agenticdesign.school",
-          "title": "Content updates | Agentic Design School",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-28T06:16:51.039Z",
-          "sourceId": "815959bf58e6d871",
-          "url": "https://agenticdesign.school/changelog",
-          "happened": "The notes frame decision logs as a way to keep hidden choices from becoming defaults.",
-          "changes": "This supports surfacing governance-relevant decisions in the workflow.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "The notes frame it as a practical exercise — write the brief, build, review the decision log, and fold the surfaced gaps back into the next brief — so hidden design choices do not silently become defaults."
-        }
-      ],
-      "further": [],
-      "history": [
-        {
-          "at": "2026-12-28T06:16:51.039Z",
-          "kind": "New",
-          "reason": "Multiple current sources connect agentic work to approvals, permissions, and visible governance steps.",
-          "before": null,
-          "after": "Yes, but the evidence is still early and mostly advisory. This week’s notes and launches repeatedly put approval, permission, and inspection into the workflow: designers are told to inspect generated auth and data rules, require explicit approval before installing third-party skills or MCP servers, and treat hidden design choices as something the system must surface. The consequence for design is that governance is no longer just policy or IT plumbing; it increasingly becomes an interaction pattern with visible checkpoints.",
-          "sourceIds": [
-            "531ce33325e83825",
-            "815959bf58e6d871"
-          ]
-        }
-      ]
     }
   ],
-  "retiredQuestions": [],
-  "generatedAt": "2026-12-28T06:16:51.039Z",
-  "lastCollectedAt": "2026-12-28T06:16:51.039Z",
-  "crawlCompletedAt": "07:16",
+  "generatedAt": "2026-12-29T06:59:30.623Z",
+  "lastCollectedAt": "2026-12-29T06:59:30.623Z",
+  "crawlCompletedAt": "07:59",
   "finalizedAt": null,
-  "revision": "70401ea0272a",
-  "sourceCount": 43,
+  "revision": "965ceac97f21",
+  "sourceCount": 40,
   "webSourceCount": 7,
   "teamContributionCount": 8,
   "sourceWarnings": [
-    "76 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "70 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }
