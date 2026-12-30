@@ -8,9 +8,87 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-29T06:59:32.182Z",
+    "publishedAt": "2026-12-30T06:12:46.186Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "d0fdd50936a1594c",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html",
+    "title": "MCP Security - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-30T06:12:44.563Z"
+  },
+  {
+    "id": "0e4be0b727b0267d",
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+    "title": "Code review agent | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-30T06:12:44.563Z"
+  },
+  {
+    "id": "ec4d0da92d845578",
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/approvals?site_locale=en",
+    "title": "Automatic review | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-30T06:12:44.563Z"
+  },
+  {
+    "id": "c9843a43643d2d68",
+    "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server?site_locale=en",
+    "title": "Add custom MCP server | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-30T06:12:44.563Z"
+  },
+  {
+    "id": "3bc1432a42b56cfa",
+    "url": "https://www.w3.org/blog/2026/2026-in-reviews-a-year-packed-full-of-web-privacy-reviews",
+    "title": "2026 in “Reviews”: A Year Packed Full of Web Privacy Reviews | 2026 | Blog | W3C",
+    "source": "w3.org",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-29T14:10:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-30T06:12:44.563Z"
+  },
+  {
+    "id": "d70db5ffacc12576",
+    "url": "https://www.smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing",
+    "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-29T10:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-30T06:12:44.563Z"
   },
   {
     "id": "670389e31fb749db",
@@ -30,9 +108,10 @@
     "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/approvals",
     "title": "Automatic review | OpenAI API",
     "source": "developers.openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -43,9 +122,10 @@
     "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server?trk=public_post_comment-text",
     "title": "Add custom MCP server | OpenAI API",
     "source": "developers.openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -82,9 +162,10 @@
     "url": "https://paper.design/blog/components",
     "title": "Components in Paper, for you and your agent",
     "source": "paper.design",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -95,6 +176,19 @@
     "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
     "title": "Cohere & Aleph Alpha complete business combination | Cohere",
     "source": "cohere.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-29T04:01:13.000Z",
+    "firstCollectedAt": "2026-12-29T04:01:13.000Z"
+  },
+  {
+    "id": "45cdc552181d9f31",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "title": "Laptop-sized open models match frontier 11 months later | Epoch AI",
+    "source": "epoch.ai",
     "sourceKind": "newsletter inbox",
     "discoveryKinds": [
       "newsletter inbox"
@@ -130,6 +224,19 @@
     "firstCollectedAt": "2026-12-29T04:01:13.000Z"
   },
   {
+    "id": "9935b53850acd722",
+    "url": "https://openai.com/index/voyager",
+    "title": "Introducing OpenAI Voyager | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-29T04:01:13.000Z",
+    "firstCollectedAt": "2026-12-29T04:01:13.000Z"
+  },
+  {
     "id": "f515e74d998b809e",
     "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference",
     "title": "Encrypted Inference on OpenRouter with :tee",
@@ -143,6 +250,32 @@
     "firstCollectedAt": "2026-12-29T04:01:13.000Z"
   },
   {
+    "id": "a618081ed92c5b7c",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "title": "Mistral 5 Architecture Notes | Sebastian Raschka, PhD",
+    "source": "sebastianraschka.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-18T13:00:00.000Z",
+    "discoveredAt": "2026-12-29T04:01:13.000Z",
+    "firstCollectedAt": "2026-12-29T04:01:13.000Z"
+  },
+  {
+    "id": "e1741fb01bf01fe6",
+    "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+    "title": "Stripe & the APIs of the Future",
+    "source": "a16z.news",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-29T04:01:13.000Z",
+    "firstCollectedAt": "2026-12-29T04:01:13.000Z"
+  },
+  {
     "id": "210454e1cf30ef3f",
     "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-telekom-partner-mistral-von-sicherheitsvorfall-betroffen/100280486.html",
     "title": "Künstliche Intelligenz: Telekom-Partner Mistral von Sicherheitsvorfall betroffen",
@@ -152,6 +285,45 @@
       "newsletter inbox"
     ],
     "publishedAt": "2026-12-28T01:39:28.000Z",
+    "discoveredAt": "2026-12-29T04:01:13.000Z",
+    "firstCollectedAt": "2026-12-29T04:01:13.000Z"
+  },
+  {
+    "id": "611db0b95d9338d4",
+    "url": "https://www.nprillinois.org/2026-12-22/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+    "title": "China warns of countermeasures if U.S. enacts Congress&#x27; AI export controls | NPR Illinois",
+    "source": "nprillinois.org",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-22T13:19:50.000Z",
+    "discoveredAt": "2026-12-29T04:01:13.000Z",
+    "firstCollectedAt": "2026-12-29T04:01:13.000Z"
+  },
+  {
+    "id": "f056c5ff5691a4c9",
+    "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+    "title": "Fear among doctors after AI found to abandon medical advice as patients push back | Science | The Guardian",
+    "source": "theguardian.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-24T19:00:31.000Z",
+    "discoveredAt": "2026-12-29T04:01:13.000Z",
+    "firstCollectedAt": "2026-12-29T04:01:13.000Z"
+  },
+  {
+    "id": "a0b0538801174e92",
+    "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+    "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market | AI (artificial intelligence) | The Guardian",
+    "source": "theguardian.com",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-12-23T14:38:20.000Z",
     "discoveredAt": "2026-12-29T04:01:13.000Z",
     "firstCollectedAt": "2026-12-29T04:01:13.000Z"
   },
@@ -525,5 +697,31 @@
     "publishedAt": null,
     "discoveredAt": "2026-12-22T13:15:29.000Z",
     "firstCollectedAt": "2026-12-22T13:15:29.000Z"
+  },
+  {
+    "id": "b22f9a5edc6ab334",
+    "url": "https://www.smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own",
+    "title": "Designing AI Recommendations Users Can Own — Smashing Magazine",
+    "source": "smashingmagazine.com",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-22T13:00:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-30T06:12:44.563Z"
+  },
+  {
+    "id": "b8568dd02e25ac49",
+    "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026",
+    "title": "Security incident of 19–20 December 2026 | 2026 | Blog | W3C",
+    "source": "w3.org",
+    "sourceKind": "web crawl",
+    "discoveryKinds": [
+      "web crawl"
+    ],
+    "publishedAt": "2026-12-21T22:58:00.000Z",
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-30T06:12:44.563Z"
   }
 ]

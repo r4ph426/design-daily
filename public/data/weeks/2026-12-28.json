@@ -7,7 +7,7 @@
   "editionNumber": "041",
   "displayDate": "Week of 2026-12-28",
   "headline": "**Repo-native design** and **sovereign AI** reshape the week",
-  "summary": "The strongest current evidence is that designers are being pulled closer to code, with repository-based workflows and component syncing becoming practical rather than theoretical. A second thread is that sovereignty, deployment control, and approval boundaries are turning into product-facing features, not just back-office policy.",
+  "summary": "This week is dominated by two operational shifts: designers moving closer to code and vendors making control boundaries part of the product story. Security and approval patterns are also becoming visible UI concerns, but the evidence is still mostly early-stage and implementation-led.",
   "questions": [
     {
       "id": "54",
@@ -40,16 +40,16 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-29",
-          "publishedAt": "2026-12-29T06:59:32.182Z",
+          "timing": "2026-12-30",
+          "publishedAt": "2026-12-30T06:12:46.186Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
-          "happened": "Babbel says designers now work directly in the SwiftUI repo with Claude Code.",
+          "happened": "Babbel says product designers now work directly in its SwiftUI repo with Claude Code.",
           "changes": "This makes design production repo-native rather than prototype-only.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "They design directly in our SwiftUI repo with Claude Code."
+          "evidence": "Ralf Chille 1mo Report this post At Babbel , our product designers no longer prototype next to the product."
         },
         {
           "source": "paper.design",
@@ -64,8 +64,8 @@
           "firstCollectedAt": "2026-12-28T06:16:51.039Z",
           "sourceId": "2689df70f2905da5",
           "url": "https://paper.design/docs/components",
-          "happened": "Paper says agents can move components between codebase and Paper quickly and keep them linked.",
-          "changes": "This supports the tooling direction toward linked design and code assets.",
+          "happened": "Paper says agents can move components between codebase and Paper and keep them linked.",
+          "changes": "This supports the same linked design-code direction from a product tool.",
           "verdict": "Read",
           "role": "Supports",
           "evidence": "Agents are fluent in JSX, so they can move components between your codebase and Paper quickly and accurately, and keep them linked."
@@ -75,15 +75,16 @@
           "title": "Components in Paper, for you and your agent",
           "kind": "Web",
           "discoveryKinds": [
-            "web research"
+            "web research",
+            "web crawl"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
           "firstCollectedAt": "2026-12-29T06:59:30.623Z",
           "sourceId": "5af197fe4f121431",
           "url": "https://paper.design/blog/components",
-          "happened": "Paper says components are designed to stay in sync with the codebase.",
-          "changes": "This reinforces the same operating model from a second Paper source.",
+          "happened": "Paper says components are designed to be kept in sync with the codebase.",
+          "changes": "This reinforces the repo-linked operating model from a second Paper source.",
           "verdict": "Read",
           "role": "Supports",
           "evidence": "Designed to be kept in sync with your codebase."
@@ -151,16 +152,91 @@
       "question": "Are security and approval concerns becoming part of the interface itself for agentic tools?",
       "answer": "Yes, but the evidence is still early and mostly advisory. This week’s notes and launches repeatedly put approval, permission, and inspection into the workflow: designers are told to inspect generated auth and data rules, require explicit approval before installing third-party skills or MCP servers, and treat hidden design choices as something the system must surface. The consequence for design is that governance is no longer just policy or IT plumbing; it increasingly becomes an interaction pattern with visible checkpoints.",
       "why": "You may need to design approval states, inspection steps, and trust cues as first-class UI rather than backend policy.",
-      "uncertainty": "Most of the evidence comes from course material and commentary rather than independent product adoption data. It remains unclear which governance patterns will survive outside these examples.",
+      "uncertainty": "Most of the evidence comes from course material and vendor docs rather than independent adoption data. It remains unclear which governance patterns will survive outside these examples.",
       "counts": {
-        "total": 5,
-        "web": 4,
-        "newsletters": 1
+        "total": 8,
+        "web": 6,
+        "newsletters": 2
       },
       "publisherCount": 4,
       "firstSeen": "2026-12-28",
-      "lastUpdatedAt": "2026-12-29T06:59:30.623Z",
+      "lastUpdatedAt": "2026-12-30T06:12:44.563Z",
       "signals": [
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "MCP Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-24T05:58:15.276Z",
+          "sourceId": "c4522ec264b8e45a",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet",
+          "happened": "OWASP recommends least privilege for each MCP server.",
+          "changes": "This frames tool access as a design constraint.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Principle of Least Privilege &para; Grant each MCP server the minimum permissions needed for its function."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Automatic review | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-30T06:12:44.563Z",
+          "sourceId": "ec4d0da92d845578",
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/approvals?site_locale=en",
+          "happened": "OpenAI describes automatic review that approves or denies supported requests as an agent works.",
+          "changes": "This shows approval being built into the agent workflow.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Automatic review approves or denies supported approval requests as an agent works, much like the automatic approval function in ChatGPT and Codex."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Add custom MCP server | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-30T06:12:44.563Z",
+          "sourceId": "c9843a43643d2d68",
+          "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server?site_locale=en",
+          "happened": "OpenAI warns an untrusted MCP server may steal information or trigger unintended actions.",
+          "changes": "This makes trust warnings part of the user-facing setup path.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "An untrusted server may access or steal information shared through app use, or trick ChatGPT into using tools in unintended ways, including changing or deleting data."
+        },
+        {
+          "source": "agenticdesign.school",
+          "title": "Content updates | Agentic Design School",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "web research",
+            "web crawl",
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-28T06:16:51.039Z",
+          "sourceId": "815959bf58e6d871",
+          "url": "https://agenticdesign.school/changelog",
+          "happened": "The notes say hidden design choices should not silently become defaults.",
+          "changes": "This supports surfacing governance-relevant decisions in the workflow.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "The notes frame it as a practical exercise — write the brief, build, review the decision log, and fold the surfaced gaps back into the next brief — so hidden design choices do not silently become defaults."
+        },
         {
           "source": "cheatsheetseries.owasp.org",
           "title": "AI Agent Security - OWASP Cheat Sheet Series",
@@ -233,24 +309,6 @@
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "Check the generated auth and data rules, and say what is verified versus prototype-only (this course has not run an Antigravity Apps publish)."
-        },
-        {
-          "source": "agenticdesign.school",
-          "title": "Content updates | Agentic Design School",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-28T06:16:51.039Z",
-          "sourceId": "815959bf58e6d871",
-          "url": "https://agenticdesign.school/changelog",
-          "happened": "The notes frame decision logs as a way to keep hidden choices from becoming defaults.",
-          "changes": "This supports surfacing governance-relevant decisions in the workflow.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "The notes frame it as a practical exercise — write the brief, build, review the decision log, and fold the surfaced gaps back into the next brief — so hidden design choices do not silently become defaults."
         }
       ],
       "further": [],
@@ -278,6 +336,23 @@
             "0def6d370d9b3a22",
             "531ce33325e83825",
             "815959bf58e6d871"
+          ]
+        },
+        {
+          "at": "2026-12-30T06:12:44.563Z",
+          "kind": "Evidence added",
+          "reason": "Additional security and approval sources make the governance pattern more concrete for interface design decisions this week.",
+          "before": "Yes, but the evidence is still early and mostly advisory. This week’s notes and launches repeatedly put approval, permission, and inspection into the workflow: designers are told to inspect generated auth and data rules, require explicit approval before installing third-party skills or MCP servers, and treat hidden design choices as something the system must surface. The consequence for design is that governance is no longer just policy or IT plumbing; it increasingly becomes an interaction pattern with visible checkpoints.",
+          "after": "Yes, but the evidence is still early and mostly advisory. This week’s notes and launches repeatedly put approval, permission, and inspection into the workflow: designers are told to inspect generated auth and data rules, require explicit approval before installing third-party skills or MCP servers, and treat hidden design choices as something the system must surface. The consequence for design is that governance is no longer just policy or IT plumbing; it increasingly becomes an interaction pattern with visible checkpoints.",
+          "sourceIds": [
+            "c4522ec264b8e45a",
+            "ec4d0da92d845578",
+            "c9843a43643d2d68",
+            "815959bf58e6d871",
+            "c6314847413b045d",
+            "20b0e452310d3da8",
+            "0def6d370d9b3a22",
+            "531ce33325e83825"
           ]
         }
       ]
@@ -318,7 +393,7 @@
           "firstCollectedAt": "2026-12-29T04:01:13.000Z",
           "sourceId": "80f364c9116c83b7",
           "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
-          "happened": "Cohere says it will help organizations deploy AI flexibly, govern it to their requirements, and maintain control over data and technology.",
+          "happened": "Cohere says it can help organizations flexibly deploy AI, govern it, and maintain control over data and technology.",
           "changes": "This ties sovereignty directly to operating requirements and product positioning.",
           "verdict": "Must read",
           "role": "Supports",
@@ -336,11 +411,11 @@
           "firstCollectedAt": "2026-12-29T04:01:13.000Z",
           "sourceId": "2a519ed88fc78ce2",
           "url": "https://mistral.ai/news/mistral-discovery",
-          "happened": "Mistral says the goal is frontier reasoning that is open, fast, and cheap enough for academic hardware.",
-          "changes": "This frames access and control as part of the product value, not a side promise.",
+          "happened": "Mistral frames open access to methods and tools as scientific sovereignty.",
+          "changes": "This shows the control story extending beyond enterprise procurement into research positioning.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "The goal is not a proprietary oracle locked behind hyperscaler budgets, but frontier reasoning that is open, fast, and cheap enough to run on academic hardware, even a single laptop."
+          "evidence": "This is our contribution to scientific sovereignty: open access to the methods and tools behind discovery, now including AI models."
         }
       ],
       "further": [],
@@ -513,15 +588,15 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-29T06:59:30.623Z",
-  "lastCollectedAt": "2026-12-29T06:59:30.623Z",
-  "crawlCompletedAt": "07:59",
+  "generatedAt": "2026-12-30T06:12:44.563Z",
+  "lastCollectedAt": "2026-12-30T06:12:44.563Z",
+  "crawlCompletedAt": "07:12",
   "finalizedAt": null,
-  "revision": "965ceac97f21",
-  "sourceCount": 40,
+  "revision": "f8a4a221d18b",
+  "sourceCount": 55,
   "webSourceCount": 7,
   "teamContributionCount": 8,
   "sourceWarnings": [
-    "70 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "65 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }
