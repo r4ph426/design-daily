@@ -6,8 +6,8 @@
   "date": "2026-12-28",
   "editionNumber": "041",
   "displayDate": "Week of 2026-12-28",
-  "headline": "**Repo-native design** and **sovereign AI** reshape the week",
-  "summary": "This week is dominated by two operational shifts: designers moving closer to code and vendors making control boundaries part of the product story. Security and approval patterns are also becoming visible UI concerns, but the evidence is still mostly early-stage and implementation-led.",
+  "headline": "**Repo-native design** meets **guardrailed agents** this week",
+  "summary": "The clearest shift is that designers are moving closer to code and branch-level review, with concrete repo-native workflows and better evidence for the operating costs. A second thread is that agent approvals, prompt-injection defenses, and MCP permissions are now being surfaced as interaction design concerns, not just backend policy.",
   "questions": [
     {
       "id": "54",
@@ -40,8 +40,8 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-30",
-          "publishedAt": "2026-12-30T06:12:46.186Z",
+          "timing": "2026-12-31",
+          "publishedAt": "2026-12-31T06:11:31.782Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -154,14 +154,106 @@
       "why": "You may need to design approval states, inspection steps, and trust cues as first-class UI rather than backend policy.",
       "uncertainty": "Most of the evidence comes from course material and vendor docs rather than independent adoption data. It remains unclear which governance patterns will survive outside these examples.",
       "counts": {
-        "total": 8,
-        "web": 6,
+        "total": 11,
+        "web": 9,
         "newsletters": 2
       },
       "publisherCount": 4,
       "firstSeen": "2026-12-28",
-      "lastUpdatedAt": "2026-12-30T06:12:44.563Z",
+      "lastUpdatedAt": "2026-12-31T06:11:30.283Z",
       "signals": [
+        {
+          "source": "developers.openai.com",
+          "title": "Guardrails and human review | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-31T06:11:30.283Z",
+          "sourceId": "f703ecc1dcd7d4b2",
+          "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?trk=public_post_comment-text",
+          "happened": "OpenAI says guardrails automate checks and human review handles approval decisions.",
+          "changes": "This separates automatic validation from explicit human approval.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Use guardrails for automatic checks and human review for approval decisions."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Automatic review | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-29T06:59:30.623Z",
+          "sourceId": "20b0e452310d3da8",
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/approvals",
+          "happened": "OpenAI exposes automatic review that approves or denies supported requests as the agent works.",
+          "changes": "This shows approval built into the agent workflow.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Automatic review approves or denies supported approval requests as an agent works, much like the automatic approval function in ChatGPT and Codex."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Add custom MCP server | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-30T06:12:44.563Z",
+          "sourceId": "c9843a43643d2d68",
+          "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server?site_locale=en",
+          "happened": "OpenAI warns an untrusted MCP server may steal information or trigger unintended actions.",
+          "changes": "This makes trust warnings part of the user-facing setup path.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "An untrusted server may access or steal information shared through app use, or trick ChatGPT into using tools in unintended ways, including changing or deleting data."
+        },
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "MCP Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-30T06:12:44.563Z",
+          "sourceId": "d0fdd50936a1594c",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html",
+          "happened": "OWASP recommends minimum permissions for each MCP server.",
+          "changes": "This grounds least privilege as an interface and deployment constraint.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Principle of Least Privilege &para; Grant each MCP server the minimum permissions needed for its function."
+        },
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "LLM Prompt Injection Prevention - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-31T06:11:30.283Z",
+          "sourceId": "7952100613d7af06",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+          "happened": "OWASP says test filters and guardrails rather than assuming they fail globally.",
+          "changes": "This supports treating governance checks as part of product validation.",
+          "verdict": "Must read",
+          "role": "Context",
+          "evidence": "Treat them as a reason to test your own filters, guardrails, and system prompts in every supported language, not as evidence that those controls fail."
+        },
         {
           "source": "cheatsheetseries.owasp.org",
           "title": "MCP Security - OWASP Cheat Sheet Series",
@@ -198,24 +290,6 @@
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "Automatic review approves or denies supported approval requests as an agent works, much like the automatic approval function in ChatGPT and Codex."
-        },
-        {
-          "source": "developers.openai.com",
-          "title": "Add custom MCP server | OpenAI API",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-30T06:12:44.563Z",
-          "sourceId": "c9843a43643d2d68",
-          "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server?site_locale=en",
-          "happened": "OpenAI warns an untrusted MCP server may steal information or trigger unintended actions.",
-          "changes": "This makes trust warnings part of the user-facing setup path.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "An untrusted server may access or steal information shared through app use, or trick ChatGPT into using tools in unintended ways, including changing or deleting data."
         },
         {
           "source": "agenticdesign.school",
@@ -255,24 +329,6 @@
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "Tool Security & Least Privilege &para; Grant agents the minimum tools required for their specific task."
-        },
-        {
-          "source": "developers.openai.com",
-          "title": "Automatic review | OpenAI API",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-29T06:59:30.623Z",
-          "sourceId": "20b0e452310d3da8",
-          "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/approvals",
-          "happened": "OpenAI exposes automatic review that approves or denies supported requests as the agent works.",
-          "changes": "This shows approval built into the agent workflow.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "Automatic review approves or denies supported approval requests as an agent works, much like the automatic approval function in ChatGPT and Codex."
         },
         {
           "source": "developers.openai.com",
@@ -354,81 +410,120 @@
             "0def6d370d9b3a22",
             "531ce33325e83825"
           ]
+        },
+        {
+          "at": "2026-12-31T06:11:30.283Z",
+          "kind": "Evidence added",
+          "reason": "Answer retained verbatim. Added verified citations: https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?trk=public_post_comment-text, https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html, https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html.",
+          "before": "Yes, but the evidence is still early and mostly advisory. This week’s notes and launches repeatedly put approval, permission, and inspection into the workflow: designers are told to inspect generated auth and data rules, require explicit approval before installing third-party skills or MCP servers, and treat hidden design choices as something the system must surface. The consequence for design is that governance is no longer just policy or IT plumbing; it increasingly becomes an interaction pattern with visible checkpoints.",
+          "after": "Yes, but the evidence is still early and mostly advisory. This week’s notes and launches repeatedly put approval, permission, and inspection into the workflow: designers are told to inspect generated auth and data rules, require explicit approval before installing third-party skills or MCP servers, and treat hidden design choices as something the system must surface. The consequence for design is that governance is no longer just policy or IT plumbing; it increasingly becomes an interaction pattern with visible checkpoints.",
+          "sourceIds": [
+            "f703ecc1dcd7d4b2",
+            "20b0e452310d3da8",
+            "c9843a43643d2d68",
+            "d0fdd50936a1594c",
+            "7952100613d7af06",
+            "c4522ec264b8e45a",
+            "ec4d0da92d845578",
+            "815959bf58e6d871",
+            "c6314847413b045d",
+            "0def6d370d9b3a22",
+            "531ce33325e83825"
+          ]
         }
       ]
     },
     {
-      "id": "60",
-      "threadId": "2026-12-28:are-ai-vendors-turning-sovereignty-and-deployment-control-into-a",
-      "slug": "are-ai-vendors-turning-sovereignty-and-deployment-control-into-a",
-      "category": "Culture",
+      "id": "63",
+      "threadId": "2026-12-28:are-code-review-and-regression-checks-becoming-a-first-class-des",
+      "slug": "are-code-review-and-regression-checks-becoming-a-first-class-des",
+      "category": "Process",
       "tags": [
-        "Culture",
-        "UX"
+        "Process",
+        "UI"
       ],
-      "aiLens": false,
-      "editorialTitle": "**Sovereign AI** becomes a product choice",
-      "question": "Are AI vendors turning sovereignty and deployment control into a differentiating product feature?",
-      "answer": "Yes, and this week the signal is concrete rather than rhetorical. Cohere says the Aleph Alpha combination is about giving organizations control over data, deployment, and operating model, while Mistral Discovery frames open access to research tools as part of scientific sovereignty. For design teams, that means deployment mode, data residency, and control boundaries are no longer procurement footnotes; they are part of the value proposition the interface and onboarding must explain clearly.",
-      "why": "If your product is sold into regulated or public-sector environments, your UI now has to communicate deployment control and data boundaries, not just features.",
-      "uncertainty": "The evidence is strongest for enterprise and public-sector positioning, not the broader consumer market. It is still unclear how much of this is branding versus durable product differentiation, and whether customers will choose vendors primarily on sovereignty claims.",
+      "aiLens": true,
+      "editorialTitle": "**Review burden** becomes visible work",
+      "question": "Are code review and regression checks becoming a first-class design responsibility?",
+      "answer": "Yes. Babbel describes designers shipping through PRs and relying on drift checks and screenshot comparisons, while OpenAI’s code review agent and review guardrails make branch comparison, caller tracing, and approval pauses explicit parts of the workflow. The practical consequence is that design teams now need a review protocol for screenshots, states, and file provenance, not just a handoff ritual. That changes staffing, QA ownership, and the definition of “done” for UI work.",
+      "why": "If your team moves design changes through PRs, you need a real review rubric for visual regressions and branch provenance.",
+      "uncertainty": "The evidence is still concentrated in a few examples and product docs. It remains unclear whether this becomes standard practice or stays confined to teams already operating close to code.",
       "counts": {
-        "total": 2,
-        "web": 0,
-        "newsletters": 2
+        "total": 3,
+        "web": 3,
+        "newsletters": 0
       },
       "publisherCount": 2,
-      "firstSeen": "2026-12-29",
-      "lastUpdatedAt": "2026-12-29T06:59:30.623Z",
+      "firstSeen": "2026-12-31",
+      "lastUpdatedAt": "2026-12-31T06:11:30.283Z",
       "signals": [
         {
-          "source": "cohere.com",
-          "title": "Cohere & Aleph Alpha complete business combination | Cohere",
-          "kind": "Newsletter",
+          "source": "linkedin.com",
+          "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+          "kind": "Web",
           "discoveryKinds": [
-            "newsletter inbox"
+            "web crawl"
           ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-29T04:01:13.000Z",
-          "sourceId": "80f364c9116c83b7",
-          "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
-          "happened": "Cohere says it can help organizations flexibly deploy AI, govern it, and maintain control over data and technology.",
-          "changes": "This ties sovereignty directly to operating requirements and product positioning.",
+          "timing": "2026-12-31",
+          "publishedAt": "2026-12-31T06:11:31.782Z",
+          "firstCollectedAt": "2026-12-07T07:59:45.873Z",
+          "sourceId": "1778518010abc466",
+          "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
+          "happened": "Babbel says the hardest part was review burden and who gets to shape the experience.",
+          "changes": "This names review as the central operating cost.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "Operating globally as one combined company under the Cohere brand, we are uniquely positioned to help organizations flexibly deploy AI where they need it, govern it according to their requirements, and maintain control o"
+          "evidence": "And the hardest part was human: review burden, and who gets to shape the experience."
         },
         {
-          "source": "mistral.ai",
-          "title": "Mistral Discovery: Open Science Research Team | Mistral",
-          "kind": "Newsletter",
+          "source": "developers.openai.com",
+          "title": "Code review agent | OpenAI API",
+          "kind": "Web",
           "discoveryKinds": [
-            "newsletter inbox"
+            "web research"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
-          "firstCollectedAt": "2026-12-29T04:01:13.000Z",
-          "sourceId": "2a519ed88fc78ce2",
-          "url": "https://mistral.ai/news/mistral-discovery",
-          "happened": "Mistral frames open access to methods and tools as scientific sovereignty.",
-          "changes": "This shows the control story extending beyond enterprise procurement into research positioning.",
+          "firstCollectedAt": "2026-12-31T06:11:30.283Z",
+          "sourceId": "ca587f67b0b3e5f2",
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review?site_locale=en",
+          "happened": "OpenAI’s review agent compares head commit with merge base.",
+          "changes": "This establishes branch comparison as a machine check.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "This is our contribution to scientific sovereignty: open access to the methods and tools behind discovery, now including AI models."
+          "evidence": "The agent compares the head commit with the merge base, the common ancestor of the two branches."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Guardrails and human review | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-31T06:11:30.283Z",
+          "sourceId": "f703ecc1dcd7d4b2",
+          "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?trk=public_post_comment-text",
+          "happened": "Approvals pause the run until a sensitive action is reviewed.",
+          "changes": "This shows review as a blocking workflow state, not a side note.",
+          "verdict": "Must read",
+          "role": "Context",
+          "evidence": "Approval lifecycle When a tool call needs review, the SDK follows the same pattern every time: The run records an approval interruption instead of executing the tool."
         }
       ],
       "further": [],
       "history": [
         {
-          "at": "2026-12-29T06:59:30.623Z",
+          "at": "2026-12-31T06:11:30.283Z",
           "kind": "New",
-          "reason": "Fresh current evidence creates a distinct market-facing question about sovereignty as a product feature, with direct implications for enterprise UX.",
+          "reason": "This adds a distinct, high-consequence workflow question that was not fully covered by the repo-native design question.",
           "before": null,
-          "after": "Yes, and this week the signal is concrete rather than rhetorical. Cohere says the Aleph Alpha combination is about giving organizations control over data, deployment, and operating model, while Mistral Discovery frames open access to research tools as part of scientific sovereignty. For design teams, that means deployment mode, data residency, and control boundaries are no longer procurement footnotes; they are part of the value proposition the interface and onboarding must explain clearly.",
+          "after": "Yes. Babbel describes designers shipping through PRs and relying on drift checks and screenshot comparisons, while OpenAI’s code review agent and review guardrails make branch comparison, caller tracing, and approval pauses explicit parts of the workflow. The practical consequence is that design teams now need a review protocol for screenshots, states, and file provenance, not just a handoff ritual. That changes staffing, QA ownership, and the definition of “done” for UI work.",
           "sourceIds": [
-            "80f364c9116c83b7",
-            "2a519ed88fc78ce2"
+            "1778518010abc466",
+            "ca587f67b0b3e5f2",
+            "f703ecc1dcd7d4b2"
           ]
         }
       ]
@@ -586,17 +681,93 @@
           ]
         }
       ]
+    },
+    {
+      "id": "60",
+      "threadId": "2026-12-28:are-ai-vendors-turning-sovereignty-and-deployment-control-into-a",
+      "slug": "are-ai-vendors-turning-sovereignty-and-deployment-control-into-a",
+      "category": "Culture",
+      "tags": [
+        "Culture",
+        "UX"
+      ],
+      "aiLens": false,
+      "editorialTitle": "**Sovereign AI** becomes a product choice",
+      "question": "Are AI vendors turning sovereignty and deployment control into a differentiating product feature?",
+      "answer": "Yes, and this week the signal is concrete rather than rhetorical. Cohere says the Aleph Alpha combination is about giving organizations control over data, deployment, and operating model, while Mistral Discovery frames open access to research tools as part of scientific sovereignty. For design teams, that means deployment mode, data residency, and control boundaries are no longer procurement footnotes; they are part of the value proposition the interface and onboarding must explain clearly.",
+      "why": "If your product is sold into regulated or public-sector environments, your UI now has to communicate deployment control and data boundaries, not just features.",
+      "uncertainty": "The evidence is strongest for enterprise and public-sector positioning, not the broader consumer market. It is still unclear how much of this is branding versus durable product differentiation, and whether customers will choose vendors primarily on sovereignty claims.",
+      "counts": {
+        "total": 2,
+        "web": 0,
+        "newsletters": 2
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-29",
+      "lastUpdatedAt": "2026-12-29T06:59:30.623Z",
+      "signals": [
+        {
+          "source": "cohere.com",
+          "title": "Cohere & Aleph Alpha complete business combination | Cohere",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-29T04:01:13.000Z",
+          "sourceId": "80f364c9116c83b7",
+          "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+          "happened": "Cohere says it can help organizations flexibly deploy AI, govern it, and maintain control over data and technology.",
+          "changes": "This ties sovereignty directly to operating requirements and product positioning.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Operating globally as one combined company under the Cohere brand, we are uniquely positioned to help organizations flexibly deploy AI where they need it, govern it according to their requirements, and maintain control o"
+        },
+        {
+          "source": "mistral.ai",
+          "title": "Mistral Discovery: Open Science Research Team | Mistral",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-29T04:01:13.000Z",
+          "sourceId": "2a519ed88fc78ce2",
+          "url": "https://mistral.ai/news/mistral-discovery",
+          "happened": "Mistral frames open access to methods and tools as scientific sovereignty.",
+          "changes": "This shows the control story extending beyond enterprise procurement into research positioning.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "This is our contribution to scientific sovereignty: open access to the methods and tools behind discovery, now including AI models."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-29T06:59:30.623Z",
+          "kind": "New",
+          "reason": "Fresh current evidence creates a distinct market-facing question about sovereignty as a product feature, with direct implications for enterprise UX.",
+          "before": null,
+          "after": "Yes, and this week the signal is concrete rather than rhetorical. Cohere says the Aleph Alpha combination is about giving organizations control over data, deployment, and operating model, while Mistral Discovery frames open access to research tools as part of scientific sovereignty. For design teams, that means deployment mode, data residency, and control boundaries are no longer procurement footnotes; they are part of the value proposition the interface and onboarding must explain clearly.",
+          "sourceIds": [
+            "80f364c9116c83b7",
+            "2a519ed88fc78ce2"
+          ]
+        }
+      ]
     }
   ],
-  "generatedAt": "2026-12-30T06:12:44.563Z",
-  "lastCollectedAt": "2026-12-30T06:12:44.563Z",
-  "crawlCompletedAt": "07:12",
+  "generatedAt": "2026-12-31T06:11:30.283Z",
+  "lastCollectedAt": "2026-12-31T06:11:30.283Z",
+  "crawlCompletedAt": "07:11",
   "finalizedAt": null,
-  "revision": "f8a4a221d18b",
-  "sourceCount": 55,
+  "revision": "02c5ddbf007a",
+  "sourceCount": 59,
   "webSourceCount": 7,
   "teamContributionCount": 8,
   "sourceWarnings": [
-    "65 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "61 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }

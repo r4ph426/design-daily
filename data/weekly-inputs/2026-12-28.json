@@ -8,9 +8,100 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-30T06:12:46.186Z",
+    "publishedAt": "2026-12-31T06:11:31.782Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "7952100613d7af06",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+    "title": "LLM Prompt Injection Prevention - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-31T06:11:30.283Z"
+  },
+  {
+    "id": "dfdf1ee09587a82a",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html?trk=public_post_comment-text",
+    "title": "Secure Coding with AI - OWASP Cheat Sheet Series",
+    "source": "cheatsheetseries.owasp.org",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-31T06:11:30.283Z"
+  },
+  {
+    "id": "894886c5adc28595",
+    "url": "https://cohere.com/blog/cohere-and-aleph-alpha-sign-agreement",
+    "title": "Cohere & Aleph Alpha: Transatlantic Sovereign AI | Cohere",
+    "source": "cohere.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-31T06:11:30.283Z"
+  },
+  {
+    "id": "ca587f67b0b3e5f2",
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review?site_locale=en",
+    "title": "Code review agent | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-31T06:11:30.283Z"
+  },
+  {
+    "id": "f703ecc1dcd7d4b2",
+    "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?trk=public_post_comment-text",
+    "title": "Guardrails and human review | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2026-12-31T06:11:30.283Z"
+  },
+  {
+    "id": "c12617e32a654c6d",
+    "url": "https://posts.design/blog/rebrands-2026",
+    "title": "Best rebrands of 2026: how brands showed new brand identities — posts.design",
+    "source": "posts.design",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": "2026-11-09T17:19:38.945Z",
+    "discoveredAt": "2026-12-30T08:04:42.000Z",
+    "firstCollectedAt": "2026-12-30T08:04:42.000Z"
+  },
+  {
+    "id": "ba28ed5b6e9c7667",
+    "url": "https://posts.design/brands",
+    "title": "Social media design by brand — posts.design",
+    "source": "posts.design",
+    "sourceKind": "newsletter inbox",
+    "discoveryKinds": [
+      "newsletter inbox"
+    ],
+    "publishedAt": null,
+    "discoveredAt": "2026-12-30T08:04:42.000Z",
+    "firstCollectedAt": "2026-12-30T08:04:42.000Z"
   },
   {
     "id": "d0fdd50936a1594c",
@@ -43,9 +134,10 @@
     "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/approvals?site_locale=en",
     "title": "Automatic review | OpenAI API",
     "source": "developers.openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -56,9 +148,10 @@
     "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server?site_locale=en",
     "title": "Add custom MCP server | OpenAI API",
     "source": "developers.openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -250,19 +343,6 @@
     "firstCollectedAt": "2026-12-29T04:01:13.000Z"
   },
   {
-    "id": "a618081ed92c5b7c",
-    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-    "title": "Mistral 5 Architecture Notes | Sebastian Raschka, PhD",
-    "source": "sebastianraschka.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-18T13:00:00.000Z",
-    "discoveredAt": "2026-12-29T04:01:13.000Z",
-    "firstCollectedAt": "2026-12-29T04:01:13.000Z"
-  },
-  {
     "id": "e1741fb01bf01fe6",
     "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
     "title": "Stripe & the APIs of the Future",
@@ -289,19 +369,6 @@
     "firstCollectedAt": "2026-12-29T04:01:13.000Z"
   },
   {
-    "id": "611db0b95d9338d4",
-    "url": "https://www.nprillinois.org/2026-12-22/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
-    "title": "China warns of countermeasures if U.S. enacts Congress&#x27; AI export controls | NPR Illinois",
-    "source": "nprillinois.org",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-22T13:19:50.000Z",
-    "discoveredAt": "2026-12-29T04:01:13.000Z",
-    "firstCollectedAt": "2026-12-29T04:01:13.000Z"
-  },
-  {
     "id": "f056c5ff5691a4c9",
     "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
     "title": "Fear among doctors after AI found to abandon medical advice as patients push back | Science | The Guardian",
@@ -311,19 +378,6 @@
       "newsletter inbox"
     ],
     "publishedAt": "2026-12-24T19:00:31.000Z",
-    "discoveredAt": "2026-12-29T04:01:13.000Z",
-    "firstCollectedAt": "2026-12-29T04:01:13.000Z"
-  },
-  {
-    "id": "a0b0538801174e92",
-    "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-    "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market | AI (artificial intelligence) | The Guardian",
-    "source": "theguardian.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-23T14:38:20.000Z",
     "discoveredAt": "2026-12-29T04:01:13.000Z",
     "firstCollectedAt": "2026-12-29T04:01:13.000Z"
   },
