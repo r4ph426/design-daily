@@ -6,8 +6,8 @@
   "date": "2026-12-28",
   "editionNumber": "041",
   "displayDate": "Week of 2026-12-28",
-  "headline": "**Repo-native design** and **review checks** reshape the week",
-  "summary": "The week’s strongest evidence says design work is moving closer to code, with branch hygiene, drift checks, and machine-readable systems becoming operational concerns. A second thread shows approval and security decisions moving into the interface layer, while the old review-burden question stays live with clearer proof.",
+  "headline": "**Repo-native design** and **review-heavy QA** now define the week",
+  "summary": "This week still points to design moving closer to code, with concrete repo-linked workflows and stronger review burden in the examples surfaced. Security and governance are also becoming interface concerns, while the strongest non-AI signal is that accessibility testing still needs human judgment alongside automation.",
   "questions": [
     {
       "id": "54",
@@ -41,7 +41,7 @@
             "web crawl"
           ],
           "timing": "2027-01-01",
-          "publishedAt": "2027-01-01T06:45:47.205Z",
+          "publishedAt": "2027-01-01T14:58:00.849Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -64,8 +64,8 @@
           "firstCollectedAt": "2026-12-29T06:59:30.623Z",
           "sourceId": "5af197fe4f121431",
           "url": "https://paper.design/blog/components",
-          "happened": "Paper says components are designed to be kept in sync with the codebase.",
-          "changes": "This reinforces the repo-linked operating model from a second Paper source.",
+          "happened": "Paper says components are designed to stay in sync with code.",
+          "changes": "This reinforces the linked design-code direction from a second source.",
           "verdict": "Read",
           "role": "Supports",
           "evidence": "Designed to be kept in sync with your codebase."
@@ -84,7 +84,7 @@
           "sourceId": "2689df70f2905da5",
           "url": "https://paper.design/docs/components",
           "happened": "Paper says agents can move components between codebase and Paper and keep them linked.",
-          "changes": "This supports the same linked design-code direction from a product tool.",
+          "changes": "This makes the code-to-canvas connection explicit.",
           "verdict": "Read",
           "role": "Supports",
           "evidence": "Agents are fluent in JSX, so they can move components between your codebase and Paper quickly and accurately, and keep them linked."
@@ -138,6 +138,102 @@
       ]
     },
     {
+      "id": "63",
+      "threadId": "2026-12-28:are-code-review-and-regression-checks-becoming-a-first-class-des",
+      "slug": "are-code-review-and-regression-checks-becoming-a-first-class-des",
+      "category": "Process",
+      "tags": [
+        "Process",
+        "UI"
+      ],
+      "aiLens": true,
+      "editorialTitle": "**Review burden** becomes visible work",
+      "question": "Are code review and regression checks becoming a first-class design responsibility?",
+      "answer": "Yes. Babbel describes designers shipping through PRs and relying on drift checks and screenshot comparisons, while OpenAI’s code review agent and review guardrails make branch comparison, caller tracing, and approval pauses explicit parts of the workflow. The practical consequence is that design teams now need a review protocol for screenshots, states, and file provenance, not just a handoff ritual. That changes staffing, QA ownership, and the definition of “done” for UI work.",
+      "why": "If your team moves design changes through PRs, you need a real review rubric for visual regressions and branch provenance.",
+      "uncertainty": "The evidence is still concentrated in a few examples and product docs. It remains unclear whether this becomes standard practice or stays confined to teams already operating close to code.",
+      "counts": {
+        "total": 3,
+        "web": 3,
+        "newsletters": 0
+      },
+      "publisherCount": 2,
+      "firstSeen": "2026-12-31",
+      "lastUpdatedAt": "2026-12-31T06:11:30.283Z",
+      "signals": [
+        {
+          "source": "linkedin.com",
+          "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web crawl"
+          ],
+          "timing": "2027-01-01",
+          "publishedAt": "2027-01-01T14:58:00.849Z",
+          "firstCollectedAt": "2026-12-07T07:59:45.873Z",
+          "sourceId": "1778518010abc466",
+          "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
+          "happened": "Babbel says the hardest part was human review burden.",
+          "changes": "This names review as the central operating cost.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "And the hardest part was human: review burden, and who gets to shape the experience."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Code review agent | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-31T06:11:30.283Z",
+          "sourceId": "ca587f67b0b3e5f2",
+          "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review?site_locale=en",
+          "happened": "OpenAI’s review agent compares head commit with merge base.",
+          "changes": "This establishes branch comparison as a machine check.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "The agent compares the head commit with the merge base, the common ancestor of the two branches."
+        },
+        {
+          "source": "developers.openai.com",
+          "title": "Guardrails and human review | OpenAI API",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-31T06:11:30.283Z",
+          "sourceId": "f703ecc1dcd7d4b2",
+          "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?trk=public_post_comment-text",
+          "happened": "Approvals pause the run until a sensitive action is reviewed.",
+          "changes": "This shows review as a blocking workflow state, not a side note.",
+          "verdict": "Must read",
+          "role": "Context",
+          "evidence": "Approval lifecycle When a tool call needs review, the SDK follows the same pattern every time: The run records an approval interruption instead of executing the tool."
+        }
+      ],
+      "further": [],
+      "history": [
+        {
+          "at": "2026-12-31T06:11:30.283Z",
+          "kind": "New",
+          "reason": "This adds a distinct, high-consequence workflow question that was not fully covered by the repo-native design question.",
+          "before": null,
+          "after": "Yes. Babbel describes designers shipping through PRs and relying on drift checks and screenshot comparisons, while OpenAI’s code review agent and review guardrails make branch comparison, caller tracing, and approval pauses explicit parts of the workflow. The practical consequence is that design teams now need a review protocol for screenshots, states, and file provenance, not just a handoff ritual. That changes staffing, QA ownership, and the definition of “done” for UI work.",
+          "sourceIds": [
+            "1778518010abc466",
+            "ca587f67b0b3e5f2",
+            "f703ecc1dcd7d4b2"
+          ]
+        }
+      ]
+    },
+    {
       "id": "57",
       "threadId": "2026-12-28:are-security-and-approval-concerns-becoming-part-of-the-interfac",
       "slug": "are-security-and-approval-concerns-becoming-part-of-the-interfac",
@@ -175,7 +271,7 @@
           "firstCollectedAt": "2026-12-31T06:11:30.283Z",
           "sourceId": "f703ecc1dcd7d4b2",
           "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?trk=public_post_comment-text",
-          "happened": "OpenAI says guardrails automate checks and human review handles approval decisions.",
+          "happened": "OpenAI says guardrails handle checks and human review handles approval decisions.",
           "changes": "This separates automatic validation from explicit human approval.",
           "verdict": "Must read",
           "role": "Supports",
@@ -194,8 +290,8 @@
           "firstCollectedAt": "2026-12-29T06:59:30.623Z",
           "sourceId": "20b0e452310d3da8",
           "url": "https://developers.openai.com/api/docs/guides/agents-api/sessions/approvals",
-          "happened": "OpenAI exposes automatic review that approves or denies supported requests as the agent works.",
-          "changes": "This shows approval built into the agent workflow.",
+          "happened": "OpenAI lists approval-worthy actions like shell commands and permission escalation.",
+          "changes": "This shows review is tied to concrete agent actions.",
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "Some example actions that could raise approval requests: Shell commands and terminal input that require approval, such as permission escalation or potentially dangerous commands."
@@ -214,10 +310,29 @@
           "sourceId": "c9843a43643d2d68",
           "url": "https://developers.openai.com/api/docs/guides/custom-mcp-server?site_locale=en",
           "happened": "OpenAI warns an untrusted MCP server may steal information or trigger unintended actions.",
-          "changes": "This makes trust warnings part of the user-facing setup path.",
+          "changes": "This turns trust warnings into part of the setup flow.",
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "An untrusted server may access or steal information shared through app use, or trick ChatGPT into using tools in unintended ways, including changing or deleting data."
+        },
+        {
+          "source": "cheatsheetseries.owasp.org",
+          "title": "MCP Security - OWASP Cheat Sheet Series",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-30T06:12:44.563Z",
+          "sourceId": "d0fdd50936a1594c",
+          "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html",
+          "happened": "OWASP says each MCP server should get minimum permissions.",
+          "changes": "This frames least privilege as a design and deployment constraint.",
+          "verdict": "Must read",
+          "role": "Supports",
+          "evidence": "Principle of Least Privilege &para; Grant each MCP server the minimum permissions needed for its function."
         },
         {
           "source": "agenticdesign.school",
@@ -238,24 +353,6 @@
           "verdict": "Read",
           "role": "Supports",
           "evidence": "The notes update the Fundamentals tool-landscape map and add a Prototyping handoff caveat: a live URL is still a prototype — check the generated auth and data rules, and state clearly what is verified versus prototype-on"
-        },
-        {
-          "source": "cheatsheetseries.owasp.org",
-          "title": "MCP Security - OWASP Cheat Sheet Series",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-30T06:12:44.563Z",
-          "sourceId": "d0fdd50936a1594c",
-          "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html",
-          "happened": "OWASP recommends minimum permissions for each MCP server.",
-          "changes": "This grounds least privilege as an interface and deployment constraint.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "Principle of Least Privilege &para; Grant each MCP server the minimum permissions needed for its function."
         },
         {
           "source": "cheatsheetseries.owasp.org",
@@ -435,97 +532,58 @@
       ]
     },
     {
-      "id": "63",
-      "threadId": "2026-12-28:are-code-review-and-regression-checks-becoming-a-first-class-des",
-      "slug": "are-code-review-and-regression-checks-becoming-a-first-class-des",
-      "category": "Process",
+      "id": "67",
+      "threadId": "2026-12-28:does-automated-accessibility-testing-still-need-manual-review-to",
+      "slug": "does-automated-accessibility-testing-still-need-manual-review-to",
+      "category": "UX",
       "tags": [
-        "Process",
-        "UI"
+        "UX",
+        "Process"
       ],
-      "aiLens": true,
-      "editorialTitle": "**Review burden** becomes visible work",
-      "question": "Are code review and regression checks becoming a first-class design responsibility?",
-      "answer": "Yes. Babbel describes designers shipping through PRs and relying on drift checks and screenshot comparisons, while OpenAI’s code review agent and review guardrails make branch comparison, caller tracing, and approval pauses explicit parts of the workflow. The practical consequence is that design teams now need a review protocol for screenshots, states, and file provenance, not just a handoff ritual. That changes staffing, QA ownership, and the definition of “done” for UI work.",
-      "why": "If your team moves design changes through PRs, you need a real review rubric for visual regressions and branch provenance.",
-      "uncertainty": "The evidence is still concentrated in a few examples and product docs. It remains unclear whether this becomes standard practice or stays confined to teams already operating close to code.",
+      "aiLens": false,
+      "editorialTitle": "**Human judgment** still matters in accessibility",
+      "question": "Does automated accessibility testing still need manual review to catch the important misses?",
+      "answer": "Yes. The clearest current source says automated tools can catch missing elements and some rule violations, but they cannot reliably judge context, flow, clarity, or whether a real user can complete a task with assistive tech. The practical consequence is that accessibility work still needs a manual pass for navigation, focus, and task completion, while automation remains valuable for scale and regression coverage. This is less about choosing one method and more about assigning each method to the problems it can actually see.",
+      "why": "If you rely only on scans, you will miss usability failures that affect real users.",
+      "uncertainty": "The evidence here is article-level rather than a broad industry survey. A stronger answer would need additional studies or team case reports showing how often manual review changes findings after automated scans. These examples come from a single publisher and do not establish an industry-wide trend.",
       "counts": {
-        "total": 3,
-        "web": 3,
+        "total": 1,
+        "web": 1,
         "newsletters": 0
       },
-      "publisherCount": 2,
-      "firstSeen": "2026-12-31",
-      "lastUpdatedAt": "2026-12-31T06:11:30.283Z",
+      "publisherCount": 1,
+      "firstSeen": "2027-01-01",
+      "lastUpdatedAt": "2027-01-01T14:57:59.462Z",
       "signals": [
         {
-          "source": "linkedin.com",
-          "title": "We moved design into the repo. | Ralf Chille | 30 comments",
+          "source": "smashingmagazine.com",
+          "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me — Smashing Magazine",
           "kind": "Web",
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2027-01-01",
-          "publishedAt": "2027-01-01T06:45:47.205Z",
-          "firstCollectedAt": "2026-12-07T07:59:45.873Z",
-          "sourceId": "1778518010abc466",
-          "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
-          "happened": "Babbel says the hardest part was human review burden.",
-          "changes": "This names review as the central operating cost.",
+          "timing": "2026-12-29",
+          "publishedAt": "2026-12-29T10:00:00.000Z",
+          "firstCollectedAt": "2026-12-30T06:12:44.563Z",
+          "sourceId": "d70db5ffacc12576",
+          "url": "https://www.smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing",
+          "happened": "The article says manual and automated accessibility testing catch different problems.",
+          "changes": "This frames the question as complementary methods, not a binary choice.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "And the hardest part was human: review burden, and who gets to shape the experience."
-        },
-        {
-          "source": "developers.openai.com",
-          "title": "Code review agent | OpenAI API",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research",
-            "web crawl"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-31T06:11:30.283Z",
-          "sourceId": "ca587f67b0b3e5f2",
-          "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review?site_locale=en",
-          "happened": "OpenAI’s review agent compares head commit with merge base.",
-          "changes": "This establishes branch comparison as a machine check.",
-          "verdict": "Must read",
-          "role": "Supports",
-          "evidence": "The agent compares the head commit with the merge base, the common ancestor of the two branches."
-        },
-        {
-          "source": "developers.openai.com",
-          "title": "Guardrails and human review | OpenAI API",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-31T06:11:30.283Z",
-          "sourceId": "f703ecc1dcd7d4b2",
-          "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?trk=public_post_comment-text",
-          "happened": "Approvals pause the run until a sensitive action is reviewed.",
-          "changes": "This shows review as a blocking workflow state, not a side note.",
-          "verdict": "Must read",
-          "role": "Context",
-          "evidence": "Approval lifecycle When a tool call needs review, the SDK follows the same pattern every time: The run records an approval interruption instead of executing the tool."
+          "evidence": "Here’s what manual and automated accessibility testing can do, where each falls short, and why combining the two helps uncover more accessibility issues."
         }
       ],
       "further": [],
       "history": [
         {
-          "at": "2026-12-31T06:11:30.283Z",
+          "at": "2027-01-01T14:57:59.462Z",
           "kind": "New",
-          "reason": "This adds a distinct, high-consequence workflow question that was not fully covered by the repo-native design question.",
+          "reason": "This is a substantive non-AI UX question with current evidence that does not duplicate the existing agentic workflow topics.",
           "before": null,
-          "after": "Yes. Babbel describes designers shipping through PRs and relying on drift checks and screenshot comparisons, while OpenAI’s code review agent and review guardrails make branch comparison, caller tracing, and approval pauses explicit parts of the workflow. The practical consequence is that design teams now need a review protocol for screenshots, states, and file provenance, not just a handoff ritual. That changes staffing, QA ownership, and the definition of “done” for UI work.",
+          "after": "Yes. The clearest current source says automated tools can catch missing elements and some rule violations, but they cannot reliably judge context, flow, clarity, or whether a real user can complete a task with assistive tech. The practical consequence is that accessibility work still needs a manual pass for navigation, focus, and task completion, while automation remains valuable for scale and regression coverage. This is less about choosing one method and more about assigning each method to the problems it can actually see.",
           "sourceIds": [
-            "1778518010abc466",
-            "ca587f67b0b3e5f2",
-            "f703ecc1dcd7d4b2"
+            "d70db5ffacc12576"
           ]
         }
       ]
@@ -761,15 +819,15 @@
       ]
     }
   ],
-  "generatedAt": "2027-01-01T06:45:45.584Z",
-  "lastCollectedAt": "2027-01-01T06:45:45.584Z",
-  "crawlCompletedAt": "07:45",
+  "generatedAt": "2027-01-01T14:57:59.462Z",
+  "lastCollectedAt": "2027-01-01T14:57:59.462Z",
+  "crawlCompletedAt": "15:57",
   "finalizedAt": null,
-  "revision": "3dbbc5dcc7d1",
-  "sourceCount": 59,
+  "revision": "08d274ff5f55",
+  "sourceCount": 61,
   "webSourceCount": 7,
   "teamContributionCount": 8,
   "sourceWarnings": [
-    "62 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "60 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }

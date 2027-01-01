@@ -8,9 +8,61 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2027-01-01T06:45:47.205Z",
+    "publishedAt": "2027-01-01T14:58:00.849Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "924a01b3a6a6b518",
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/configuration?site_locale=en",
+    "title": "Configuring Agents | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2027-01-01T14:57:59.462Z"
+  },
+  {
+    "id": "ef2f2b541f157de0",
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/security?site_locale=en",
+    "title": "Sandbox security | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2027-01-01T14:57:59.462Z"
+  },
+  {
+    "id": "dad22c08457358af",
+    "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals",
+    "title": "Guardrails and human review | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2027-01-01T14:57:59.462Z"
+  },
+  {
+    "id": "4e7eea0e54dfe40a",
+    "url": "https://github.com/OWASP/AISVS/releases",
+    "title": "Releases · OWASP/AISVS · GitHub",
+    "source": "github.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2027-01-01T14:57:59.462Z"
   },
   {
     "id": "7109ea0df0e75245",
@@ -494,19 +546,6 @@
     "firstCollectedAt": "2026-12-27T23:29:44.000Z"
   },
   {
-    "id": "92c169c998390b36",
-    "url": "https://agenticdesign.school/articles/from-screenshots-to-storyboards",
-    "title": "From Screenshots to Storyboards: How Designers Verify Moving Work With Agents | Agentic Design School",
-    "source": "agenticdesign.school",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-18T00:00:00.000Z",
-    "discoveredAt": "2026-12-27T23:29:42.000Z",
-    "firstCollectedAt": "2026-12-27T23:29:42.000Z"
-  },
-  {
     "id": "9b5d91099d8d6948",
     "url": "https://buttondown.com/agenticdesignschool/archive/verify-moving-work-with-storyboards-not-folders-of",
     "title": "Verify moving work with storyboards, not folders of PNGs • Buttondown",
@@ -734,19 +773,6 @@
     "id": "8a8b2dbc805442c1",
     "url": "https://www.slanted.de/product/special-edition-sex",
     "title": "Limited Special Edition Sex: Art Prints + Slanted Magazine #45—Sex - slanted",
-    "source": "slanted.de",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-22T13:15:29.000Z",
-    "firstCollectedAt": "2026-12-22T13:15:29.000Z"
-  },
-  {
-    "id": "d414429c4c54e32d",
-    "url": "https://www.slanted.de/sale",
-    "title": "Sale - slanted",
     "source": "slanted.de",
     "sourceKind": "newsletter inbox",
     "discoveryKinds": [
