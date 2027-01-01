@@ -6,8 +6,8 @@
   "date": "2026-12-28",
   "editionNumber": "041",
   "displayDate": "Week of 2026-12-28",
-  "headline": "**Repo-native design** meets **guardrailed agents** this week",
-  "summary": "The clearest shift is that designers are moving closer to code and branch-level review, with concrete repo-native workflows and better evidence for the operating costs. A second thread is that agent approvals, prompt-injection defenses, and MCP permissions are now being surfaced as interaction design concerns, not just backend policy.",
+  "headline": "**Repo-native design** and **review checks** reshape the week",
+  "summary": "The week’s strongest evidence says design work is moving closer to code, with branch hygiene, drift checks, and machine-readable systems becoming operational concerns. A second thread shows approval and security decisions moving into the interface layer, while the old review-burden question stays live with clearer proof.",
   "questions": [
     {
       "id": "54",
@@ -40,8 +40,8 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-31",
-          "publishedAt": "2026-12-31T06:11:31.782Z",
+          "timing": "2027-01-01",
+          "publishedAt": "2027-01-01T06:45:47.205Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
@@ -50,25 +50,6 @@
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "Ralf Chille 1mo Report this post At Babbel , our product designers no longer prototype next to the product."
-        },
-        {
-          "source": "paper.design",
-          "title": "Components",
-          "kind": "Web",
-          "discoveryKinds": [
-            "web research",
-            "web crawl"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-28T06:16:51.039Z",
-          "sourceId": "2689df70f2905da5",
-          "url": "https://paper.design/docs/components",
-          "happened": "Paper says agents can move components between codebase and Paper and keep them linked.",
-          "changes": "This supports the same linked design-code direction from a product tool.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "Agents are fluent in JSX, so they can move components between your codebase and Paper quickly and accurately, and keep them linked."
         },
         {
           "source": "paper.design",
@@ -88,6 +69,25 @@
           "verdict": "Read",
           "role": "Supports",
           "evidence": "Designed to be kept in sync with your codebase."
+        },
+        {
+          "source": "paper.design",
+          "title": "Components",
+          "kind": "Web",
+          "discoveryKinds": [
+            "web research",
+            "web crawl"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-28T06:16:51.039Z",
+          "sourceId": "2689df70f2905da5",
+          "url": "https://paper.design/docs/components",
+          "happened": "Paper says agents can move components between codebase and Paper and keep them linked.",
+          "changes": "This supports the same linked design-code direction from a product tool.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "Agents are fluent in JSX, so they can move components between your codebase and Paper quickly and accurately, and keep them linked."
         },
         {
           "source": "paper.design",
@@ -167,7 +167,8 @@
           "title": "Guardrails and human review | OpenAI API",
           "kind": "Web",
           "discoveryKinds": [
-            "web research"
+            "web research",
+            "web crawl"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
@@ -197,7 +198,7 @@
           "changes": "This shows approval built into the agent workflow.",
           "verdict": "Must read",
           "role": "Supports",
-          "evidence": "Automatic review approves or denies supported approval requests as an agent works, much like the automatic approval function in ChatGPT and Codex."
+          "evidence": "Some example actions that could raise approval requests: Shell commands and terminal input that require approval, such as permission escalation or potentially dangerous commands."
         },
         {
           "source": "developers.openai.com",
@@ -217,6 +218,26 @@
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "An untrusted server may access or steal information shared through app use, or trick ChatGPT into using tools in unintended ways, including changing or deleting data."
+        },
+        {
+          "source": "agenticdesign.school",
+          "title": "Content updates | Agentic Design School",
+          "kind": "Newsletter",
+          "discoveryKinds": [
+            "web research",
+            "web crawl",
+            "newsletter inbox"
+          ],
+          "timing": "Date unavailable",
+          "publishedAt": null,
+          "firstCollectedAt": "2026-12-28T06:16:51.039Z",
+          "sourceId": "815959bf58e6d871",
+          "url": "https://agenticdesign.school/changelog",
+          "happened": "The notes say hidden design choices should not silently become defaults.",
+          "changes": "This supports surfacing governance-relevant decisions in the workflow.",
+          "verdict": "Read",
+          "role": "Supports",
+          "evidence": "The notes update the Fundamentals tool-landscape map and add a Prototyping handoff caveat: a live URL is still a prototype — check the generated auth and data rules, and state clearly what is verified versus prototype-on"
         },
         {
           "source": "cheatsheetseries.owasp.org",
@@ -290,26 +311,6 @@
           "verdict": "Must read",
           "role": "Supports",
           "evidence": "Automatic review approves or denies supported approval requests as an agent works, much like the automatic approval function in ChatGPT and Codex."
-        },
-        {
-          "source": "agenticdesign.school",
-          "title": "Content updates | Agentic Design School",
-          "kind": "Newsletter",
-          "discoveryKinds": [
-            "web research",
-            "web crawl",
-            "newsletter inbox"
-          ],
-          "timing": "Date unavailable",
-          "publishedAt": null,
-          "firstCollectedAt": "2026-12-28T06:16:51.039Z",
-          "sourceId": "815959bf58e6d871",
-          "url": "https://agenticdesign.school/changelog",
-          "happened": "The notes say hidden design choices should not silently become defaults.",
-          "changes": "This supports surfacing governance-relevant decisions in the workflow.",
-          "verdict": "Read",
-          "role": "Supports",
-          "evidence": "The notes frame it as a practical exercise — write the brief, build, review the decision log, and fold the surfaced gaps back into the next brief — so hidden design choices do not silently become defaults."
         },
         {
           "source": "cheatsheetseries.owasp.org",
@@ -464,12 +465,12 @@
           "discoveryKinds": [
             "web crawl"
           ],
-          "timing": "2026-12-31",
-          "publishedAt": "2026-12-31T06:11:31.782Z",
+          "timing": "2027-01-01",
+          "publishedAt": "2027-01-01T06:45:47.205Z",
           "firstCollectedAt": "2026-12-07T07:59:45.873Z",
           "sourceId": "1778518010abc466",
           "url": "https://www.linkedin.com/posts/ralfchille_we-moved-design-into-the-repo-activity-7529125116010504192-WegC",
-          "happened": "Babbel says the hardest part was review burden and who gets to shape the experience.",
+          "happened": "Babbel says the hardest part was human review burden.",
           "changes": "This names review as the central operating cost.",
           "verdict": "Must read",
           "role": "Supports",
@@ -480,7 +481,8 @@
           "title": "Code review agent | OpenAI API",
           "kind": "Web",
           "discoveryKinds": [
-            "web research"
+            "web research",
+            "web crawl"
           ],
           "timing": "Date unavailable",
           "publishedAt": null,
@@ -759,15 +761,15 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-31T06:11:30.283Z",
-  "lastCollectedAt": "2026-12-31T06:11:30.283Z",
-  "crawlCompletedAt": "07:11",
+  "generatedAt": "2027-01-01T06:45:45.584Z",
+  "lastCollectedAt": "2027-01-01T06:45:45.584Z",
+  "crawlCompletedAt": "07:45",
   "finalizedAt": null,
-  "revision": "02c5ddbf007a",
+  "revision": "3dbbc5dcc7d1",
   "sourceCount": 59,
   "webSourceCount": 7,
   "teamContributionCount": 8,
   "sourceWarnings": [
-    "61 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
+    "62 candidate pages could not provide inspectable public article evidence. See crawl diagnostics for rejection counts."
   ]
 }

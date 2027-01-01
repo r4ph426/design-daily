@@ -8,18 +8,71 @@
     "discoveryKinds": [
       "web crawl"
     ],
-    "publishedAt": "2026-12-31T06:11:31.782Z",
+    "publishedAt": "2027-01-01T06:45:47.205Z",
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-07T07:59:45.873Z"
+  },
+  {
+    "id": "7109ea0df0e75245",
+    "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/security",
+    "title": "Sandbox security | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2027-01-01T06:45:45.584Z"
+  },
+  {
+    "id": "9a59c977fb11ff6a",
+    "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?site_locale=en",
+    "title": "Guardrails and human review | OpenAI API",
+    "source": "developers.openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2027-01-01T06:45:45.584Z"
+  },
+  {
+    "id": "1f2378a1b96a3627",
+    "url": "https://github.com/OWASP/DevSecOpsGuideline/blob/master/current-version/2-Process/2-2-Develop/2-2-5-AI-Agent-and-MCP-Security.md",
+    "title": "DevSecOpsGuideline/current-version/2-Process/2-2-Develop/2-2-5-AI-Agent-and-MCP-Security.md at master · OWASP/DevSecOpsGuideline · GitHub",
+    "source": "github.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2027-01-01T06:45:45.584Z"
+  },
+  {
+    "id": "8e077669497c7128",
+    "url": "https://openai.com/safety-alignment/auto-review",
+    "title": "Auto-review of agent actions without synchronous human oversight | OpenAI",
+    "source": "openai.com",
+    "sourceKind": "web research",
+    "discoveryKinds": [
+      "web research"
+    ],
+    "publishedAt": null,
+    "discoveredAt": null,
+    "firstCollectedAt": "2027-01-01T06:45:45.584Z"
   },
   {
     "id": "7952100613d7af06",
     "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
     "title": "LLM Prompt Injection Prevention - OWASP Cheat Sheet Series",
     "source": "cheatsheetseries.owasp.org",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -56,9 +109,10 @@
     "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review?site_locale=en",
     "title": "Code review agent | OpenAI API",
     "source": "developers.openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -69,48 +123,24 @@
     "url": "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals?trk=public_post_comment-text",
     "title": "Guardrails and human review | OpenAI API",
     "source": "developers.openai.com",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
     "firstCollectedAt": "2026-12-31T06:11:30.283Z"
   },
   {
-    "id": "c12617e32a654c6d",
-    "url": "https://posts.design/blog/rebrands-2026",
-    "title": "Best rebrands of 2026: how brands showed new brand identities — posts.design",
-    "source": "posts.design",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-11-09T17:19:38.945Z",
-    "discoveredAt": "2026-12-30T08:04:42.000Z",
-    "firstCollectedAt": "2026-12-30T08:04:42.000Z"
-  },
-  {
-    "id": "ba28ed5b6e9c7667",
-    "url": "https://posts.design/brands",
-    "title": "Social media design by brand — posts.design",
-    "source": "posts.design",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": null,
-    "discoveredAt": "2026-12-30T08:04:42.000Z",
-    "firstCollectedAt": "2026-12-30T08:04:42.000Z"
-  },
-  {
     "id": "d0fdd50936a1594c",
     "url": "https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html",
     "title": "MCP Security - OWASP Cheat Sheet Series",
     "source": "cheatsheetseries.owasp.org",
-    "sourceKind": "web research",
+    "sourceKind": "web crawl",
     "discoveryKinds": [
-      "web research"
+      "web research",
+      "web crawl"
     ],
     "publishedAt": null,
     "discoveredAt": null,
@@ -330,19 +360,6 @@
     "firstCollectedAt": "2026-12-29T04:01:13.000Z"
   },
   {
-    "id": "f515e74d998b809e",
-    "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference",
-    "title": "Encrypted Inference on OpenRouter with :tee",
-    "source": "openrouter.ai",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-21T00:00:00.000Z",
-    "discoveredAt": "2026-12-29T04:01:13.000Z",
-    "firstCollectedAt": "2026-12-29T04:01:13.000Z"
-  },
-  {
     "id": "e1741fb01bf01fe6",
     "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
     "title": "Stripe & the APIs of the Future",
@@ -365,19 +382,6 @@
       "newsletter inbox"
     ],
     "publishedAt": "2026-12-28T01:39:28.000Z",
-    "discoveredAt": "2026-12-29T04:01:13.000Z",
-    "firstCollectedAt": "2026-12-29T04:01:13.000Z"
-  },
-  {
-    "id": "f056c5ff5691a4c9",
-    "url": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
-    "title": "Fear among doctors after AI found to abandon medical advice as patients push back | Science | The Guardian",
-    "source": "theguardian.com",
-    "sourceKind": "newsletter inbox",
-    "discoveryKinds": [
-      "newsletter inbox"
-    ],
-    "publishedAt": "2026-12-24T19:00:31.000Z",
     "discoveredAt": "2026-12-29T04:01:13.000Z",
     "firstCollectedAt": "2026-12-29T04:01:13.000Z"
   },
